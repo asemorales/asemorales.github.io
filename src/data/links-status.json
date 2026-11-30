@@ -1,3 +1,734 @@
 {
-  "https://dead-link-test.invalid/page": { "firstSeen": "2026-10-27", "failures": 2, "deadSince": "2026-10-27" }
+  "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://aleximas.substack.com/p/what-will-be-scarce?utm_campaign=post-expanded-share&utm_medium=web": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://algorithmicbotany.org/papers/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://archive.org/details/autobiographical1979eins": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://archive.org/details/investigations00kauf": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://archive.org/details/psychologyofinte0000jean": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://archive.org/details/visualdisplayofq0000edwa": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://arxiv.org/abs/1706.03762": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://arxiv.org/abs/1911.01547": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://arxiv.org/abs/2405.02325": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://arxiv.org/abs/2611.06641": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://astro.build/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://comdig.cssociety.org/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://consc.net/papers/emergence.pdf": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://creativecommons.org/licenses/by-nc-sa/4.0/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://dead-link-test.invalid/page": {
+    "firstSeen": "2026-10-27",
+    "failures": 0
+  },
+  "https://doi.org/10.1007%2Fs13194-012-0056-8": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://doi.org/10.1057/s41599-020-00680-y": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://doi.org/10.1090/S0002-9947-1953-0053041-6": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://doi.org/10.1112/plms/s2-42.1.230": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://doi.org/10.1145/3663976.3664235": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://edwardtufte.github.io/tufte-css/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/A_Mathematician's_Apology": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Abstraction_(computer_science)": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Analects": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/ArXiv": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Assembly_language": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Author-level_metric": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/C++": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Causal_model": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Cellular_automaton": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Citation": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Classical_mechanics": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Coarse-grained_modeling": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Cold_start_%28recommender_systems%29": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Collective_behavior": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Commensurability_(philosophy_of_science)": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Complex_system": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Complexity_class": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Computational_irreducibility": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Condensed_matter_physics": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Continuous_integration": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Continuum_limit": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Critical_phenomena": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Crystal_structure": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/De_facto_and_de_jure": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Dimensionality_reduction": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Discretization": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Discretization_error": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Don't_repeat_yourself": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Downward_causation": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Effective_accelerationism": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Embodied_agent": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Emergence": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Epistemology": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Essays_%28Montaigne%29": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Explanatory_gap": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Fields_Medal": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/First-order_logic": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Fiscal_year": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Flow_%28psychology%29": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Funding_of_science": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Goodhart's_law": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Gregor_Mendel": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Ground_state": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Gutenberg%E2%80%93Richter_law": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/H-index": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Halting_problem": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Hamiltonian_(quantum_mechanics)": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Hamiltonian_mechanics": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Hardy%E2%80%93Weinberg_principle": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Homophily": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Hybrid_regime#Semi-democracy": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Ignaz_Semmelweis": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Information_theory": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Inquiry_education": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Intertheoretic_reduction": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Ising_model": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Joint_probability_distribution": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/KISS_principle": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Knowledge_argument": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Kuramoto_model": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/L-system": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Langton's_ant": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Large_language_model": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Link_rot": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Living_document": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Logical_conjunction": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Mastodon_%28social_network%29": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Matthew_effect": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Mendelian_inheritance": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Mercury_(mythology)": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Microstate_(statistical_mechanics)#:~:text=a%20macrostate%20of%20a%20system,given%20analysis": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Model_Context_Protocol": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Model_theory": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Moravec's_paradox": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Multiple_realizability": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Neurodiversity": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/News_aggregator": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Nobel_Prize": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Ontology": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Ozymandias": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Partially_ordered_set": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Pens%C3%A9es": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Phase_transition": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Price_signal": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Principal_investigator": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Property_dualism": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Quantum_electrodynamics": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Rational_analysis": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Recommender_system": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Reductionism": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Reinforcement_learning": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Renormalization": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Renormalization_group": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Research_assistant": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Rotational_symmetry": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Scale_invariance": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Self-organized_criticality": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Separation_of_concerns": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Spaced_repetition": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Special_sciences": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Spontaneous_symmetry_breaking": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Stack_Exchange": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Straw_man#Steelmanning": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Stuart_Kauffman": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Symmetry_breaking": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Technological_unemployment": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/The_Book_of_Disquiet": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/The_Elements_of_Typographic_Style": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/The_Library_of_Babel": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/The_Sciences_of_the_Artificial": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/The_Soul_of_Man_Under_Socialism": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/The_purpose_of_a_system_is_what_it_does": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Thermodynamic_limit": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Turing_Award": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Wave_function_collapse": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Zone_of_proximal_development#": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://eric.ed.gov/?id=ED432314": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://example.com": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/JudgementAndChoice.MappingBoundedRationality.DKahneman2003.pdf": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://github.com/adobe-fonts/source-serif": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://github.com/asemorales/asemorales.github.io": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://github.com/asemorales/bierstadt": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://github.com/googlefonts/dm-mono": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://gwern.net/design": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://link.springer.com/article/10.1007/s11192-024-04936-1": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://minutes.substack.com/p/on-grindslop": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://notes.andymatuschak.org/z8SU3r8xyZyvwRhyDdJasJ2": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://notes.andymatuschak.org/zBsWyd6EMxcvhwNzqeHzADC": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://notes.andymatuschak.org/zMmH3GBLKotdP4t1sdSvEQJ": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://obsidian.md/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://obsidian.md/sync": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://open.substack.com/pub/davidoks/p/why-the-atm-didnt-kill-bank-teller": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://openlibrary.org/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://pages.github.com/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://readwise.io/read": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://repo.darmajaya.ac.id/3794/1/Adaptation%20in%20Natural%20and%20Artificial%20Systems_%20An%20Introductory%20Analysis%20with%20Applications%20to%20Biology,%20Control,%20and%20Artificial%20Intelligence%20(A%20Bradford%20Book)%20(%20PDFDrive%20).pdf": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://shiki.style/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://slate.com/business/2013/01/the-myth-of-technological-unemployment.html": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://stephango.com/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://stephango.com/vault": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://supermemo.guru/wiki/Incremental_writing": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://tailwindcss.com/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://thepastpresented.com/?p=1639": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://umami.is/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://web.archive.org/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://webtypography.net/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www-sop.inria.fr/members/Ian.Jermyn/philosophy/writings/Boxonmaths.pdf": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.britannica.com/art/essay": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.cambridge.org/highereducation/books/situated-learning/6915ABD21C8E4619F750A4D4ACA616CD": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.cold-takes.com/learning-by-writing/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.eastgate.com/garden/Enter.html": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.lesswrong.com/posts/jinzzbPHshif8nmnw/do-not-conquer-what-you-cannot-defend": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.mathjax.org/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.santafe.edu/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.sfipress.org/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.unife.it/economia/lm.economia/insegnamenti/economia-applicata-avanzata/mat-did/frattini/ff4-arthur1989.pdf": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://zettelkasten.de/posts/collectors-fallacy/": {
+    "firstSeen": "2026-11-30",
+    "failures": 0
+  }
 }
