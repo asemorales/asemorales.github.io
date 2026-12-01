@@ -35,7 +35,9 @@ jobs:
       - name: Refresh popover cards
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/build-cards.js --refresh
+        run: |
+          node scripts/build-cards.js --refresh
+          npx prettier --write --log-level warn src/data
 
       - name: Commit and deploy
         env:

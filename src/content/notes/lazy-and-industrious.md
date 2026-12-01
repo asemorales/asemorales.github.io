@@ -31,10 +31,10 @@ Being intentional about laziness vs industriousness is a resource allocation pro
 
 This asks questions such as:
 - if i map the subtasks in this task as a system, or rank the parts by importance, which would be the bottlenecks?
-    - what aspects can and should be outsourced, automated, or delegated?
-    - can i build systems ("be lazy") to prevent the bottlenecks?
-    - to what extent will systems help or fail here?
-    - how much do the benefit of those systems outweigh the costs of setup and maintenance?
+  - what aspects can and should be outsourced, automated, or delegated?
+  - can i build systems ("be lazy") to prevent the bottlenecks?
+  - to what extent will systems help or fail here?
+  - how much do the benefit of those systems outweigh the costs of setup and maintenance?
 - if i were to imagine my time as a fixed amount of money in my bank account, how much money (time) would I be willing to spend for 1 hour of doing this?[^2]
 - do i have the sufficient resources (time, attention, effort, money) to do this?[^2]
 - what is the expected return on investment for resources put into this?
@@ -58,19 +58,19 @@ Letting go of these labels requires:
 
 This asks questions such as:
 - what labels do i believe about myself?
-    - what are the costs and benefits of each?
-        - which ones apply to myself?
-        - which ones apply to others?
+  - what are the costs and benefits of each?
+    - which ones apply to myself?
+    - which ones apply to others?
 - what kinds of work do i tend to do or not do?
-    - what work am i defining as "worth doing"?
-    - what kind of work do i enjoy and not enjoy?
-        - why do i enjoy/not enjoy these?
+  - what work am i defining as "worth doing"?
+  - what kind of work do i enjoy and not enjoy?
+    - why do i enjoy/not enjoy these?
 - what do i tend to systemize?
-    - what are my current systems?
-    - what are the bottlenecks of those systems?[^6]
-    - what can and should be automated, outsourced, or delegated?
-    - am i delegating understanding?[^7]
-    - where does this system succeed and fail? what about its structure and inputs produce that output?[^8]
+  - what are my current systems?
+  - what are the bottlenecks of those systems?[^6]
+  - what can and should be automated, outsourced, or delegated?
+  - am i delegating understanding?[^7]
+  - where does this system succeed and fail? what about its structure and inputs produce that output?[^8]
 
 [^1]: Related to the [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle)
 
