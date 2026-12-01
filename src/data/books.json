@@ -191,6 +191,17 @@
     "source": "Goodreads",
     "listed": true
   },
+  "https://openlibrary.org/works/OL487444W": {
+    "url": "https://openlibrary.org/works/OL487444W",
+    "cover": "OL487444W",
+    "title": "How to Read a Book",
+    "author": "Mortimer J. Adler",
+    "shelf": "reading",
+    "added": "2026-11-29",
+    "read": null,
+    "description": "",
+    "source": "Open Library"
+  },
   "https://openlibrary.org/works/OL3056824W": {
     "url": "https://openlibrary.org/works/OL3056824W",
     "cover": "OL3056824W",
@@ -200,6 +211,105 @@
     "added": "2026-11-12",
     "read": null,
     "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL1002105W": {
+    "url": "https://openlibrary.org/works/OL1002105W",
+    "cover": "OL1002105W",
+    "title": "An apprenticeship, or, The book of delights",
+    "author": "Clarice Lispector",
+    "shelf": "to-read",
+    "added": "2026-11-30",
+    "read": null,
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL69382W": {
+    "url": "https://openlibrary.org/works/OL69382W",
+    "cover": "OL69382W",
+    "title": "Essays",
+    "author": "Francis Bacon",
+    "shelf": "to-read",
+    "added": "2026-11-30",
+    "read": null,
+    "description": "\"Bacon's Essays have attracted an eager readership since their publication in 1625. They sum up a lifetime's observations on the whole range of human activity, by one of the keenest minds of the Renaissance.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL3493380W": {
+    "url": "https://openlibrary.org/works/OL3493380W",
+    "cover": "OL3493380W",
+    "title": "Investigations",
+    "author": "Stuart A. Kauffman",
+    "shelf": "to-read",
+    "added": "2026-11-29",
+    "read": null,
+    "description": "\"A tour-de-force exploration of the very essence of life itself, with conclusions that radically undermine the scientific approaches on which modern science rests; the approches of Newton, Boltzman, Boht and Einstein.\"--Cover.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL38058137W": {
+    "url": "https://openlibrary.org/works/OL38058137W",
+    "cover": "OL38058137W",
+    "title": "Püha ja õudne lõhn",
+    "author": "Robert Kurvitz",
+    "shelf": "to-read",
+    "added": "2026-11-29",
+    "read": null,
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL23316229W": {
+    "url": "https://openlibrary.org/works/OL23316229W",
+    "cover": "OL23316229W",
+    "title": "The Tragedy of Titus Andronicus",
+    "author": "William Shakespeare",
+    "shelf": "to-read",
+    "added": "2026-11-25",
+    "read": null,
+    "description": "Dismemberment, rape, cannibalism and murder make 'Titus Andronicus' Shakespeare's bloodiest tragedy. The boundless grief and savage justice of Titus explores the expression of tragic passion, the Senecan tradition, Roman history and government, the body and structures of interpretation.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL2015505W": {
+    "url": "https://openlibrary.org/works/OL2015505W",
+    "cover": "OL2015505W",
+    "title": "Blacks and Reds",
+    "author": "Earl Ofari Hutchinson",
+    "shelf": "to-read",
+    "added": "2026-11-25",
+    "read": null,
+    "description": "In this important new study, Earl Ofari Hutchinson examines in detail the American Communist Party's efforts to win the allegiance of black Americans and the various responses to this from the black community.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL471259W": {
+    "url": "https://openlibrary.org/works/OL471259W",
+    "cover": "OL471259W",
+    "title": "Blackshirts and Reds",
+    "author": "Michael Parenti",
+    "shelf": "to-read",
+    "added": "2026-11-25",
+    "read": null,
+    "description": "Blackshirts & Reds explores some of the big issues of our time: fascism, capitalism, communism, revolution, democracy, and ecology - terms often bandied about but seldom explored in the original and exciting way that has become Michael Parenti's trademark.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL731728W": {
+    "url": "https://openlibrary.org/works/OL731728W",
+    "cover": "OL731728W",
+    "title": "Capitalism",
+    "author": "Ayn Rand",
+    "shelf": "to-read",
+    "added": "2026-11-25",
+    "read": null,
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL14877866W": {
+    "url": "https://openlibrary.org/works/OL14877866W",
+    "cover": "OL14877866W",
+    "title": "The Soul of Man Under Socialism",
+    "author": "Oscar Wilde",
+    "shelf": "to-read",
+    "added": "2026-11-25",
+    "read": null,
+    "description": "\"The Soul of Man Under Socialism\" is an 1891 essay by Oscar Wilde in which he expounds a libertarian socialist worldview and a critique of chary. The writing of \"The Soul of Man\" followed Wilde's conversion to anarchist philosophy, following his reading of the works of Peter Kropotkin.",
     "source": "Open Library"
   },
   "https://openlibrary.org/works/OL514629W": {
@@ -2457,17 +2567,6 @@
     "description": "\"Dip below the ocean's surface and you are soon confronted by forms of life that could not seem more foreign to our own: sea sponges, soft corals, and serpulid worms, whose rooted bodies, intricate geometry, and flower-like appendages are more reminiscent of plant life or even architecture than anything recognizably animal. Yet these creatures are our cousins.",
     "source": "Open Library"
   },
-  "https://openlibrary.org/works/OL1002138W": {
-    "url": "https://openlibrary.org/works/OL1002138W",
-    "cover": "OL1002138W",
-    "title": "The Passion According to G.H.",
-    "author": "Clarice Lispector",
-    "shelf": "to-read",
-    "added": "2026-04-23",
-    "read": null,
-    "description": "A novel combining elements of the Brazilian literary tradition with feminist and literary theory. A wealthy woman, G.H., finds herself alone without a maid, and without a lover. She is thinking about what had occurred the previous day, when she decided to clean out the small maidʹs quarters at the back of her Rio de Janeiro apartment.",
-    "source": "Open Library"
-  },
   "https://openlibrary.org/works/OL40673804W": {
     "url": "https://openlibrary.org/works/OL40673804W",
     "cover": "OL40673804W",
@@ -3114,6 +3213,39 @@
     "shelf": "to-read",
     "added": "2026-11-09",
     "read": null,
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL16804289W": {
+    "url": "https://openlibrary.org/works/OL16804289W",
+    "cover": "OL16804289W",
+    "title": "Inferno",
+    "author": "Dan Brown",
+    "shelf": "read",
+    "added": "2026-11-30",
+    "read": "2026-11-30",
+    "description": "In his international blockbusters The Da Vinci Code, Angels & Demons, and The Lost Symbol, Dan Brown masterfully fused history, art, codes, and symbols. In this riveting new thriller, Brown returns to his element and has crafted his highest-stakes novel to date.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL18734527W": {
+    "url": "https://openlibrary.org/works/OL18734527W",
+    "cover": "OL18734527W",
+    "title": "ACT made simple",
+    "author": "Russ Harris",
+    "shelf": "read",
+    "added": "2026-11-29",
+    "read": "2026-11-29",
+    "description": "viii, 265 p. : 26 cm",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL17200307W": {
+    "url": "https://openlibrary.org/works/OL17200307W",
+    "cover": "OL17200307W",
+    "title": "The Diary of Frida Kahlo",
+    "author": "Carlos Fuentes",
+    "shelf": "read",
+    "added": "2026-11-29",
+    "read": "2026-11-29",
     "description": "",
     "source": "Open Library"
   },
@@ -3832,6 +3964,17 @@
     "description": "\"The Last Question\" is a science fiction short story by Isaac Asimov, first published in Science Fiction Quarterly in November 1956. Asimov considered it his favorite of all his own works. Told in seven vignettes spanning billions of years, the story follows humanity's recurring attempts to answer a single question: can entropy be reversed?",
     "source": "Open Library"
   },
+  "https://openlibrary.org/works/OL1002138W": {
+    "url": "https://openlibrary.org/works/OL1002138W",
+    "cover": "OL1002138W",
+    "title": "The Passion According to G.H.",
+    "author": "Clarice Lispector",
+    "shelf": "read",
+    "added": "2026-04-23",
+    "read": "2026-11-12",
+    "description": "A novel combining elements of the Brazilian literary tradition with feminist and literary theory. A wealthy woman, G.H., finds herself alone without a maid, and without a lover. She is thinking about what had occurred the previous day, when she decided to clean out the small maidʹs quarters at the back of her Rio de Janeiro apartment.",
+    "source": "Open Library"
+  },
   "https://openlibrary.org/works/OL1966485W": {
     "url": "https://openlibrary.org/works/OL1966485W",
     "cover": "OL1966485W",
@@ -3996,6 +4139,122 @@
     "read": null,
     "description": "Six days ago, astronaut Mark Watney became one of the first people to walk on Mars. Now he's sure he'll be the first person to die there. After a dust storm nearly kills him and forces his crew to evacuate the planet while thinking him dead, Mark finds himself stranded on Mars' surface, completely alone. with no way to signal Earth that he's alive.",
     "source": "Open Library"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4020782/": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4020782/",
+    "title": "The Science of Reading and Its Educational Implications",
+    "author": "Mark S Seidenberg",
+    "siteName": "National Institutes of Health",
+    "description": "Reading success depends on spoken language skills, teaching, and the differences between English and other writing systems. Research can help improve literacy, but its findings often have little influence on education. More study is needed to understand reading gaps and how to reduce them.",
+    "image": "https://cdn.ncbi.nlm.nih.gov/pmc/cms/images/pmc-card-share.jpg?_=0",
+    "shelf": "to-read",
+    "added": "2026-11-30",
+    "read": null,
+    "cover": "846a43196d163783",
+    "source": "Readwise"
+  },
+  "https://fountainheadpress.com/expandingthearc/assets/francisbaconstudies.pdf": {
+    "url": "https://fountainheadpress.com/expandingthearc/assets/francisbaconstudies.pdf",
+    "title": "Of Studies",
+    "author": "Francis Bacon",
+    "siteName": "Fountainhead Press",
+    "description": "",
+    "image": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/322984830/9y21yWlzeJIHzvIZe8I6ymfKqNR0XrGbsjyL450VFng-cove_CIVwrQo.png",
+    "shelf": "to-read",
+    "added": "2026-11-30",
+    "read": null,
+    "cover": "5febaef15f568eb2",
+    "source": "Readwise"
+  },
+  "https://la.utexas.edu/users/hcleaver/330T/350kPEESchopenReadingTable.pdf": {
+    "url": "https://la.utexas.edu/users/hcleaver/330T/350kPEESchopenReadingTable.pdf",
+    "title": "Parerga and Paralipomena: Short Philosophical Essays",
+    "author": "Arthur Schopenhauer",
+    "siteName": "University of Texas in Austin",
+    "description": "The content below is missing, please provide the information that needs to be summarized.",
+    "image": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/117977110/Zw9k1sju8f7FQRvMEHxLu5nBwZPsqjiWtBRx3eqSLos-cove_53OJRll.png",
+    "shelf": "to-read",
+    "added": "2026-11-30",
+    "read": null,
+    "cover": "6cbf2057329d6029",
+    "source": "Readwise"
+  },
+  "https://www.merriam-webster.com/wordplay/learned-fools-freshman-sophomore-and-the-rest": {
+    "url": "https://www.merriam-webster.com/wordplay/learned-fools-freshman-sophomore-and-the-rest",
+    "title": "Learned Fools: On Names for Students",
+    "author": "Merriam-Webster",
+    "siteName": "",
+    "description": "Early university students had names like freshman, sophomore, junior sophister, and senior sophister. These names often mixed ideas of wisdom with foolishness, reflecting students’ growth and immaturity. North America still uses freshman, sophomore, junior, and senior, while England mostly uses year numbers.",
+    "image": "https://prod.cdn-mw.com/assets/mw/images/article/art-wap-landing-mp-lg/alt-59ea52ed7b96f-4373-817f01f5ace6e9a89245eb483ed615bf@1x.jpg",
+    "shelf": "to-read",
+    "added": "2026-11-30",
+    "read": null,
+    "cover": "4d7d24b94a93b4a6",
+    "source": "Readwise"
+  },
+  "https://read.readwise.io/read/01m8gpekbx9ytrybv0vgqnt26g": {
+    "url": "https://read.readwise.io/read/01m8gpekbx9ytrybv0vgqnt26g",
+    "title": "From Reciprocity to Trade: How Cooperative Infrastructures Form the Basis of Human Socioeconomic Evolution",
+    "author": "Rahul Oka, Agustín Fuentes",
+    "siteName": "",
+    "description": "Cooperation and sharing helped early humans survive, adapt, and spread. Over time, these ties grew into trade networks that shared goods, ideas, and people. The authors argue that lasting success often comes from cooperating, not just competing.",
+    "image": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/525306321/8YnXefWL8tAtp0c2zyHocAaZm-wIZ9uLFoavIcsjGdc-cove_1QdAcsj.png",
+    "shelf": "to-read",
+    "added": "2026-11-28",
+    "read": null,
+    "cover": "4d61c88180c0df2e",
+    "source": "Readwise"
+  },
+  "https://en.wikipedia.org/wiki/Citizen_Kane": {
+    "url": "https://en.wikipedia.org/wiki/Citizen_Kane",
+    "title": "Citizen Kane",
+    "author": "",
+    "siteName": "Wikipedia",
+    "description": "Citizen Kane is a famous film praised for its artistic success. The music score by Herrmann played a big part in making the movie great. Many critics consider it one of the most influential films in history.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg/1200px-Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg",
+    "shelf": "read",
+    "added": "2026-11-25",
+    "read": "2026-11-29",
+    "source": "Readwise"
+  },
+  "https://mally.stanford.edu/Papers/twenty-five.pdf": {
+    "url": "https://mally.stanford.edu/Papers/twenty-five.pdf",
+    "title": "Twenty-Five Basic Theorems in Situation and World Theory",
+    "author": "Edward N. Zalta",
+    "siteName": "Stanford Report",
+    "description": "The paper presents a logical theory that unifies states of affairs, situations, and worlds while keeping them distinct. It explains how situations make states of affairs factual and how possible worlds relate to situations. The theorems follow from the theory’s axioms rather than being assumed true.",
+    "image": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/524060509/IEyQxO3d1XDgXm5bKiCo2mmUubO3cfmLTsqBkkGZWJ8-cove_NFU9YQx.png",
+    "shelf": "to-read",
+    "added": "2026-11-25",
+    "read": null,
+    "cover": "d7596352dd48bec0",
+    "source": "Readwise"
+  },
+  "https://mally.stanford.edu/principia.pdf": {
+    "url": "https://mally.stanford.edu/principia.pdf",
+    "title": "Principia Logico-Metaphysica (Draft/Excerpt)",
+    "author": "Edward N. Zalta",
+    "siteName": "Stanford Report",
+    "description": "The excerpt presents formal proofs about unique objects, properties, and truth-values. It shows that propositions with the same truth-value are materially equivalent. It also proves several results about existence and encoded properties.",
+    "image": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/524059201/zACN_l4MEntVuKd4S17vH6PBADp5XKDVeeK9AhIx2Xs-cove_2FqbKNy.png",
+    "shelf": "to-read",
+    "added": "2026-11-25",
+    "read": null,
+    "cover": "df63f08e98c2652d",
+    "source": "Readwise"
+  },
+  "https://read.readwise.io/read/01m88a9w6nqyqgjdv53gj27tcg": {
+    "url": "https://read.readwise.io/read/01m88a9w6nqyqgjdv53gj27tcg",
+    "title": "The Logical Structure of Spinoza's Ethics, Part I",
+    "author": "Charles Jarrett",
+    "siteName": "",
+    "description": "Jarrett examines how Spinoza defines substance, attributes, and necessary existence. He argues that attributes may themselves count as substances and that substance and its attributes are closely connected. He also explains why, for Spinoza, substances cause their own existence, while modes do not.",
+    "image": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/524058392/QElkgppY1OBFv5vlBzeH4NqntqUm5xbr2I7A9rWbnm0-cove_Xvy0Rjk.png",
+    "shelf": "to-read",
+    "added": "2026-11-25",
+    "read": null,
+    "cover": "80c6e9e87762c7f9",
+    "source": "Readwise"
   },
   "https://www.lesswrong.com/posts/2TPph4EGZ6trEbtku/explainers-shoot-high-aim-low": {
     "url": "https://www.lesswrong.com/posts/2TPph4EGZ6trEbtku/explainers-shoot-high-aim-low",
