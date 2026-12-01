@@ -330,11 +330,6 @@
     "type": "book",
     "tags": ["philosophy", "ethics", "metaphysics", "classic"]
   },
-  "https://openlibrary.org/works/OL1002138W": {
-    "status": "to-read",
-    "type": "book",
-    "tags": ["fiction"]
-  },
   "https://openlibrary.org/works/OL21651980W": {
     "status": "to-read",
     "type": "book",
@@ -2262,6 +2257,91 @@
     "type": "website",
     "tags": []
   },
+  "https://openlibrary.org/works/OL1002105W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL69382W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL3493380W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL38058137W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL23316229W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL2015505W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL471259W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL731728W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL14877866W": {
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4020782/": {
+    "status": "to-read",
+    "type": "article",
+    "tags": []
+  },
+  "https://fountainheadpress.com/expandingthearc/assets/francisbaconstudies.pdf": {
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://la.utexas.edu/users/hcleaver/330T/350kPEESchopenReadingTable.pdf": {
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://www.merriam-webster.com/wordplay/learned-fools-freshman-sophomore-and-the-rest": {
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://read.readwise.io/read/01m8gpekbx9ytrybv0vgqnt26g": {
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://mally.stanford.edu/Papers/twenty-five.pdf": {
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://mally.stanford.edu/principia.pdf": {
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://read.readwise.io/read/01m88a9w6nqyqgjdv53gj27tcg": {
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
   "https://openlibrary.org/works/OL17091839W": {
     "status": "read",
     "type": "book",
@@ -3069,6 +3149,32 @@
     "type": "book",
     "tags": []
   },
+  "https://openlibrary.org/works/OL16804289W": {
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL18734527W": {
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL17200307W": {
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1002138W": {
+    "status": "read",
+    "type": "book",
+    "tags": ["fiction"],
+    "finished": "2026-12-01"
+  },
+  "https://en.wikipedia.org/wiki/Citizen_Kane": {
+    "status": "read",
+    "type": "website",
+    "tags": []
+  },
   "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
     "status": "reading",
     "type": "article",
@@ -3252,6 +3358,11 @@
   "https://ophi.org.uk/sites/default/files/Sen-1979_Equality-of-What.pdf": {
     "status": "reading",
     "type": "website",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL487444W": {
+    "status": "reading",
+    "type": "book",
     "tags": []
   }
 }

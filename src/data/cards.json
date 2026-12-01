@@ -179,6 +179,12 @@
     "meta": ["Wikipedia"],
     "text": "A citation is a reference to a source. More precisely, a citation is an abbreviated alphanumeric expression embedded in the body of an intellectual work that denotes an entry in the bibliographic references section of the work, for the purpose of acknowledging the relevance of the works of others to the topic of discussion at the spot where the citation appears."
   },
+  "https://en.wikipedia.org/wiki/Citizen_Kane": {
+    "kind": "wikipedia",
+    "title": "Citizen Kane",
+    "meta": ["Wikipedia"],
+    "text": "Citizen Kane is a 1941 American drama film directed, produced by, and starring Orson Welles and co-written by Welles and Herman J. Mankiewicz, and was Welles's first feature film. The quasi-biographical film examines the life and legacy of Charles Foster Kane, played by Welles, a composite character based on American media barons William Randolph Hearst and Joseph Pulitzer, and Chicago tycoons…"
+  },
   "https://en.wikipedia.org/wiki/Classical_mechanics": {
     "kind": "wikipedia",
     "title": "Classical mechanics",
@@ -190,6 +196,12 @@
     "title": "Coarse-grained modeling",
     "meta": ["Wikipedia"],
     "text": "Coarse-grained modeling, coarse-grained models, aim at simulating the behaviour of complex systems using their coarse-grained (simplified) representation. Coarse-grained models are widely used for molecular modeling of biomolecules at various granularity levels."
+  },
+  "https://en.wikipedia.org/wiki/Cognitive_reframing": {
+    "kind": "wikipedia",
+    "title": "Cognitive reframing",
+    "meta": ["Wikipedia"],
+    "text": "Cognitive reframing is a psychological technique that consists of identifying and then changing the way situations, experiences, events, ideas and emotions are viewed. Cognitive reframing is the process by which such situations or thoughts are challenged and then changed. In the context of cognitive therapy, cognitive reframing is referred to as cognitive restructuring."
   },
   "https://en.wikipedia.org/wiki/Cold_start_%28recommender_systems%29": {
     "kind": "wikipedia",
@@ -256,6 +268,12 @@
     "title": "Crystal structure",
     "meta": ["Wikipedia"],
     "text": "In crystallography, crystal structure is a description of the ordered arrangement of atoms, ions, or molecules in a crystalline material. Ordered structures occur from the intrinsic nature of constituent particles to form symmetric patterns that repeat along the principal directions of three-dimensional space in matter."
+  },
+  "https://en.wikipedia.org/wiki/DSRP": {
+    "kind": "wikipedia",
+    "title": "DSRP",
+    "meta": ["Wikipedia"],
+    "text": "DSRP is a theory and method of thinking, developed by systems theorist and cognitive scientist Derek Cabrera. It is an acronym that stands for Distinctions, Systems, Relationships, and Perspectives. Cabrera posits that these four patterns underlie all cognition, that they are universal to the process of structuring information, and that people can improve their thinking skills by learning to use…"
   },
   "https://en.wikipedia.org/wiki/De_facto_and_de_jure": {
     "kind": "wikipedia",
@@ -430,6 +448,12 @@
     "title": "Hardy–Weinberg principle",
     "meta": ["Wikipedia"],
     "text": "In population genetics, the Hardy–Weinberg principle, also known as the Hardy–Weinberg equilibrium, model, theorem, or law, states that allele and genotype frequencies in a population will remain constant from generation to generation in the absence of other evolutionary influences."
+  },
+  "https://en.wikipedia.org/wiki/Hedge_%28linguistics%29": {
+    "kind": "wikipedia",
+    "title": "Hedge (linguistics)",
+    "meta": ["Wikipedia"],
+    "text": "In linguistics, a hedge is a word or phrase used in a sentence to express ambiguity, probability, caution, or indecisiveness about the remainder of the sentence, rather than full accuracy, certainty, confidence, or decisiveness. Hedges can also allow speakers and writers to introduce ambiguity in meaning and typicality as a category member."
   },
   "https://en.wikipedia.org/wiki/Homophily": {
     "kind": "wikipedia",
@@ -611,11 +635,23 @@
     "meta": ["Wikipedia"],
     "text": "Ontology is the philosophical study of being. It is traditionally understood as the subdiscipline of metaphysics focused on the most general features of reality. As one of the most fundamental concepts, being encompasses all of reality and every entity within it."
   },
+  "https://en.wikipedia.org/wiki/Orson_Welles": {
+    "kind": "wikipedia",
+    "title": "Orson Welles",
+    "meta": ["Wikipedia"],
+    "text": "George Orson Welles was an American actor and filmmaker. Remembered for his innovative work in film, radio, and theatre, he is considered among the greatest and most influential filmmakers of all time."
+  },
   "https://en.wikipedia.org/wiki/Ozymandias": {
     "kind": "wikipedia",
     "title": "Ozymandias",
     "meta": ["Wikipedia"],
     "text": "\"Ozymandias\" is a sonnet written by the English Romantic poet Percy Bysshe Shelley, first published in the 11 January 1818 issue of The Examiner of London."
+  },
+  "https://en.wikipedia.org/wiki/Pareto_principle": {
+    "kind": "wikipedia",
+    "title": "Pareto principle",
+    "meta": ["Wikipedia"],
+    "text": "The Pareto principle states that, for many outcomes, roughly 80% of consequences come from 20% of causes."
   },
   "https://en.wikipedia.org/wiki/Partially_ordered_set": {
     "kind": "wikipedia",
@@ -803,6 +839,12 @@
     "meta": ["Wikipedia"],
     "text": "\"The Soul of Man Under Socialism\" is an 1891 essay by Oscar Wilde in which he expounds a libertarian socialist worldview and a critique of charity. The writing of \"The Soul of Man\" followed Wilde's conversion to anarchist philosophy, following his reading of the works of Peter Kropotkin."
   },
+  "https://en.wikipedia.org/wiki/The_Unaccountability_Machine": {
+    "kind": "wikipedia",
+    "title": "The Unaccountability Machine",
+    "meta": ["Wikipedia"],
+    "text": "The Unaccountability Machine (2024) is a business book by Dan Davies, an investment bank analyst and author, who also writes for The New Yorker. It argues that responsibility for decision-making has become diffused after World War II, and that this represents a flaw in society."
+  },
   "https://en.wikipedia.org/wiki/The_purpose_of_a_system_is_what_it_does": {
     "kind": "wikipedia",
     "title": "The purpose of a system is what it does",
@@ -814,6 +856,12 @@
     "title": "Thermodynamic limit",
     "meta": ["Wikipedia"],
     "text": "In statistical mechanics, the thermodynamic limit or macroscopic limit, of a system is the limit for a large number N of particles where the volume V is taken to grow in proportion with the number of particles. The thermodynamic limit is defined as the limit of a system with a large volume, with the particle density held fixed:"
+  },
+  "https://en.wikipedia.org/wiki/Time_management#Eisenhower_method": {
+    "kind": "wikipedia",
+    "title": "Time management",
+    "meta": ["Wikipedia"],
+    "text": "Time management is the process of planning and exercising conscious control of time spent on specific activities—especially to increase effectiveness, efficiency, and productivity."
   },
   "https://en.wikipedia.org/wiki/Turing_Award": {
     "kind": "wikipedia",
@@ -881,6 +929,12 @@
     "meta": [],
     "text": "You have full access to this open access article"
   },
+  "https://mail.emcawiki.net/Epistemic_Status": {
+    "kind": "page",
+    "title": "Epistemic Status - emcawiki",
+    "meta": [],
+    "text": "Epistemic status refers to the positioning of a person in terms of knowledge or information concerning some state of affairs relative to his or her co-participants in social interaction. The term suggests that, relative to others, a participant may be more (K+) or less (K-) knowledgeable in relation to almost any imaginable state of affairs."
+  },
   "https://minutes.substack.com/p/on-grindslop": {
     "kind": "page",
     "title": "On Grindslop - by Will Manidis - Minutes",
@@ -935,6 +989,12 @@
     "meta": [],
     "text": "Head over to GitHub and create a new public repository named username.github.io, where username is your username (or organization name) on GitHub."
   },
+  "https://plato.stanford.edu/entries/certainty/#KinCer": {
+    "kind": "page",
+    "title": "Certainty (Stanford Encyclopedia of Philosophy)",
+    "meta": [],
+    "text": "Certainty, or the attempt to obtain certainty, has played a central role in the history of philosophy. Some philosophers have taken the kind of certainty characteristic of mathematical knowledge to be the goal at which philosophy should aim."
+  },
   "https://readwise.io/read": {
     "kind": "page",
     "title": "Readwise Reader | The first read-it-later app built for power readers.",
@@ -958,6 +1018,12 @@
     "title": "Steph Ango",
     "meta": [],
     "text": ""
+  },
+  "https://stephango.com/understand": {
+    "kind": "page",
+    "title": "Don't delegate understanding · Steph Ango",
+    "meta": [],
+    "text": "There is a parasite, I see it everywhere. It consumes your health and wealth. It preys on ignorance and is easy to catch. It’s so common you may not even notice you have it."
   },
   "https://stephango.com/vault": {
     "kind": "page",
@@ -1024,6 +1090,18 @@
     "title": "Hypertext Gardens",
     "meta": [],
     "text": "Into the Garden Beyond the Navigation Problem The Limits of Structure Gardens and Paths The Virtue of Irregularity Gates and Signposts Statuary and Follies: Punctuating the Reader Experience Planning Pathways Seven Lessons from Gardening"
+  },
+  "https://www.leanproduction.com/theory-of-constraints/": {
+    "kind": "page",
+    "title": "Theory of Constraints (TOC) | Lean Production",
+    "meta": [],
+    "text": "The Theory of Constraints is a methodology for identifying the most important limiting factor (i.e., constraint) that stands in the way of achieving a goal and then systematically improving that constraint until it is no longer the limiting factor. In manufacturing, the constraint is often referred to as a bottleneck."
+  },
+  "https://www.lesswrong.com/posts/cvDtmPNCyrkpg4d4F/units-of-exchange": {
+    "kind": "page",
+    "title": "Units of Exchange — LessWrong",
+    "meta": [],
+    "text": ""
   },
   "https://www.lesswrong.com/posts/jinzzbPHshif8nmnw/do-not-conquer-what-you-cannot-defend": {
     "kind": "page",

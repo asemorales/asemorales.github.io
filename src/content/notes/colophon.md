@@ -26,6 +26,15 @@ Styled components in notes, such as quotes, epigraphs, definitions, figure capti
 
 To account for [linkrot](https://en.wikipedia.org/wiki/Link_rot), [CI](https://en.wikipedia.org/wiki/Continuous_integration) is configured to archive new external links through the [Wayback Machine](https://web.archive.org/) and substitute dead links with archived copies.
 
+## Epistemic status
+
+>[!quote] [Orson Welles](https://en.wikipedia.org/wiki/Orson_Welles), In an interview on how he achieved the technical feats in [Citizen Kane](https://en.wikipedia.org/wiki/Citizen_Kane)
+>Ignorance. Ignorance. Sheer ignorance. You know, there’s no confidence to equal it. It’s only when you know something about a profession, I think, that you’re timid, or careful
+
+I believe it is a good practice to state one's [epistemic status](https://mail.emcawiki.net/Epistemic_Status) (i.e. confidence in one's claims, as in [epistemic certainty](https://plato.stanford.edu/entries/certainty/#KinCer)) in writing. However, while other authors accomplish this with a brief upfront note at the start of the article, I believe it is better to specify epistemic status throughout the content of the article itself.
+
+In terms of practical benefit, this allows the text to better stand by itself when carried over to different mediums (i.e. audio, feedreaders). In terms of epistemological benefit, this also allows the author to be more specific about the epistemic status of subclaims within the article, as compared to an article-wide epistemic status which states only the author's confidence in the overarching claim of the article. This also confers the benefit of [hedging](https://en.wikipedia.org/wiki/Hedge_%28linguistics%29)closer to a claim, such that if the statements containing the claim are quoted or taken out of context from the article, epistemic status is carried over with it.
+
 ## L-system garden
 
 >[!quote]Fernando Pessoa, *[The Book of Disquiet](https://en.wikipedia.org/wiki/The_Book_of_Disquiet)*
