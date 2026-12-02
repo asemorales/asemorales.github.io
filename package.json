@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "sync": "node --env-file-if-exists=.env scripts/sync.js && node scripts/build-cards.js && prettier --write --log-level warn src/data/cards.json src/data/library.json && markdownlint-cli2 --fix",
+    "sync": "node --env-file-if-exists=.env scripts/sync.js && node scripts/build-cards.js && prettier --write --log-level warn src/data/cards.json src/data/library.json && (markdownlint-cli2 --fix || markdownlint-cli2 --fix)",
     "sync:library": "node --env-file-if-exists=.env scripts/books.js",
     "cards": "node scripts/build-cards.js",
     "archive": "node scripts/archive-links.js",
