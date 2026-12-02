@@ -107,6 +107,12 @@ test.describe("popovers on the lorem page", () => {
     await expect(p.locator(".popover-body")).toContainText("Incomprehensibilities");
   });
 
+  test("preview a section's display math", async ({ page }) => {
+    const p = await hover(page, "the math section");
+    await expect(p.locator(".math-block mjx-container svg").first()).toBeVisible();
+    await expect(p.locator("[id]:not(svg [id])")).toHaveCount(0);
+  });
+
   test("show a glossary term's type and every sense, for a word with an accent", async ({ page }) => {
     const href = "/glossary/#móck-noun";
     const card = { title: "mock term", type: "mock type", paragraphs: ["1. First sense.", "2. Second sense."] };
@@ -177,9 +183,9 @@ test.describe("popovers on other notes", () => {
   test("show a note's opening epigraph above its first paragraph", async ({ page }) => {
     await page.goto("/lorem-ipsum/");
     const p = await hover(page, /^Dolor Sit Amet/);
-    await expect(p.locator(".popover-epigraph p")).toHaveText("Neque porro quisquam est qui dolorem ipsum.");
-    await expect(p.locator(".popover-epigraph footer")).toHaveText("Cicero, De Finibus");
-    await expect(p.locator(".popover-epigraph + p")).toContainText("This page checks");
+    await expect(p.locator("blockquote p")).toHaveText("Neque porro quisquam est qui dolorem ipsum.");
+    await expect(p.locator("blockquote footer")).toHaveText("Cicero, De Finibus");
+    await expect(p.locator("blockquote + p")).toContainText("This page checks");
     await expect(p.locator(".popover-more")).toBeVisible();
   });
 
@@ -188,6 +194,7 @@ test.describe("popovers on other notes", () => {
     const p = await hover(page, "Lorem Ipsum");
     await expect(p.locator(".popover-title")).toHaveText("Lorem Ipsum");
     await expect(p.locator(".popover-body")).toContainText("This page contains dummy text");
+    await expect(p.locator(".status")).toContainText("may make mistakes");
     await expect(p.locator(".popover-more")).toHaveAttribute("href", /\/lorem-ipsum\/$/);
   });
 });

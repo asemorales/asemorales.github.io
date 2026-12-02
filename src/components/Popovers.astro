@@ -59,7 +59,7 @@
     const card = data[key(source)];
     const locator = entry.querySelector(":scope > .locators")?.textContent;
     const meta = [...(card?.meta ?? []), locator].filter((m): m is string => !!m);
-    return { title: card?.title ?? source.textContent!.trim(), meta, paragraphs: card?.paragraphs ?? [], href: source.href };
+    return { title: card?.title ?? source.textContent!.trim(), meta, paragraphs: card?.paragraphs, html: card?.html, href: source.href };
   }
 
   async function open(a: HTMLElement) {

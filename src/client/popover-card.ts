@@ -1,4 +1,4 @@
-import type { Card } from "../types";
+import type { Card, CardText } from "../types";
 
 function add(parent: HTMLElement, tag: string, className: string, text: string) {
   const el = document.createElement(tag);
@@ -8,7 +8,7 @@ function add(parent: HTMLElement, tag: string, className: string, text: string) 
   return el;
 }
 
-function addText(body: HTMLElement, { epigraph, paragraphs }: Pick<Card, "epigraph" | "paragraphs">) {
+function addText(body: HTMLElement, { epigraph, paragraphs = [], html }: CardText) {
   if (epigraph) {
     const quote = document.createElement("blockquote");
     quote.className = "popover-epigraph";
@@ -16,11 +16,12 @@ function addText(body: HTMLElement, { epigraph, paragraphs }: Pick<Card, "epigra
     if (epigraph.by) add(quote, "footer", "", epigraph.by);
     body.append(quote);
   }
-  for (const html of paragraphs) {
+  for (const paragraph of paragraphs) {
     const p = document.createElement("p");
-    p.innerHTML = html;
+    p.innerHTML = paragraph;
     body.append(p);
   }
+  if (html) body.insertAdjacentHTML("beforeend", html);
 }
 
 export function fill(el: HTMLElement, card: Card, a: HTMLElement, more = true) {

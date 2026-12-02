@@ -11,19 +11,19 @@ import type { CardText } from "../types";
 import { headingCards, linkCard, noteCard, paragraphHtml, termCards } from "../lib/popovers.js";
 
 function renderText(card: CardText) {
-  card.paragraphs = card.paragraphs.map(paragraphHtml);
+  card.paragraphs = card.paragraphs?.map(paragraphHtml);
   if (card.epigraph) card.epigraph.text = paragraphHtml(card.epigraph.text);
   card.sections?.forEach(renderText);
 }
 
 export async function GET() {
   const notes = await getCollection("notes");
-  const annotations = new Map((await getCollection("annotations")).map((a) => [a.data.url, { title: a.data.title, body: a.body }]));
+  const annotations = new Map((await getCollection("annotations")).map((a) => [a.data.url, { title: a.data.title, html: a.rendered?.html ?? "" }]));
   const out: Record<string, unknown> = {};
   for (const note of notes) {
-    const body = note.body ?? "";
-    out[`/${note.id}/`] = noteCard(note.data.title, body);
-    const sections = { ...headingCards(body), ...(note.id === GLOSSARY ? termCards(body) : {}) };
+    const html = note.rendered?.html ?? "";
+    out[`/${note.id}/`] = noteCard(note.data.title, html);
+    const sections = { ...headingCards(html), ...(note.id === GLOSSARY ? termCards(note.body ?? "") : {}) };
     for (const [id, card] of Object.entries(sections)) out[`/${note.id}/#${id}`] = card;
     for (const { url, text } of await linkedSources(note)) {
       if (out[url]) continue;

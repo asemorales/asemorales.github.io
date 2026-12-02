@@ -421,10 +421,10 @@
   .note ol {
     @apply list-decimal pl-6;
   }
-  :is(.note, .prose-page) ul:not(.tags ul) > li::marker {
+  :is(.note, .prose-page, .popover-body) ul:not(.tags ul) > li::marker {
     color: transparent;
   }
-  :is(.note, .prose-page) ul:not(.tags ul) > li::before {
+  :is(.note, .prose-page, .popover-body) ul:not(.tags ul) > li::before {
     @apply absolute text-dim;
     content: "*" / "";
     translate: -1rem 0.32em;
@@ -621,7 +621,7 @@
   }
   .note blockquote footer,
   .note .sidenote-attribution,
-  .popover-epigraph footer {
+  .popover-body blockquote footer {
     @apply mt-2 block text-right text-[0.95em] text-dim not-italic;
     font-variant-caps: small-caps;
   }
@@ -1174,16 +1174,29 @@
     @apply max-h-none overflow-y-auto;
     mask-image: none;
   }
-  .popover-body p + p,
-  .popover-epigraph + p {
+  .popover-body > * + * {
     @apply mt-2;
   }
-  .popover-body p + .popover-epigraph,
-  .popover-epigraph + .popover-epigraph {
-    @apply mt-2;
+  .popover-body blockquote {
+    @apply ml-6 italic;
   }
-  .popover-epigraph {
-    @apply italic;
+  .popover-body .status {
+    @apply border border-rule px-3 py-2;
+  }
+  .popover-body :is(ul, ol) {
+    @apply pl-6;
+  }
+  .popover-body ol {
+    @apply list-decimal;
+  }
+  .popover-body li::marker {
+    @apply text-dim;
+  }
+  .popover-body code {
+    @apply rounded-sm bg-page px-1 font-mono text-[0.9em] break-words;
+  }
+  .popover-body :is(p, li, .math-block) {
+    container-type: inline-size;
   }
   .popover-more {
     @apply mt-2 self-start text-sm;
@@ -1240,9 +1253,6 @@
   }
   .drawer-content p + p {
     @apply mt-1;
-  }
-  .drawer-content .popover-body p + p {
-    @apply mt-2;
   }
   .drawer-close {
     @apply absolute top-2 right-2 flex cursor-pointer items-center p-2 text-lg text-dim hover:text-ink;

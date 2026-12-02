@@ -3,32 +3,30 @@ import { headingCards, linkCard, noteCard, paragraphHtml, termCards } from "../.
 import { clip } from "../../src/lib/summary.js";
 
 describe("popover cards", () => {
-  it("cut a note's first paragraph at a sentence near 500 characters", () => {
-    const sentence = "This sentence is exactly fifty characters long ok. ";
-    const card = noteCard("Note", `${sentence.repeat(12)}\n\nSecond paragraph.\n\n## Heading`);
-    expect(card.title).toBe("Note");
-    expect(card.paragraphs).toHaveLength(1);
-    expect(card.paragraphs[0].length).toBeLessThanOrEqual(500);
-    expect(card.paragraphs.at(-1)).toMatch(/ok\.$/);
-  });
-
-  it("show a note's opening epigraph above its first paragraph", () => {
-    const md = "> [!quote] Jorge Luis Borges, *[Babel](https://x.org/a)*\n> The *universe*\n> is a library.\n\nFirst.\n\nSecond.";
-    expect(noteCard("Note", md)).toEqual({
+  it("keep a note's opening blocks with their markup, up to about 500 characters", () => {
+    const long = `<p>${"Fifty characters of plain text in this paragraph. ".repeat(10)}</p>`;
+    const html =
+      '<blockquote><p>The <em>universe</em>.</p><footer>Borges</footer></blockquote>\n<aside class="status"><p>Draft.</p></aside>' +
+      `<div class="math-block" data-tex="x"><mjx-container><svg><use id="g"></use></svg><mjx-assistive-mml><math><mi>x</mi></math></mjx-assistive-mml></mjx-container></div><figure><img src="a.png"></figure>${long}<p>Cut.</p>`;
+    expect(noteCard("Note", html)).toEqual({
       title: "Note",
-      epigraph: { text: "The universe is a library.", by: "Jorge Luis Borges, Babel" },
-      paragraphs: ["First."],
+      html: `<blockquote><p>The <em>universe</em>.</p><footer>Borges</footer></blockquote><aside class="status"><p>Draft.</p></aside><div class="math-block"><mjx-container><svg><use id="g"></use></svg><mjx-assistive-mml><math><mi>x</mi></math></mjx-assistive-mml></mjx-container></div>${long}`,
     });
-    expect(noteCard("Note", "> [!quote]\n> Alone.").epigraph).toEqual({ text: "Alone.", by: "" });
-    expect(noteCard("Note", "> [!status]\n> Draft.\n\nFirst.")).toEqual({ title: "Note", paragraphs: [] });
-    expect(noteCard("Note", "First.\n\n> [!quote] Borges\n> Later.")).toEqual({ title: "Note", paragraphs: ["First."] });
   });
 
-  it("key each heading's first paragraph by its id, skipping code", () => {
-    const md = "Intro.\n\n## First *one*\n\nUnder first.\n\n```\n## Not a heading\n```\n\n## References\n\nMine.";
-    expect(headingCards(md)).toEqual({
-      "first-one": { title: "First one", paragraphs: ["Under first."] },
-      "references-1": { title: "References", paragraphs: ["Mine."] },
+  it("strip links, ids, and sidenotes from a preview", () => {
+    const html =
+      '<p id="x">See <a href="/a/" id="link-1">A</a>.<label class="sidenote-number">[a]</label><input class="margin-toggle"><span class="sidenote">Aside.</span><sup class="cite-ref"><a href="#c">1</a></sup></p>';
+    expect(noteCard("Note", html).html).toBe("<p>See A.</p>");
+  });
+
+  it("key each heading's opening blocks by its id, up to the next heading", () => {
+    const html =
+      '<p>Intro.</p><h2 id="first">First <em>one</em><a class="anchor" href="#first"></a></h2><ul><li>Under.</li></ul><h3 id="empty">Empty</h3><h2 id="last">Last</h2><p>Mine.</p>';
+    expect(headingCards(html)).toEqual({
+      first: { title: "First one", html: "<ul><li>Under.</li></ul>" },
+      empty: { title: "Empty" },
+      last: { title: "Last", html: "<p>Mine.</p>" },
     });
   });
 
@@ -75,13 +73,15 @@ describe("popover cards", () => {
     const card = { title: "Repo", meta: [], text: "From the source." };
     const url = "https://x.org";
     const title = "Mine";
-    expect(linkCard({ url, text: "X", card, annotation: { title, body: "*Mine*.\n\nAlso mine." } }).paragraphs).toEqual(["Mine.", "Also mine."]);
-    expect(linkCard({ url, text: "X", card, annotation: { title, body: "> Only a quote." } }).paragraphs).toEqual(["From the source."]);
+    expect(linkCard({ url, text: "X", card, annotation: { title, html: "<blockquote><p>Quoted.</p></blockquote><p>Mine.</p>" } }).html).toBe(
+      "<blockquote><p>Quoted.</p></blockquote><p>Mine.</p>",
+    );
+    expect(linkCard({ url, text: "X", card, annotation: { title, html: "<figure></figure>" } }).paragraphs).toEqual(["From the source."]);
   });
 
   it("prefer an annotation's title to the card's", () => {
     const card = { title: "Repo", meta: [], text: "From the source." };
-    expect(linkCard({ url: "https://x.org", text: "X", card, annotation: { title: "Mine", body: "Text." } }).title).toBe("Mine");
+    expect(linkCard({ url: "https://x.org", text: "X", card, annotation: { title: "Mine", html: "<p>Text.</p>" } }).title).toBe("Mine");
   });
 
   it("show when a link is dead", () => {

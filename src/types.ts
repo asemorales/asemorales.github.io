@@ -5,7 +5,8 @@ export interface Epigraph {
 
 export interface CardText {
   epigraph?: Epigraph;
-  paragraphs: string[];
+  paragraphs?: string[];
+  html?: string;
   sections?: (CardText & { title?: string })[];
 }
 

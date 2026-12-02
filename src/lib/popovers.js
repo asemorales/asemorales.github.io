@@ -1,41 +1,62 @@
 import { escapeText } from "entities";
 import { slug } from "github-slugger";
+import { fromHtml } from "hast-util-from-html";
+import { toHtml } from "hast-util-to-html";
+import { toText } from "hast-util-to-text";
 import { glossaryEntries, parseTerm } from "./glossary.js";
-import { headingSlugger } from "./headings.js";
+import { classes } from "./hast.js";
 import { domain } from "./links.js";
 import { texToInlineSvg } from "./math.js";
-import { clip, EPIGRAPH, plain, summary } from "./summary.js";
+import { clip, EPIGRAPH, plain } from "./summary.js";
 
 const NOTE_SUMMARY = 500;
-const HEADING = /^(#{2,4})\s+(.+?)\s*#*\s*$/;
-const FENCE = /^(`{3,}|~{3,})/;
 const QUOTE = new RegExp(EPIGRAPH.source, "im");
+const HEADING = /^h[2-6]$/;
+const BLOCKS = new Set(["p", "blockquote", "ul", "ol"]);
+const BLOCK_CLASSES = new Set(["status", "math-block"]);
+const DROP_TAGS = new Set(["img", "picture", "input", "button"]);
+const DROP_CLASSES = new Set(["anchor", "block-tools", "cite-ref", "sidenote", "sidenote-number", "sidenote-ref"]);
 
-export function noteCard(title, markdown) {
-  const body = markdown.trim();
-  const opening = body.match(EPIGRAPH);
-  if (!opening) return { title, paragraphs: clipParagraphs(summary(body, { paragraphs: 1 }), NOTE_SUMMARY) };
-  const text = clip(plain(opening[2].replace(/^>\s?/gm, "")), NOTE_SUMMARY);
-  const paragraphs = clipParagraphs(summary(body.slice(opening[0].length), { paragraphs: 1 }), NOTE_SUMMARY - text.length);
-  return { title, epigraph: { text, by: plain(opening[1]) }, paragraphs };
+export function noteCard(title, html) {
+  return { title, html: preview(blocks(html)) };
 }
 
-export function headingCards(markdown) {
-  const slugger = headingSlugger();
-  const lines = markdown.split("\n");
+export function headingCards(html) {
+  const nodes = blocks(html);
   const out = {};
-  let fence = null;
-  lines.forEach((line, i) => {
-    const f = line.match(FENCE)?.[1];
-    if (f && (!fence || line.startsWith(fence))) fence = fence ? null : f;
-    if (fence) return;
-    const m = line.match(HEADING);
-    if (!m) return;
-    const title = m[2].replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1").replace(/[*_`]/g, "");
-    const id = slugger.slug(title);
-    out[id] = { title, paragraphs: clipParagraphs(summary(lines.slice(i + 1).join("\n"), { paragraphs: 1 }), NOTE_SUMMARY) };
+  nodes.forEach((node, i) => {
+    if (!HEADING.test(node.tagName) || !node.properties.id) return;
+    out[node.properties.id] = { title: toText(clean(node)[0]).trim(), html: preview(nodes.slice(i + 1)) };
   });
   return out;
+}
+
+const blocks = (html) => fromHtml(html, { fragment: true }).children.filter((n) => n.type === "element");
+
+function preview(nodes) {
+  const out = [];
+  let left = NOTE_SUMMARY;
+  for (const node of nodes) {
+    if (left <= 0 || HEADING.test(node.tagName)) break;
+    if (!BLOCKS.has(node.tagName) && !classes(node).some((c) => BLOCK_CLASSES.has(c))) continue;
+    const [block] = clean(node);
+    const length = block ? toText(block).trim().length : 0;
+    if (!length) continue;
+    out.push(block);
+    left -= length;
+  }
+  return out.length ? toHtml(out) : undefined;
+}
+
+function clean(node) {
+  if (node.type !== "element" || node.tagName === "svg") return [node];
+  if (DROP_TAGS.has(node.tagName) || classes(node).some((c) => DROP_CLASSES.has(c))) return [];
+  const children = node.children.flatMap(clean);
+  if (node.tagName === "a") return children;
+  const properties = { ...node.properties };
+  delete properties.id;
+  delete properties.dataTex;
+  return [{ ...node, properties, children }];
 }
 
 export function termCards(markdown) {
@@ -77,11 +98,11 @@ function definitionBlocks(markdown) {
 const unquote = (markdown) => markdown.replace(/^>\s?/gm, "");
 
 export function linkCard({ url, text, card, annotation, deadSince }) {
-  const annotated = annotation ? clipParagraphs(summary(annotation.body), NOTE_SUMMARY) : [];
+  const annotated = annotation && preview(blocks(annotation.html));
   const out = {
     title: annotation?.title || card?.title || text,
     meta: card?.meta?.length ? card.meta : [domain(url)],
-    paragraphs: annotated.length ? annotated : card?.text ? [card.text] : [],
+    ...(annotated ? { html: annotated } : { paragraphs: card?.text ? [card.text] : [] }),
   };
   if (deadSince !== undefined) out.dead = "This redirects to an archived copy since the source is no longer available.";
   return out;
