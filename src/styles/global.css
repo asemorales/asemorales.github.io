@@ -1061,19 +1061,7 @@
     @apply right-full left-auto;
     max-width: calc(var(--x) * 100cqw - 0.75rem);
   }
-  .graph-plot a.external {
-    @apply size-4 text-mid;
-  }
-  .graph-plot a.external::before {
-    @apply size-1.5 border-[1.5px];
-  }
-  .graph-plot path.external {
-    @apply stroke-rule;
-  }
-  .note-graph:not([data-external]) .external {
-    display: none;
-  }
-  .note-graph[data-labels] a:is(:not(.external), :hover, .lit, .near) span {
+  .note-graph[data-labels] a span {
     @apply block;
   }
   .graph-plot a:is(:hover, .lit) {
