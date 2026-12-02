@@ -39,7 +39,11 @@ test.describe("pages", () => {
 });
 
 test.describe("library", () => {
-  test("lists its sections in the contents and lets the shelves run past the text column", async ({ page, viewport }) => {
+  test("lists its sections in the contents, lets the shelves run past the text column, and gives the next reads their reasons", async ({
+    page,
+    viewport,
+    javaScriptEnabled,
+  }) => {
     await page.goto("/library/");
     const links = page.locator("nav.toc a");
     expect(await links.count()).toBeGreaterThan(0);
@@ -47,11 +51,11 @@ test.describe("library", () => {
       await expect(page.locator(`h2${href}`)).toBeVisible();
     }
     await expect(page.locator('main [href^="https://read.readwise.io"]')).toHaveCount(0);
-    const why = page.locator(".library-why details").first();
-    await expect(why.locator("dl")).toBeHidden();
-    await why.locator("summary").click({ position: { x: 2, y: 8 } });
-    await expect(why.locator("dt").first()).toBeVisible();
     if (viewport!.width < 1200) return;
+    if (javaScriptEnabled) {
+      await page.locator("#next + .shelf .book").first().hover();
+      await expect(page.locator("#link-popover .popover-reasons dt").first()).toBeVisible();
+    }
     const right = (sel: string) => page.locator(sel).evaluate((el) => el.getBoundingClientRect().right);
     expect(await right(".library-wide")).toBeGreaterThan((await right(".library .column")) + 100);
   });

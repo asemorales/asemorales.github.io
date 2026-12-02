@@ -6,7 +6,7 @@ import library from "../data/library.json";
 import Base from "../layouts/Base.astro";
 import { day } from "../lib/date.js";
 import { description } from "../lib/summary.js";
-import { itemCount, shelve, STATUS_LABEL, STATUSES, suggest, TYPE_LABEL, TYPES } from "../lib/library.js";
+import { itemCount, nextReads, shelve, STATUS_LABEL, STATUSES, TYPE_LABEL, TYPES } from "../lib/library.js";
 
 interface Shelved {
   url: string;
@@ -20,19 +20,13 @@ interface Shelved {
   tags: string[];
   finished: string | null;
 }
-interface Suggestion {
-  book: Shelved;
-  parts: { name: string; why: string }[];
-}
-
-const SUGGESTIONS = 5;
 const introduction = await getEntry("library", "library");
 const Introduction = introduction && (await render(introduction)).Content;
 const all = (shelve(books, library) as Shelved[]).sort((a, b) => a.title.localeCompare(b.title));
 const byStatus = Map.groupBy(all, (b) => b.status);
 const read = (byStatus.get("read") ?? []).sort((a, b) => (b.finished ?? "").localeCompare(a.finished ?? ""));
 const last = read.find((b) => b.finished);
-const picks = (suggest(all, day(new Date())) as Suggestion[]).slice(0, SUGGESTIONS);
+const picks = nextReads(all, day(new Date())) as { book: Shelved }[];
 const count = (status: string) => byStatus.get(status)?.length ?? 0;
 const tags = [...new Set(all.flatMap((b) => b.tags))].sort();
 const filterable = (book: Shelved) => ({
@@ -118,26 +112,6 @@ const filterable = (book: Shelved) => ({
               </li>
             ))}
           </ul>
-          <ol class="library-why">
-            {picks.map(({ book, parts }, i) => (
-              <li value={i + 1} {...filterable(book)}>
-                <details name="why">
-                  <summary>
-                    <cite>{book.title}</cite>
-                    {book.author && ` by ${book.author}`}
-                  </summary>
-                  <dl>
-                    {parts.map((part) => (
-                      <div>
-                        <dt>{part.name}</dt>
-                        <dd>{part.why}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                </details>
-              </li>
-            ))}
-          </ol>
         </section>
       )}
       {STATUSES.filter(count).map((status) => (

@@ -12,6 +12,7 @@ const LONGEST_INTERVAL = 480;
 const RECENT = 3;
 const PHYSICAL_GAP = 3;
 const FICTION = "fiction";
+const SUGGESTIONS = 7;
 const LINK = /\[.*?\]\((https?:\/\/[^)\s]+)\)/g;
 const TITLE = /^\[(.*)\]\((https?:\/\/[^)\s]+)\)$/;
 const FLAGS = ["skip", "owned"];
@@ -135,18 +136,27 @@ export function shelve(books, library) {
   });
 }
 
+const reasons = (parts) =>
+  `<dl class="popover-reasons">${parts.map((p) => `<div><dt>${escapeText(p.name)}</dt><dd>${escapeText(p.why)}</dd></div>`).join("")}</dl>`;
+
 /** Popover cards keyed by book URL, with paragraphs as HTML. */
-export function bookCards(shelved) {
+export function bookCards(shelved, picks = []) {
+  const why = new Map(picks.map((p) => [p.book.url, p.parts]));
   return Object.fromEntries(
-    shelved.map((b) => [
-      new URL(b.url).href,
-      {
+    shelved.map((b) => {
+      const paragraphs = b.description ? [escapeText(b.description)] : [];
+      const card = {
         title: b.title,
         meta: [b.author, [b.venue, b.year].filter(Boolean).join(", "), STATUS_LABEL[b.status]].filter(Boolean),
         ...(b.tags.length && { tags: b.tags }),
-        paragraphs: b.description ? [escapeText(b.description)] : [],
-      },
-    ]),
+        paragraphs,
+      };
+      if (why.has(b.url)) {
+        card.paragraphs = [];
+        card.sections = [{ title: "Recommended based on", html: reasons(why.get(b.url)) }, { paragraphs }];
+      }
+      return [new URL(b.url).href, card];
+    }),
   );
 }
 
@@ -254,3 +264,5 @@ export function suggest(shelved, today) {
     })
     .sort((a, b) => b.score - a.score || (a.book.added ?? "").localeCompare(b.book.added ?? "") || a.book.title.localeCompare(b.book.title));
 }
+
+export const nextReads = (shelved, today) => suggest(shelved, today).slice(0, SUGGESTIONS);

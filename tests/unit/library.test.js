@@ -343,9 +343,20 @@ describe("shelve", () => {
     expect(c).toMatchObject({ site: "", private: true });
   });
 
-  it("makes a popover card with the author, venue, status, tags, and escaped description", () => {
-    const cards = bookCards(shelve(books, { [`${URL}/OL1W`]: { status: "to-read", tags: ["logic", "math"] }, ...listed }));
-    expect(cards[`${URL}/OL1W`]).toEqual({ title: "A", meta: ["X", "To read"], tags: ["logic", "math"], paragraphs: ["&lt;i&gt;d&lt;/i&gt;"] });
+  it("makes a popover card with the author, venue, status, tags, escaped description, and the reasons for a next read before its description", () => {
+    const shelved = shelve(books, { [`${URL}/OL1W`]: { title: "A", author: "X", status: "to-read", tags: ["logic", "math"] }, ...listed });
+    const picks = [{ book: shelved[0], parts: [{ name: "Genre", why: "<b>" }] }];
+    const cards = bookCards(shelved, picks);
+    expect(cards[`${URL}/OL1W`]).toEqual({
+      title: "A",
+      meta: ["X", "To read"],
+      tags: ["logic", "math"],
+      paragraphs: [],
+      sections: [
+        { title: "Recommended based on", html: '<dl class="popover-reasons"><div><dt>Genre</dt><dd>&lt;b&gt;</dd></div></dl>' },
+        { paragraphs: ["&lt;i&gt;d&lt;/i&gt;"] },
+      ],
+    });
     expect(cards["https://www.example.org/b"].meta).toEqual(["Y", "J, 2020", "Read"]);
     expect(cards[READER]).toEqual({ title: "C", meta: ["Read"], paragraphs: [] });
   });

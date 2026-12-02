@@ -5,7 +5,8 @@ import library from "../data/library.json";
 import linkStatus from "../data/links-status.json";
 import { archived } from "../lib/dead-links.js";
 import { GLOSSARY } from "../lib/glossary.js";
-import { bookCards, shelve } from "../lib/library.js";
+import { day } from "../lib/date.js";
+import { bookCards, nextReads, shelve } from "../lib/library.js";
 import { linkedSources } from "../lib/notes";
 import type { CardText } from "../types";
 import { headingCards, linkCard, noteCard, paragraphHtml, termCards } from "../lib/popovers.js";
@@ -40,6 +41,7 @@ export async function GET() {
     }
   }
   (Object.values(out) as CardText[]).forEach(renderText);
-  Object.assign(out, bookCards(shelve(books, library)));
+  const shelved = shelve(books, library);
+  Object.assign(out, bookCards(shelved, nextReads(shelved, day(new Date()))));
   return new Response(JSON.stringify(out), { headers: { "Content-Type": "application/json" } });
 }

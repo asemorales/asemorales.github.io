@@ -1192,6 +1192,15 @@
   .popover-body li::marker {
     @apply text-dim;
   }
+  .popover-reasons {
+    @apply grid grid-cols-[max-content_1fr] gap-x-4 gap-y-1 leading-snug;
+  }
+  .popover-reasons > div {
+    display: contents;
+  }
+  .popover-reasons dt {
+    @apply caps text-dim;
+  }
   .popover-body code {
     @apply rounded-sm bg-page px-1 font-mono text-[0.9em] break-words;
   }
@@ -1315,21 +1324,6 @@
       opacity: 0;
       transform: translate(var(--dx), var(--dy)) rotate(180deg);
     }
-  }
-  .library-why {
-    @apply max-w-[40em];
-  }
-  .library-why summary {
-    @apply cursor-pointer;
-  }
-  .library-why dl {
-    @apply my-2 grid grid-cols-[max-content_1fr] gap-x-4 gap-y-1 text-base leading-snug text-dim;
-  }
-  .library-why dl > div {
-    display: contents;
-  }
-  .library-why dt {
-    @apply caps;
   }
   .library ol {
     @apply mt-3 list-decimal pl-6 text-base leading-normal sm:text-lg;
@@ -1486,11 +1480,11 @@
   .note .anchor {
     @apply hidden;
   }
-  :is(.note, .home-list, .library-why) details::details-content {
+  :is(.note, .home-list) details::details-content {
     content-visibility: visible;
     display: contents;
   }
-  :is(.note, .home-list, .library-why) details > summary {
+  :is(.note, .home-list) details > summary {
     @apply list-none;
   }
 }
