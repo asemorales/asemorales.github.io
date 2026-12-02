@@ -888,7 +888,7 @@
     width: var(--width);
   }
   :is(.home-search, .library-search) input[type="search"] {
-    @apply w-full border border-frame bg-transparent px-3 py-2 text-lg text-ink placeholder:text-dim placeholder:italic;
+    @apply w-full border border-frame bg-transparent px-3 py-2 text-base text-ink placeholder:text-dim placeholder:italic sm:text-lg;
   }
   :is(.home-search, .library-search) input[type="search"]:focus-visible {
     @apply outline-offset-0 outline-frame;
