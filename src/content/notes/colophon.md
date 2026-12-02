@@ -61,9 +61,9 @@ The graph on the homepage is inspired by the graph view in Obsidian, which displ
 
 ## Library
 
-Items in the [[published/paratext/library|library]] are pulled from my [Open Library](https://openlibrary.org/)[^3] and [Readwise Reader](https://readwise.io/read) accounts. The status and tags of each item are stored in a note in my Obsidian vault. Book covers and descriptions are from Open Library. When missing, I try to add the details to Open Library rather than falling back to Google Books or other APIs as a way to enforce a system that includes open source contributions in my day-to-day life.
+Items in the [[published/paratext/library|library]] are pulled from my [Open Library](https://openlibrary.org/)[^3] and [Readwise Reader](https://readwise.io/read) accounts. The status and tags of each item are stored in a note in my Obsidian vault. Book covers and descriptions are from Open Library. When missing, I try to add the details to Open Library as a way to enforce a system that includes contributing to open source in my day-to-day life[^4]. Claude is used to standardize titles and authors, pull English translations for foreign titles, generate tags per work, and hide duplicates present in both my Open Library and Readwise Reader accounts[^6].
 
-The algorithm for suggesting what I should read next is based on the following criteria. In descending priority:
+The algorithm for suggesting what I should read next selects items from my library[^7] based on the following criteria. In descending priority:
 1. Order of prerequisites
 2. Spaced repetition
 3. Interleaving topics with recently finished books
@@ -72,9 +72,9 @@ The algorithm for suggesting what I should read next is based on the following c
 6. Books for which I have physical copies are spaced out to avoid digital fatigue
 
 The library was created with a few goals:
-1. Avoid [collector's fallacy](https://zettelkasten.de/posts/collectors-fallacy/) by forcing me to catch up on my backlog of saved items
-2. Centralize my collection across my Open Library, Readwise, Substack, and physical library
-3. Force myself to use a system that makes open source contributions part of my writing/reading routine[^4]
+1. Avoid [collector's fallacy](https://zettelkasten.de/posts/collectors-fallacy/) by nudging me to catch up with my backlog of saved items through a personalized [recommender system](https://en.wikipedia.org/wiki/Recommender_system) of what to read next in my library
+2. Centralize my collection across my Open Library, Readwise, Substack, and physical library[^5]
+3. Use a system that makes contributing to open source part of my daily routine
 
 ## Miscellaneous
 
@@ -88,4 +88,10 @@ For a full list of this site's features, see [[lorem-ipsum|this page]].
 
 [^3]: I previously used Goodreads to keep track of my reading list, before eventually migrating my library to Open Library. I find that the recommender system for books on Open Library/Internet Archive seems to be better suited for historical, niche, and technical books compared to that of Goodreads. Goodreads tends to lean towards popular books and fiction, and thus recommendations seem to be more weighted by popularity, which is a disadvantage when seeking technical material. The Goodreads API to pull from a user's library has also been deprecated.
 
-[^4]: There is a common adage that open source is driven by spite. Hence, I've decided I should take my frustration of missing book covers and descriptions to fuel open source. Others also do this by being angry at people or apps on the Internet, but I think that's too stressful for me. The Internet is a stressful place.
+[^4]: That is, I am frequently annoyed when book covers or information are missing from my library, so much so that I would go out of my way to fix it. Open source is driven only secondly by altruism, and [firstly by spite.](https://www.hendrik-erz.de/post/dedication-social-pressure-and-spite)
+
+[^5]: This also makes it convenient to analyze my reading habits by exporting data from my centralized digital library.
+
+[^6]: Also see [[tech-to-automate-input|using technology to control the quantity and quality of what you consume.]]
+
+[^7]: To clarify, the "Next to read" algorithm does not find new material for me outside the library. It simply selects items from my existing library.

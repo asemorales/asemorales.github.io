@@ -133,7 +133,7 @@ A section of this note: [[#Typography|Lorem Ipsum > Typography]]. An alias: [[#M
 
 This paragraph tests popovers on glossary terms. Lorem ipsum [[glossary#entelechy (noun)|entelechy]]. An alias: [[glossary#entelechy (noun)|entelechia]].
 
-This paragraph tests a link to the library page, which shelves book covers by status, filters them by a search, and by dropdowns of tags and types, and shelves the suggested next reads with the reasons for each one folded under its title: [Library](/library/).
+This paragraph tests a link to the library page, which shelves book covers by status, filters them by a search, and by dropdowns of tags and types, and shows why each suggested next read is recommended in the popover of its cover: [Library](/library/).
 
 ### External links
 

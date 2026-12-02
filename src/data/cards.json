@@ -119,6 +119,12 @@
     "meta": [],
     "text": "Fremantle Prison was built in Fremantle, Australia, between 1851 and 1859 using penal labour. Royal commissions in 1898 and 1911 instigated prison reforms; after World War II, reforms lagged behind those occurring elsewhere in Australia and the world."
   },
+  "https://en.wikipedia.org/wiki/AI-assisted_software_development": {
+    "kind": "wikipedia",
+    "title": "AI-assisted software development",
+    "meta": ["Wikipedia"],
+    "text": "AI-assisted software development is the use of large language models (LLMs) and AI agents to assist software developers in software development. It can be used in a range of tasks, from writing source code to debugging, testing, and documentation. The practice can sometimes improve the velocity of software delivery, but at the cost of taking on substantive quality risks."
+  },
   "https://en.wikipedia.org/wiki/A_Mathematician's_Apology": {
     "kind": "wikipedia",
     "title": "A Mathematician's Apology",
@@ -130,6 +136,12 @@
     "title": "Abstraction (computer science)",
     "meta": ["Wikipedia"],
     "text": "In software, an abstraction provides access while hiding details that otherwise might make access more challenging. It focuses attention on details of greater importance. Examples include the abstract data type which separates use from the representation of data and functions that form a call tree that is more general at the base and more specific towards the leaves."
+  },
+  "https://en.wikipedia.org/wiki/Agile_software_development": {
+    "kind": "wikipedia",
+    "title": "Agile software development",
+    "meta": ["Wikipedia"],
+    "text": "Agile software development is an umbrella term for approaches to developing software that reflect the values and principles agreed upon by The Agile Alliance, a group of 17 software practitioners, in 2001."
   },
   "https://en.wikipedia.org/wiki/Analects": {
     "kind": "wikipedia",
@@ -281,6 +293,12 @@
     "meta": ["Wikipedia"],
     "text": "De facto and de jure are contrasting concepts, with de facto being used to refer to the actual existence of a state of affairs, and de jure being used to refer to the legal existence of something even if it is not represented in reality. These terms are particularly used in the context of law and governance."
   },
+  "https://en.wikipedia.org/wiki/Development_studies": {
+    "kind": "wikipedia",
+    "title": "Development studies",
+    "meta": ["Wikipedia"],
+    "text": "Development studies is an interdisciplinary branch of social science. Development studies is offered as a specialized master's degree at some reputable universities worldwide. It has grown in popularity as a subject of study since the early 1990s."
+  },
   "https://en.wikipedia.org/wiki/Dimensionality_reduction": {
     "kind": "wikipedia",
     "title": "Dimensionality reduction",
@@ -383,11 +401,23 @@
     "meta": ["Wikipedia"],
     "text": "The concepts of fluid intelligence (gf) and crystallized intelligence (gc) were introduced in 1943 by psychologist Raymond Cattell. According to Cattell's psychometrically-based theory, general intelligence (g) is subdivided into gf and gc. Fluid intelligence is the ability to solve novel reasoning problems."
   },
+  "https://en.wikipedia.org/wiki/Foundation_model#Frontier_models": {
+    "kind": "wikipedia",
+    "title": "Foundation model",
+    "meta": ["Wikipedia"],
+    "text": "In artificial intelligence, a foundation model (FM), also known as large x model, is a machine learning or deep learning model trained on vast datasets so that it can be applied across a wide range of use cases. Generative AI applications like large language models (LLMs) are common examples of foundation models."
+  },
   "https://en.wikipedia.org/wiki/Funding_of_science": {
     "kind": "wikipedia",
     "title": "Funding of science",
     "meta": ["Wikipedia"],
     "text": "Research funding is a term that generally encompasses any funding for scientific research in the areas of natural science, technology, and social science. While different methods can be used to disburse funding, the term generally connotes funding obtained through a competitive process, in which potential research projects are evaluated, with only the most promising and economically viable…"
+  },
+  "https://en.wikipedia.org/wiki/Goodhart%27s_law": {
+    "kind": "wikipedia",
+    "title": "Goodhart's law",
+    "meta": ["Wikipedia"],
+    "text": "Goodhart's law is an adage that has been stated as, \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea of the adage in a 1975 article on monetary policy in the United Kingdom:Any observed statistical regularity will tend to collapse once pressure is placed upon it for control…"
   },
   "https://en.wikipedia.org/wiki/Goodhart's_law": {
     "kind": "wikipedia",
@@ -538,6 +568,12 @@
     "title": "Large language model",
     "meta": ["Wikipedia"],
     "text": "A large language model (LLM) is a machine learning model trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots, such as ChatGPT, Claude, Vibe, Gemini, Grok, Qwen and DeepSeek."
+  },
+  "https://en.wikipedia.org/wiki/Lead_time": {
+    "kind": "wikipedia",
+    "title": "Lead time",
+    "meta": ["Wikipedia"],
+    "text": "A lead time is the latency between the initiation and completion of a process. For example, the lead time between the placement of an order and delivery of new cars by a given manufacturer might be between two weeks and six months, depending on various particularities."
   },
   "https://en.wikipedia.org/wiki/Link_rot": {
     "kind": "wikipedia",
@@ -749,6 +785,18 @@
     "meta": ["Wikipedia"],
     "text": "In physics, mathematics and statistics, scale invariance is a feature of objects or laws that do not change if scales of length, energy, or other variables, are multiplied by a common factor, and thus represent a universality."
   },
+  "https://en.wikipedia.org/wiki/Scope_creep": {
+    "kind": "wikipedia",
+    "title": "Scope creep",
+    "meta": ["Wikipedia"],
+    "text": "In project management, scope creep is continuous or uncontrolled growth in a project's scope, generally experienced after the project begins. This can occur when the scope of a project is not properly defined, documented, or controlled. It is generally considered harmful. These harms include overruns in costs, schedule, or both."
+  },
+  "https://en.wikipedia.org/wiki/Scrum_(project_management)#Sprint": {
+    "kind": "wikipedia",
+    "title": "Scrum (project management)",
+    "meta": ["Wikipedia"],
+    "text": "Scrum is an agile management team collaboration framework commonly used in software development and other industries."
+  },
   "https://en.wikipedia.org/wiki/Self-organized_criticality": {
     "kind": "wikipedia",
     "title": "Self-organized criticality",
@@ -779,6 +827,12 @@
     "meta": ["Wikipedia"],
     "text": "Spontaneous symmetry breaking (SSB) is a spontaneous process of symmetry breaking, by which a physical system in a symmetric state spontaneously ends up in an asymmetric state. In particular, it can describe systems where the equations of motion or the Lagrangian obey symmetries, but the lowest-energy vacuum solutions or ground states do not exhibit that same symmetry."
   },
+  "https://en.wikipedia.org/wiki/St._Scholastica%27s_College%2C_Manila": {
+    "kind": "wikipedia",
+    "title": "St. Scholastica's College, Manila",
+    "meta": ["Wikipedia"],
+    "text": "St. Scholastica's College Manila, also referred to by its acronym SSC or colloquially St. Scho, is a private Catholic basic and higher education institution for women founded and managed by the Congregation of the Missionary Benedictine Sisters of Tutzing in a 3.66 hectares (36,600 m2) lot in Malate, Manila, Philippines. It was established in 1906 initially offering elementary academic programs."
+  },
   "https://en.wikipedia.org/wiki/Stack_Exchange": {
     "kind": "wikipedia",
     "title": "Stack Exchange",
@@ -802,6 +856,18 @@
     "title": "Symmetry breaking",
     "meta": ["Wikipedia"],
     "text": "In physics, symmetry breaking is a phenomenon where a disordered but symmetric state collapses into an ordered, but less symmetric state. This collapse is often one of many possible bifurcations that a particle can take as it approaches a lower energy state. Due to the many possibilities, an observer may assume the result of the collapse to be arbitrary."
+  },
+  "https://en.wikipedia.org/wiki/Systems_development_life_cycle": {
+    "kind": "wikipedia",
+    "title": "Systems development life cycle",
+    "meta": ["Wikipedia"],
+    "text": "The systems development life cycle (SDLC) describes the typical phases and progression between phases during the development of a computer-based system. These phases progress from inception to retirement. At base, there is just one life cycle, but the taxonomy used to describe it may vary; the cycle may be classified into different numbers of phases and various names may be used for those phases."
+  },
+  "https://en.wikipedia.org/wiki/Technical_debt": {
+    "kind": "wikipedia",
+    "title": "Technical debt",
+    "meta": ["Wikipedia"],
+    "text": "Technical debt is a qualitative description of the cost to maintain a system that is attributable to choosing an expedient solution for its development. While an expedited solution can accelerate development in the short term, the resulting low quality may increase future costs if left unresolved. The term is often used in the context of information technology and especially software development."
   },
   "https://en.wikipedia.org/wiki/Technological_unemployment": {
     "kind": "wikipedia",
@@ -1090,6 +1156,12 @@
     "title": "Hypertext Gardens",
     "meta": [],
     "text": "Into the Garden Beyond the Navigation Problem The Limits of Structure Gardens and Paths The Virtue of Irregularity Gates and Signposts Statuary and Follies: Punctuating the Reader Experience Planning Pathways Seven Lessons from Gardening"
+  },
+  "https://www.hendrik-erz.de/post/dedication-social-pressure-and-spite": {
+    "kind": "page",
+    "title": "Dedication, Social Pressure, and Spite | Hendrik Erz",
+    "meta": [],
+    "text": "Abstract: Today something a bit more personal: Recently I asked myself the very existential question of why I even continue developing Zettlr, given that there are so many alternatives out there. The reason turns out to come back to three fundamental driving forces: Dedication, Social Pressure, and Spite. But especially spite."
   },
   "https://www.leanproduction.com/theory-of-constraints/": {
     "kind": "page",

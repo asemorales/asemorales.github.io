@@ -7,6 +7,8 @@ tags: ["research","guide"]
 
 This page lists some personal advice for getting [research assistant](https://en.wikipedia.org/wiki/Research_assistant) positions in university[^4] research labs, based on my personal experiences[^3]. This is most helpful for students and people from industry, who might be unfamiliar with university research lab norms.
 
+***
+
 ## Building research lab and mentor relationships
 
 **A few deep relationships.** Identify a few (1-3) labs in areas you're interested in. Focus your efforts on looking at their publications, culture, etc. to see if it fits you, then commit to deep relationships with a few labs. This is unlike job applications in industry, where people send out applications in bulk to 10+ companies.
@@ -14,6 +16,8 @@ This page lists some personal advice for getting [research assistant](https://en
 **Choose a lab based on your interests, rather than lab prestige.** High school and university education often trains students to optimize for the most prestigious schools, circles, and jobs. People in industry tend to choose job opportunities based on this as well. However, this does not apply to higher education and long-term research, where fit matters more than prestige[^1]. If you are considering an academic career, remember that an academic career is a lifelong endeavor, and intrinsic motivators outweigh extrinsic motivators in the long-term.
 
 **Attend lab events, seminars, or after-class office hours.** Engage with the research *ideas* first, as a test if those areas interest you. Do not engage solely with the intent of getting in. You are testing your interest. Labs tend to hire people they already know (i.e. current students associated with the lab, or students of the PI/[principal investigator](https://en.wikipedia.org/wiki/Principal_investigator)), and being present acquaints yourself with the community. If we imagine a lab community as a graph, with the innermost nodes most involved in the work and community of the lab, all nodes begin at the outermost edges. Outermost nodes start by taking low-risk commitments that familiarize them with the network (i.e. being present, then doing low-stakes tasks, then committing to positions, etc.), and as they take on more central work, these nodes start to move towards the center[^2].
+
+***
 
 ## Knowing the research grant system and publication targets
 
@@ -27,7 +31,7 @@ This page lists some personal advice for getting [research assistant](https://en
 
 [^1]: This is generally true of any higher education pursuits in general, including choosing where to take your masters or PhD. Your lab and mentors shape what work you end up doing, which often leads you to continue doing more of that work.
 
-[^2]: [Situated Learning: Legitimate Peripheral Participation](https://www.cambridge.org/highereducation/books/situated-learning/6915ABD21C8E4619F750A4D4ACA616CD) develops this idea and shows example across different social networks/communities.
+[^2]: [Situated Learning: Legitimate Peripheral Participation](https://www.cambridge.org/highereducation/books/situated-learning/6915ABD21C8E4619F750A4D4ACA616CD) develops this idea and shows examples across different social networks.
 
 [^3]: My own experiences are based on norms in university research labs in the Philippines, and other cultures may differ.
 

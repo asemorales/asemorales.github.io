@@ -34,7 +34,7 @@ It seems to me a failure of industry-government-academe collaboration that large
 
 While the idea of social programs to ease people through technological adoption alone might seem far-fetched, it seems plausible that it would arise out of a necessary reaction to a global recession and loss of entry-level jobs. That is, public demand and complaints could plausibly force governments into developing these social programs. It may even be necessary in countries where a large share of the nation's economy is displaced by technological adoption, such as low- and middle- income countries whose economy is largely dependent on production or services exported to higher-income countries that have the capital to produce their own systems to automate away labor that was previously outsourced.
 
-## How may we react to the automation of intellectual labor?
+## How may we predict what follows the automation of intellectual labor?
 
 >[!quote]Alex Imas, *[What will be scarce?](https://aleximas.substack.com/p/what-will-be-scarce?utm_campaign=post-expanded-share&utm_medium=web)*
 >When AI automates commodity production, prices in that sector fall. That raises real income. If the goods and services people want more of as they get richer lie disproportionately in the relational sector, demand shifts in that direction. Baumol’s cost disease then amplifies the result: if the relational sector remains harder to automate, it becomes relatively more expensive and absorbs a growing share of total expenditure.
