@@ -362,7 +362,7 @@ export function imageSize({ width, height }) {
 async function readerCovers(documents, isNew, refresh) {
   let saved = 0;
   for (const d of documents) {
-    if (!d.image || !isNew(d.url)) continue;
+    if (!d.image || !(refresh || isNew(d.url))) continue;
     const cover = createHash("sha1").update(d.url).digest("hex").slice(0, 16);
     const file = path.join(COVERS, `${cover}.jpg`);
     if (await exists(file)) d.cover = cover;
@@ -415,7 +415,7 @@ async function lookUp(book, { edition, cover: logged }, refresh) {
   return description;
 }
 
-/** Books from Open Library. A cached book keeps its title, author, description, and dates. Only new books are looked up, or every book on a refresh. */
+/** Books from Open Library. A cached book keeps its title, author, description, and dates. Only new books are looked up, or the covers of every book on a refresh. */
 async function openLibrary(user, cached, save, refresh) {
   const books = await fetchShelves(user);
   await fs.mkdir(COVERS, { recursive: true });
@@ -427,7 +427,7 @@ async function openLibrary(user, cached, save, refresh) {
     let description = known?.description;
     if (!known || refresh) {
       const found = await lookUp(book, lookup, refresh).catch((e) => console.warn(`  Lookup failed for "${book.title}": ${e.message}`));
-      description = found ?? description;
+      if (!known) description = found;
       if (found !== undefined && ++looked % 25 === 0) {
         console.log(`  Looked up ${looked} book(s).`);
         await save(data);
@@ -448,7 +448,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   }
   const refresh = process.argv.includes("--refresh");
   const cached = JSON.parse(await fs.readFile(BOOKS, "utf8").catch(() => "{}"));
-  const isNew = (url) => refresh || !cached[url];
+  const isNew = (url) => !cached[url];
   const write = (data) => fs.writeFile(BOOKS, JSON.stringify(data, null, 2) + "\n");
   let data = { ...cached };
   const fetched = [];
@@ -474,8 +474,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     await fetchReader(token)
       .then((documents) =>
         documents.map((d) => {
-          const known = !isNew(d.url) && cached[d.url];
-          return known ? { ...known, shelf: d.shelf, read: known.shelf === d.shelf ? known.read : d.read } : d;
+          const known = cached[d.url];
+          return known ? { ...known, image: d.image, shelf: d.shelf, read: known.shelf === d.shelf ? known.read : d.read } : d;
         }),
       )
       .then((documents) => lookUpPapers(documents, isNew))
@@ -507,7 +507,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const listed = parseLibrary(after).entries;
   const host = (item) => siteOf(item.url, "website");
   const websites = items.filter((item) => listed[item.url]?.type === "website" && host(item));
-  await fetchFavicons(new Set(websites.filter((item) => isNew(item.url)).map((item) => faviconOf(host(item)))), refresh);
+  await fetchFavicons(new Set(websites.filter((item) => refresh || isNew(item.url)).map((item) => faviconOf(host(item)))), refresh);
   const names = await fetchSiteNames(new Set(websites.filter((item) => !item.siteName).map(host)));
   for (const item of websites) if (!item.siteName && names[host(item)]) data[item.url].siteName = names[host(item)];
   await write(data);
