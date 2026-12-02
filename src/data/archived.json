@@ -94,11 +94,17 @@
     "submitted": "2026-11-06",
     "job": "spn2-072e849d81ff97160d9e41eacec3abc509f00a8a"
   },
+  "https://en.wikipedia.org/wiki/Citizen_Kane": {
+    "submitted": "2026-12-01"
+  },
   "https://en.wikipedia.org/wiki/Classical_mechanics": {
     "submitted": "2026-11-11"
   },
   "https://en.wikipedia.org/wiki/Coarse-grained_modeling": {
     "submitted": "2026-11-11"
+  },
+  "https://en.wikipedia.org/wiki/Cognitive_reframing": {
+    "submitted": "2026-12-01"
   },
   "https://en.wikipedia.org/wiki/Cold_start_%28recommender_systems%29": {
     "submitted": "2026-11-06"
@@ -329,8 +335,14 @@
   "https://en.wikipedia.org/wiki/Ontology": {
     "submitted": "2026-11-13"
   },
+  "https://en.wikipedia.org/wiki/Orson_Welles": {
+    "submitted": "2026-12-01"
+  },
   "https://en.wikipedia.org/wiki/Ozymandias": {
     "submitted": "2026-11-06"
+  },
+  "https://en.wikipedia.org/wiki/Pareto_principle": {
+    "submitted": "2026-12-01"
   },
   "https://en.wikipedia.org/wiki/Partially_ordered_set": {
     "submitted": "2026-11-13"
@@ -445,6 +457,9 @@
   "https://en.wikipedia.org/wiki/Thermodynamic_limit": {
     "submitted": "2026-11-13"
   },
+  "https://en.wikipedia.org/wiki/Time_management#Eisenhower_method": {
+    "submitted": "2026-12-01"
+  },
   "https://en.wikipedia.org/wiki/Turing_Award": {
     "submitted": "2026-11-06"
   },
@@ -487,6 +502,10 @@
     "submitted": "2026-11-06",
     "job": "spn2-2ffc296271d9515da5b00c57fd96ba385630a54f"
   },
+  "https://mail.emcawiki.net/Epistemic_Status": {
+    "submitted": "2026-12-01",
+    "job": "spn2-c0374afd28eb4138ac9371f3037b3ede67d4b5f1"
+  },
   "https://minutes.substack.com/p/on-grindslop": {
     "submitted": "2026-11-13",
     "job": "spn2-c1756ea047e7072e2ae947c01cfa47b10c5c3889"
@@ -509,6 +528,10 @@
   "https://obsidian.md/sync": {
     "submitted": "2026-11-06"
   },
+  "https://open.substack.com/pub/davidoks/p/why-the-atm-didnt-kill-bank-teller": {
+    "submitted": "2026-12-01",
+    "job": "spn2-244ff8d6e77b85e68dbefd78b3cd14845cd4ac85"
+  },
   "https://openlibrary.org/": {
     "submitted": "2026-11-13"
   },
@@ -519,6 +542,9 @@
   "https://pages.github.com/": {
     "submitted": "2026-11-06"
   },
+  "https://plato.stanford.edu/entries/certainty/#KinCer": {
+    "submitted": "2026-12-01"
+  },
   "https://readwise.io/read": {
     "submitted": "2026-11-13"
   },
@@ -528,8 +554,16 @@
   "https://shiki.style/": {
     "submitted": "2026-11-06"
   },
+  "https://slate.com/business/2013/01/the-myth-of-technological-unemployment.html": {
+    "submitted": "2026-12-01",
+    "job": "spn2-0d301dacf67fd667b642987aebec2134e102ec6f"
+  },
   "https://stephango.com/": {
     "submitted": "2026-11-06"
+  },
+  "https://stephango.com/understand": {
+    "submitted": "2026-12-01",
+    "job": "spn2-699685e52a709e28b8346aecf628e4fa588cb655"
   },
   "https://stephango.com/vault": {
     "submitted": "2026-11-13"
@@ -570,6 +604,14 @@
   },
   "https://www.goodreads.com/": {
     "submitted": "2026-11-13"
+  },
+  "https://www.leanproduction.com/theory-of-constraints/": {
+    "submitted": "2026-12-01",
+    "job": "spn2-9abafc05d8b4d2c5a5bcb5b6731b1aa031980acd"
+  },
+  "https://www.lesswrong.com/posts/cvDtmPNCyrkpg4d4F/units-of-exchange": {
+    "submitted": "2026-12-01",
+    "job": "spn2-8a639050db30d45ef5cbf2eaa51b6ab834b779f8"
   },
   "https://www.lesswrong.com/posts/jinzzbPHshif8nmnw/do-not-conquer-what-you-cannot-defend": {
     "submitted": "2026-11-06"
