@@ -68,6 +68,12 @@
   "https://en.wikipedia.org/wiki/Abstraction_(computer_science)": {
     "submitted": "2026-11-06"
   },
+  "https://en.wikipedia.org/wiki/Agile_software_development": {
+    "submitted": "2026-12-02"
+  },
+  "https://en.wikipedia.org/wiki/AI-assisted_software_development": {
+    "submitted": "2026-12-02"
+  },
   "https://en.wikipedia.org/wiki/Analects": {
     "submitted": "2026-11-08"
   },
@@ -148,6 +154,9 @@
   "https://en.wikipedia.org/wiki/De_facto_and_de_jure": {
     "submitted": "2026-11-06"
   },
+  "https://en.wikipedia.org/wiki/Development_studies": {
+    "submitted": "2026-12-02"
+  },
   "https://en.wikipedia.org/wiki/Dimensionality_reduction": {
     "submitted": "2026-11-11"
   },
@@ -202,11 +211,17 @@
   "https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence": {
     "submitted": "2026-11-06"
   },
+  "https://en.wikipedia.org/wiki/Foundation_model#Frontier_models": {
+    "submitted": "2026-12-02"
+  },
   "https://en.wikipedia.org/wiki/Funding_of_science": {
     "submitted": "2026-11-06"
   },
   "https://en.wikipedia.org/wiki/Goodhart's_law": {
     "submitted": "2026-11-06"
+  },
+  "https://en.wikipedia.org/wiki/Goodhart%27s_law": {
+    "submitted": "2026-12-02"
   },
   "https://en.wikipedia.org/wiki/Gregor_Mendel": {
     "submitted": "2026-11-06"
@@ -282,6 +297,9 @@
   },
   "https://en.wikipedia.org/wiki/Large_language_model": {
     "submitted": "2026-11-09"
+  },
+  "https://en.wikipedia.org/wiki/Lead_time": {
+    "submitted": "2026-12-02"
   },
   "https://en.wikipedia.org/wiki/Link_rot": {
     "submitted": "2026-11-06"
@@ -396,6 +414,12 @@
     "submitted": "2026-11-13",
     "job": "spn2-304833b945ecf4f6de0ce97c5e414d594bedc5fc"
   },
+  "https://en.wikipedia.org/wiki/Scope_creep": {
+    "submitted": "2026-12-02"
+  },
+  "https://en.wikipedia.org/wiki/Scrum_(project_management)#Sprint": {
+    "submitted": "2026-12-02"
+  },
   "https://en.wikipedia.org/wiki/Self-organized_criticality": {
     "submitted": "2026-11-13",
     "job": "spn2-325e360c2e129bc295950cf89afab79b28d04be7"
@@ -425,6 +449,12 @@
   "https://en.wikipedia.org/wiki/Symmetry_breaking": {
     "submitted": "2026-11-13",
     "job": "spn2-7bfef4e88438a5952aa3a60036eaaa2a08cb16e1"
+  },
+  "https://en.wikipedia.org/wiki/Systems_development_life_cycle": {
+    "submitted": "2026-12-02"
+  },
+  "https://en.wikipedia.org/wiki/Technical_debt": {
+    "submitted": "2026-12-02"
   },
   "https://en.wikipedia.org/wiki/Technological_unemployment": {
     "submitted": "2026-11-06",
@@ -604,6 +634,10 @@
   },
   "https://www.goodreads.com/": {
     "submitted": "2026-11-13"
+  },
+  "https://www.hendrik-erz.de/post/dedication-social-pressure-and-spite": {
+    "submitted": "2026-12-02",
+    "job": "spn2-887786267c02c9e846b21ff9275c3deec14ea98a"
   },
   "https://www.leanproduction.com/theory-of-constraints/": {
     "submitted": "2026-12-01",
