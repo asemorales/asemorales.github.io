@@ -261,11 +261,11 @@ async function writeLibrary(file, entries, report) {
   const previous = await fs.readFile(file, "utf8").then(JSON.parse, () => null);
   const today = day(new Date());
   const library = {};
-  for (const [id, { title, ...entry }] of Object.entries(entries)) {
+  for (const [id, entry] of Object.entries(entries)) {
     const before = previous?.[id];
     if (entry.status === "read" && before) {
       entry.finished ??= before.finished ?? (before.status === "read" ? undefined : today);
-      if (before.status !== "read") report.finished.push({ title, year: entry.finished.slice(0, 4) });
+      if (before.status !== "read") report.finished.push({ title: entry.title, year: entry.finished.slice(0, 4) });
     }
     library[id] = entry;
   }

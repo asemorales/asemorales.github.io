@@ -15,7 +15,7 @@ const FICTION = "fiction";
 const SUGGESTIONS = 7;
 const LINK = /\[.*?\]\((https?:\/\/[^)\s]+)\)/g;
 const TITLE = /^\[(.*)\]\((https?:\/\/[^)\s]+)\)$/;
-const FLAGS = ["skip", "owned"];
+const FLAGS = ["skip", "owned", "copy"];
 const HEADER = ["Title", "Author", "Type", "Source", "Tags"];
 const HEADINGS = STATUSES.map((s) => `"${STATUS_LABEL[s]}"`).join(", ");
 const PRIVATE = /^https:\/\/read\.readwise\.io\//;
@@ -59,8 +59,10 @@ const cells = (line) =>
 const row = (values) => `| ${values.map((value) => value.replace(/\|/g, "\\|")).join(" | ")} |`;
 
 export const TABLE_HEAD = [row(HEADER), row(HEADER.map(() => "---"))];
-export const libraryRow = (book, [, , type = TYPE_LABEL[typeOf(book.url)], , ...tags] = []) =>
-  row([`[${book.title}](${book.url})`, book.author, type, book.source, ...(tags.length ? tags : [""])]);
+export const libraryRow = (
+  book,
+  [title = `[${book.title}](${book.url})`, author = book.author, type = TYPE_LABEL[typeOf(book.url)], , ...tags] = [],
+) => row([title, author, type, book.source, ...(tags.length ? tags : [book.copy ? "#copy" : ""])]);
 
 /** Key and cells of a table row that links an item, or null for any other line. */
 export function parseRow(line) {
@@ -82,7 +84,7 @@ export function parseLibrary(markdown) {
       return;
     }
     if (!line.trim().startsWith("|")) return;
-    const [first, , kind = "", source = "", ...others] = cells(line);
+    const [first, author = "", kind = "", source = "", ...others] = cells(line);
     if (first === HEADER[0] || /^:?-+:?$/.test(first)) return;
     const m = first.match(TITLE);
     if (!m) return problems.push(`line ${i + 1}: the first cell of a row must look like "[Title](https://example.com)".`);
@@ -98,6 +100,7 @@ export function parseLibrary(markdown) {
     const tags = [...new Set([...rest.matchAll(/#([\w-]+)/g)].map((t) => t[1].toLowerCase()))];
     entries[linkKey(m[2])] = {
       title: m[1],
+      author,
       status,
       type,
       tags: tags.filter((t) => !FLAGS.includes(t)),
@@ -108,19 +111,19 @@ export function parseLibrary(markdown) {
   return { entries, problems };
 }
 
-/** The fetched items that the vault lists, with the vault's status, tags, and cover. */
+/** The fetched items that the vault lists and does not mark as copies, with the vault's title, author, status, tags, and cover. */
 export function shelve(books, library) {
   return Object.entries(books).flatMap(([url, book]) => {
     const entry = library[url];
-    if (!entry) return [];
+    if (!entry || entry.copy) return [];
     return {
       url,
       cover: entry.cover ?? book.cover,
       site: siteOf(url, entry.type),
       siteName: book.siteName ?? "",
       private: isPrivate(url),
-      title: book.title,
-      author: book.author,
+      title: entry.title,
+      author: entry.author,
       venue: book.venue ?? "",
       year: book.year ?? "",
       description: book.description,

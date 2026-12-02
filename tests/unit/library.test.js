@@ -45,9 +45,10 @@ describe("parseLibrary", () => {
     expect(parseLibrary(LIBRARY)).toEqual({
       problems: [],
       entries: {
-        [`${URL}/OL1W`]: { title: "Open Book", status: "reading", type: "book", tags: ["logic"] },
+        [`${URL}/OL1W`]: { title: "Open Book", author: "Ann Author", status: "reading", type: "book", tags: ["logic"] },
         [`${URL}/OL2W`]: {
           title: "Skipped [Vol. 2]",
+          author: "Bo Writer",
           status: "to-read",
           type: "book",
           tags: ["history"],
@@ -55,9 +56,9 @@ describe("parseLibrary", () => {
           owned: true,
           after: [`${URL}/OL3W`, `${URL}/OL1W`],
         },
-        [`${URL}/OL3W`]: { title: "Done", status: "read", type: "book", tags: ["logic"] },
-        [`${URL}/OL4W`]: { title: "Undated", status: "read", type: "book", tags: [] },
-        [PAPER]: { title: "A | Paper", status: "read", type: "article", tags: ["logic"] },
+        [`${URL}/OL3W`]: { title: "Done", author: "Cy Scribe", status: "read", type: "book", tags: ["logic"] },
+        [`${URL}/OL4W`]: { title: "Undated", author: "Di Penn", status: "read", type: "book", tags: [] },
+        [PAPER]: { title: "A | Paper", author: "", status: "read", type: "article", tags: ["logic"] },
       },
     });
   });
@@ -83,21 +84,35 @@ describe("syncLibrary", () => {
     );
   });
 
-  it("moves a row to the table of its new shelf with its type and tags", () => {
-    const out = syncLibrary(LIBRARY, [book("1", "read", { title: "Open Book", author: "Ann Author" })], []);
+  it("moves a row to the table of its new shelf with its title, author, type, and tags", () => {
+    const out = syncLibrary(LIBRARY, [book("1", "read")], []);
     expect(out).toBe(LIBRARY.replace(OPEN, "") + OPEN);
   });
 
-  it("rewrites the title and author of a changed row, and leaves an unchanged row as it is", () => {
+  it("keeps the title and author of a row whose item was fetched with others, and leaves an unchanged row as it is", () => {
     const padded = LIBRARY.replace("| [Done]", "|   [Done]");
-    const out = syncLibrary(padded, [book("3", "read", { title: "Done", author: "Cy Scribe" }), book("4", "read", { title: "Dated" })], []);
-    expect(out).toBe(
-      padded.replace(`| [Undated](${URL}/OL4W) | Di Penn | Book | Open Library | |`, `| [Dated](${URL}/OL4W) | A | Book | Open Library |  |`),
-    );
+    expect(syncLibrary(padded, [book("3", "read"), book("4", "read", { title: "Dated" })], [])).toBe(padded);
   });
 
   it("removes a row only when its source was fetched and no longer lists the item", () => {
     expect(syncLibrary(LIBRARY, [], ["Readwise"])).toBe(LIBRARY.replace(PAPER_ROW, ""));
+  });
+
+  it("marks a new Readwise row as a copy when one title starts the other and an author's surname matches an Open Library book", () => {
+    const reader = (id, title, author) => ({ url: `https://read.readwise.io/read/${id}`, title, author, source: "Readwise", shelf: "read" });
+    const out = syncLibrary(
+      "",
+      [
+        book("1", "read", { title: "Perfectly Reasonable Deviations (from the Beaten Track): The Letters", author: "Richard P. Feynman" }),
+        reader("a", "Perfectly Reasonable Deviations From the Beaten Track", "Michelle Feynman, Richard P. Feynman"),
+        reader("b", "Perfectly Reasonable Deviations", "Ann Other"),
+      ],
+      [],
+    );
+    expect(out.split("\n").filter((line) => line.includes("Readwise"))).toEqual([
+      "| [Perfectly Reasonable Deviations From the Beaten Track](https://read.readwise.io/read/a) | Michelle Feynman, Richard P. Feynman | Website | Readwise | #copy |",
+      "| [Perfectly Reasonable Deviations](https://read.readwise.io/read/b) | Ann Other | Website | Readwise |  |",
+    ]);
   });
 
   it("guesses the type of a new item from its link", () => {
@@ -311,15 +326,21 @@ describe("shelve", () => {
     [READER]: { title: "C", author: "", description: "", shelf: "read", added: "2026-01-01", read: null },
   };
 
-  const listed = { "https://www.example.org/b": { status: "read", tags: [] }, [READER]: { status: "read", tags: [] } };
+  const listed = {
+    "https://www.example.org/b": { title: "B", author: "Y", status: "read", tags: [] },
+    [READER]: { title: "C", author: "", status: "read", tags: [] },
+  };
 
-  it("takes the status, type, tags, and cover from the vault, and leaves out an unlisted item", () => {
+  it("takes the title, author, status, type, tags, and cover from the vault, and leaves out an unlisted item or a copy", () => {
     expect(shelve(books, { [READER]: listed[READER] })).toHaveLength(1);
+    expect(shelve(books, { [READER]: { ...listed[READER], copy: true } })).toHaveLength(0);
     const [a, b, c] = shelve(books, {
-      [`${URL}/OL1W`]: { status: "read", type: "book", tags: ["mine"], finished: "2026-04-04", cover: "a.png" },
+      [`${URL}/OL1W`]: { title: "Ā", author: "Ẋ", status: "read", type: "book", tags: ["mine"], finished: "2026-04-04", cover: "a.png" },
       ...listed,
     });
     expect(a).toMatchObject({
+      title: "Ā",
+      author: "Ẋ",
       status: "read",
       type: "book",
       tags: ["mine"],
@@ -489,8 +510,10 @@ describe("sync", () => {
     await fs.access(path.join(dir, "covers/Skipped Vol.png"));
     expect(await fs.readFile(path.join(dir, "out/library.md"), "utf8")).toBe("About these books.\n");
     expect(await library()).toEqual({
-      [`${URL}/OL1W`]: { status: "reading", type: "book", tags: ["logic"] },
+      [`${URL}/OL1W`]: { title: "Open Book", author: "Ann Author", status: "reading", type: "book", tags: ["logic"] },
       [`${URL}/OL2W`]: {
+        title: "Skipped [Vol. 2]",
+        author: "Bo Writer",
         status: "to-read",
         type: "book",
         tags: ["history"],
@@ -499,9 +522,9 @@ describe("sync", () => {
         after: [`${URL}/OL3W`, `${URL}/OL1W`],
         cover: "Skipped Vol.png",
       },
-      [`${URL}/OL3W`]: { status: "read", type: "book", tags: ["logic"] },
-      [`${URL}/OL4W`]: { status: "read", type: "book", tags: [] },
-      [PAPER]: { status: "read", type: "article", tags: ["logic"] },
+      [`${URL}/OL3W`]: { title: "Done", author: "Cy Scribe", status: "read", type: "book", tags: ["logic"] },
+      [`${URL}/OL4W`]: { title: "Undated", author: "Di Penn", status: "read", type: "book", tags: [] },
+      [PAPER]: { title: "A | Paper", author: "", status: "read", type: "article", tags: ["logic"] },
     });
 
     await fs.writeFile(file, LIBRARY.replace("## To read", "## Read"));

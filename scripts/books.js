@@ -129,7 +129,34 @@ export function parseReader(documents) {
     });
 }
 
-/** Library file with each item's row under the heading of its shelf. Rows keep their type and tags. A row from a fetched source that has no item is removed. */
+const words = (title) =>
+  title
+    .normalize("NFKD")
+    .toLowerCase()
+    .replace(/\p{M}/gu, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+const surnames = (author) =>
+  (author ?? "")
+    .split(",")
+    .map((name) => words(name).split(" ").at(-1))
+    .filter(Boolean);
+
+export function isCopy(item, items) {
+  const title = words(item.title);
+  if (item.source !== "Readwise" || !title) return false;
+  return items.some((book) => {
+    const other = words(book.title);
+    return (
+      book.source === "Open Library" &&
+      other &&
+      (title.startsWith(other) || other.startsWith(title)) &&
+      surnames(book.author).some((name) => surnames(item.author).includes(name))
+    );
+  });
+}
+
+/** Library file with each item's row under the heading of its shelf. Rows keep their title, author, type, and tags. A row from a fetched source that has no item is removed. A new row for a copy is marked #copy. */
 export function syncLibrary(markdown, items, fetched) {
   const byUrl = new Map(items.map((item) => [item.url, item]));
   const removable = new Set(fetched.map((source) => source.toLowerCase()));
@@ -153,7 +180,9 @@ export function syncLibrary(markdown, items, fetched) {
     return [parseRow(updated).values.join("|") === found.values.join("|") ? line : updated];
   });
   for (const shelf of STATUSES) {
-    const fresh = items.filter((b) => b.shelf === shelf && !placed.has(b.url)).map((b) => libraryRow(b, moving.get(b.url)));
+    const fresh = items
+      .filter((b) => b.shelf === shelf && !placed.has(b.url))
+      .map((b) => libraryRow({ ...b, copy: isCopy(b, items) }, moving.get(b.url)));
     if (!fresh.length) continue;
     let start = lines.findIndex((l) => statusOf(l) === shelf);
     if (start < 0) {
