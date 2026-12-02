@@ -81,7 +81,7 @@ const EX = 8;
 
 const adaptor = liteAdaptor();
 RegisterHTMLHandler(adaptor);
-mathjax.asyncLoad = (file) => import(file);
+mathjax.asyncLoad = (file) => import(/* @vite-ignore */ file);
 
 async function svgOutput(options) {
   const output = new SVG(options);
