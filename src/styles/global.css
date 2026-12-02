@@ -991,7 +991,8 @@
   .home-list summary {
     @apply mt-1.5 text-base font-normal text-dim sm:text-lg;
   }
-  .home-list summary[hidden] {
+  .home-list summary[hidden],
+  .home-list details[open] > summary {
     display: none;
   }
   .home-list li.lit,

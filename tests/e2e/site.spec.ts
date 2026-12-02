@@ -205,6 +205,15 @@ test.describe("homepage", () => {
     await expect(page.locator(".home-empty")).toBeHidden();
   });
 
+  test("drops the see-more line once opened", async ({ page }) => {
+    await page.goto("/");
+    const more = page.locator(".home-list details").first();
+    test.skip((await more.count()) === 0, "needs a topic with more notes than it shows");
+    await more.locator("summary").click();
+    await expect(more.locator("summary")).toBeHidden();
+    await expect(more.locator("li").first()).toBeVisible();
+  });
+
   test("graphs the notes, lights a note's row, and zooms", async ({ page, javaScriptEnabled }, info) => {
     await page.goto("/");
     const graph = page.getByRole("figure", { name: /^Graph of links between notes/ });
