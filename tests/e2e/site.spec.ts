@@ -72,9 +72,13 @@ test.describe("library", () => {
     await expect(items.first()).toBeVisible();
     await expect(page.locator(".library h2 .count:visible").first()).toHaveText(/^\(\d+ items?\)$/);
     await input.fill("");
+    const badge = (filter: string) => page.locator(`.library-${filter} summary`).evaluate((el) => getComputedStyle(el, "::after").content);
+    expect(await badge("tags")).toBe("none");
+    expect(await badge("type")).toBe("none");
     await page.locator(".library-tags summary").click();
     const box = page.locator(".library-tags input").first();
     await box.check();
+    expect(await badge("tags")).not.toBe("none");
     const tag = await box.getAttribute("value");
     expect(await items.count()).toBeLessThan(all);
     for (const tags of await items.evaluateAll((lis) => lis.map((li) => li.getAttribute("data-tags")!))) expect(tags.split(" ")).toContain(tag);
@@ -83,6 +87,7 @@ test.describe("library", () => {
     await expect(box).toBeHidden();
     await page.locator(".library-type summary").click();
     await page.locator('.library-type input[value="book"]').check();
+    expect(await badge("type")).not.toBe("none");
     expect(await items.evaluateAll((lis) => lis.every((li) => li.getAttribute("data-type") === "book"))).toBe(true);
     await page.locator('.library-type input[value=""]').check();
     await input.fill("zzzzqqqq");

@@ -486,7 +486,10 @@
     mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M5 8h14l-7 10z'/></svg>") center / contain
       no-repeat;
   }
-  :is(.toc, .home-list, .library-filter) details:not([open]) > summary::before {
+  .library-filter summary::before {
+    mask-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z'/></svg>");
+  }
+  :is(.toc, .home-list) details:not([open]) > summary::before {
     rotate: -90deg;
   }
   :is(.toc, .home-list, .library-filter) summary,
@@ -1294,11 +1297,19 @@
     @apply max-w-88 min-w-0 flex-1 max-sm:max-w-none max-sm:basis-full;
   }
   .library-filter summary {
-    @apply border border-frame px-3 py-2 text-lg text-dim max-sm:px-2 max-sm:py-1 max-sm:text-sm;
+    @apply relative border border-frame px-3 py-2 text-lg text-dim max-sm:px-2 max-sm:py-1 max-sm:text-sm;
+  }
+  .library-tags:has(:checked) > summary::after,
+  .library-type:has(:checked:not([value=""])) > summary::after {
+    @apply absolute -top-1.5 -right-1.5 size-0 rounded-full border-[0.375rem] border-current;
+    content: "";
   }
   .library-filter fieldset {
     @apply absolute top-full left-0 z-10 mt-1 max-h-[60vh] w-full max-w-[40em] overflow-y-auto border border-frame bg-code p-4 font-mono text-sm shadow-lg;
     columns: 11rem;
+  }
+  .library-tags fieldset {
+    @apply max-w-none;
   }
   .library-filter label {
     @apply flex cursor-pointer items-center gap-2 py-0.5 text-ink hover:text-link-hover;
