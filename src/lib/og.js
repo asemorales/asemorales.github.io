@@ -3,13 +3,18 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { Resvg } from "@resvg/resvg-js";
 import satori from "satori";
+import { canopy, establish, KINDS, spots, TREE } from "./lsystem.js";
 import { COLORS, HANDLE } from "./site.js";
+import { census, inhabit, ORDER } from "./wildlife.js";
 
 export const WIDTH = 1200;
 export const HEIGHT = 630;
 const CACHE = "node_modules/.cache/og";
 
-const { darkPage: PAGE, darkInk: INK, darkDim: DIM } = COLORS;
+const { darkPage: PAGE, darkInk: INK, darkDim: DIM, darkFrame: FRAME } = COLORS;
+const PLANTS = 20;
+const SIDE = 0.25;
+const SEED = 7;
 
 const LOGO = `data:image/svg+xml;base64,${Buffer.from(
   readFileSync("public/favicon.svg", "utf8")
@@ -86,18 +91,100 @@ function layout({ title, home }) {
   );
 }
 
+function seeded(seed) {
+  let state = seed;
+  return () => {
+    state = (state + 0x6d2b79f5) | 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 2 ** 32;
+  };
+}
+
+const NODE = {
+  setAttribute(name, value) {
+    this.attrs[name] = String(value);
+  },
+  removeAttribute(name) {
+    delete this.attrs[name];
+  },
+  append(...nodes) {
+    for (const node of nodes) {
+      node.remove();
+      node.parent = this;
+      this.children.push(node);
+    }
+  },
+  appendChild(node) {
+    this.append(node);
+    return node;
+  },
+  before(node) {
+    node.remove();
+    node.parent = this.parent;
+    this.parent.children.splice(this.parent.children.indexOf(this), 0, node);
+  },
+  remove() {
+    this.parent?.children.splice(this.parent.children.indexOf(this), 1);
+    this.parent = null;
+  },
+  replaceChildren() {
+    this.children = [];
+  },
+};
+
+function svgLayer() {
+  const ownerDocument = { createElementNS: (_, tag) => Object.assign(Object.create(NODE), { tag, attrs: {}, children: [], ownerDocument }) };
+  return ownerDocument.createElementNS(null, "g");
+}
+
+function markup({ tag, attrs, children }) {
+  const { class: glow, ...rest } = attrs;
+  const all = glow === "stroke-glow" ? { ...rest, stroke: INK } : rest;
+  return `<${tag}${Object.entries(all)
+    .map(([name, value]) => ` ${name}="${value}"`)
+    .join("")}>${children.map(markup).join("")}</${tag}>`;
+}
+
+export function garden(random = seeded(SEED)) {
+  const plot = canopy(WIDTH, HEIGHT);
+  const small = KINDS.filter((kind) => kind !== TREE);
+  const side = (x) => Math.abs(x - WIDTH / 2) > SIDE * WIDTH;
+  const free = spots(PLANTS, WIDTH, random).sort((a, b) => side(b) - side(a) || random() - 0.5);
+  for (const x of free) {
+    if (!side(x) || !establish(plot, [TREE], x, HEIGHT, WIDTH, random)) establish(plot, small, x, HEIGHT, WIDTH, random);
+  }
+  const layer = svgLayer();
+  inhabit(layer, {
+    width: WIDTH,
+    height: HEIGHT,
+    garden: plot,
+    visitors: census(ORDER.length, ORDER.length),
+    standing: () => plot.plants,
+    sow: () => {},
+    touch: () => {},
+    random,
+  }).still();
+  const plants = plot.plants.map((plant) => plant.layers.join("")).join("");
+  return `<g fill="${FRAME}" stroke="${FRAME}"><path d="${plants}"/>${layer.children.map(markup).join("")}</g>`;
+}
+
 export function touchIcon() {
   return new Resvg(readFileSync("public/favicon.svg", "utf8"), { fitTo: { mode: "width", value: 180 }, background: PAGE }).render().asPng();
 }
 
 export async function ogImage({ title, home = false }) {
   const tree = layout({ title, home });
-  const key = createHash("sha256").update(JSON.stringify(tree)).digest("hex").slice(0, 16);
+  const plants = home ? garden() : "";
+  const key = createHash("sha256")
+    .update(JSON.stringify(tree) + plants)
+    .digest("hex")
+    .slice(0, 16);
   const file = join(CACHE, `${key}.png`);
   try {
     return readFileSync(file);
   } catch {}
-  const svg = await satori(tree, { width: WIDTH, height: HEIGHT, fonts: loadFonts() });
+  const svg = (await satori(tree, { width: WIDTH, height: HEIGHT, fonts: loadFonts() })).replace(/<\/svg>$/, `${plants}</svg>`);
   const png = new Resvg(svg).render().asPng();
   mkdirSync(CACHE, { recursive: true });
   writeFileSync(file, png);

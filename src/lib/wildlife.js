@@ -141,30 +141,30 @@ export function weave({ x, y, headings }, radius) {
   };
 }
 
-export function inhabit(layer, { width, height, visitors, garden, standing, sow, touch }) {
+export function inhabit(layer, { width, height, visitors, garden, standing, sow, touch, random = Math.random }) {
   const ground = height;
   const pointer = { x: 0, y: 0, here: false, moved: 0 };
   let clock = 0;
   let wind = 0;
   let gust = null;
-  let nextGust = between(25_000, 60_000);
-  let nextShroom = between(3000, 10_000);
+  let nextGust = between(25_000, 60_000, random);
+  let nextShroom = between(3000, 10_000, random);
 
   const shape = (d, attrs = {}, parent = layer) => {
-    const el = document.createElementNS(NS, "path");
+    const el = layer.ownerDocument.createElementNS(NS, "path");
     el.setAttribute("d", d);
     for (const [name, value] of Object.entries(attrs)) el.setAttribute(name, String(value));
     parent.append(el);
     return el;
   };
-  const group = () => layer.appendChild(document.createElementNS(NS, "g"));
+  const group = () => layer.appendChild(layer.ownerDocument.createElementNS(NS, "g"));
   const put = (el, x, y, extra = "") => el.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})${extra}`);
   const near = (x, y, reach) => pointer.here && Math.hypot(pointer.x - x, pointer.y - y) < reach;
-  const pick = (list) => list[Math.floor(Math.random() * list.length)];
+  const pick = (list) => list[Math.floor(random() * list.length)];
   const alive = (plant) => standing().includes(plant);
   const blooms = () => standing().flatMap((plant) => plant.blooms.map((bloom) => ({ plant, ...bloom })));
-  const air = () => ({ x: 10 + Math.random() * (width - 20), y: ground * (0.25 + Math.random() * 0.55) });
-  const exit = () => ({ x: Math.random() < 0.5 ? -15 : width + 15, y: -15 + Math.random() * 30 });
+  const air = () => ({ x: 10 + random() * (width - 20), y: ground * (0.25 + random() * 0.55) });
+  const exit = () => ({ x: random() < 0.5 ? -15 : width + 15, y: -15 + random() * 30 });
   const clamp = (agent) => {
     agent.x = Math.max(3, Math.min(width - 3, agent.x));
     agent.y = Math.max(3, Math.min(ground - 3, agent.y));
@@ -189,10 +189,10 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     layer.replaceChildren();
     flies = Array.from({ length: visitors.firefly }, () => ({
       ...air(),
-      ...swarm(),
+      ...swarm(random),
       vx: 0,
       vy: 0,
-      seed: Math.random() * TAU,
+      seed: random() * TAU,
       perch: null,
       target: null,
       scared: false,
@@ -202,8 +202,8 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     snails = Array.from({ length: visitors.snail }, () => {
       const g = group();
       return {
-        x: 10 + Math.random() * (width - 20),
-        dir: Math.random() < 0.5 ? 1 : -1,
+        x: 10 + random() * (width - 20),
+        dir: random() < 0.5 ? 1 : -1,
         hidden: 0,
         mark: 0,
         trail: [],
@@ -215,7 +215,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     for (const snail of snails) snail.mark = snail.x;
     birds = Array.from({ length: visitors.bird }, () => ({
       state: "away",
-      until: clock + between(5000, 30_000),
+      until: clock + between(5000, 30_000, random),
       x: 0,
       y: 0,
       vx: 0,
@@ -223,15 +223,15 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
       face: 1,
       el: shape("", { visibility: "hidden" }),
     }));
-    spiders = Array.from({ length: visitors.spider }, () => ({ state: "away", until: clock + between(2000, 8000) }));
-    larvae = Array.from({ length: visitors.caterpillar }, () => ({ state: "away", until: clock + between(10_000, 30_000) }));
+    spiders = Array.from({ length: visitors.spider }, () => ({ state: "away", until: clock + between(2000, 8000, random) }));
+    larvae = Array.from({ length: visitors.caterpillar }, () => ({ state: "away", until: clock + between(10_000, 30_000, random) }));
     shrooms = [];
     motes = [];
   }
 
   function aim(fly) {
     const spots = blooms();
-    fly.target = spots.length && Math.random() < 0.8 ? pick(spots) : air();
+    fly.target = spots.length && random() < 0.8 ? pick(spots) : air();
   }
 
   function moveFly(fly, seconds) {
@@ -239,7 +239,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     if (scared && !fly.scared) {
       fly.perch = null;
       fly.target = air();
-      fly.phase += (Math.random() - 0.5) * 2;
+      fly.phase += (random() - 0.5) * 2;
       flee(fly);
     }
     fly.scared = scared;
@@ -263,7 +263,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     if (gap > 1.5) return;
     if (plant) {
       fly.perch = fly.target;
-      fly.until = clock + between(3000, 12_000);
+      fly.until = clock + between(3000, 12_000, random);
       fly.vx = fly.vy = 0;
     } else aim(fly);
   }
@@ -278,7 +278,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     if (near(snail.x, ground - 4, 22)) snail.hidden = clock + 2500;
     if (clock >= snail.hidden) {
       snail.x += snail.dir * 2.5 * seconds;
-      if (snail.x < 8 || snail.x > width - 8 || Math.random() < seconds / 90) snail.dir *= -1;
+      if (snail.x < 8 || snail.x > width - 8 || random() < seconds / 90) snail.dir *= -1;
       snail.x = Math.max(8, Math.min(width - 8, snail.x));
     }
     if (Math.abs(snail.x - snail.mark) >= 3) {
@@ -331,7 +331,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
           (twig) => twig !== bird.perch && Math.hypot(twig.x - bird.x, twig.y - bird.y) < 20 && twig.y > 8,
         );
         if (nearby.length) Object.assign(bird, { state: "arriving", speed: 30, perch: { plant: bird.perch.plant, ...pick(nearby) } });
-        bird.hop = clock + between(2000, 5000);
+        bird.hop = clock + between(2000, 5000, random);
       }
       return;
     }
@@ -341,15 +341,15 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     if (gap > (bird.state === "leaving" ? 4 : 1)) return;
     if (bird.state === "leaving") {
       bird.state = "away";
-      bird.until = clock + between(15_000, 60_000);
+      bird.until = clock + between(15_000, 60_000, random);
       bird.el.setAttribute("visibility", "hidden");
       return;
     }
     if (bird.speed > 50) {
       touch(bird.perch.plant, 3 * bird.face);
-      bird.until = clock + between(10_000, 30_000);
+      bird.until = clock + between(10_000, 30_000, random);
     }
-    Object.assign(bird, { state: "perched", x: bird.perch.x, y: bird.perch.y, vx: 0, vy: 0, hop: clock + between(2000, 5000) });
+    Object.assign(bird, { state: "perched", x: bird.perch.x, y: bird.perch.y, vx: 0, vy: 0, hop: clock + between(2000, 5000, random) });
   }
 
   function drawBird(bird) {
@@ -366,7 +366,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
       const tree = pick(standing().filter((plant) => plant.kind === TREE));
       if (!tree?.forks.length) return false;
       const fork = pick(tree.forks);
-      const web = weave(fork, between(9, 14));
+      const web = weave(fork, between(9, 14, random));
       if (!web) continue;
       const g = group();
       Object.assign(spider, { state: "building", host: tree, fork, web, built: 0, next: clock, g, tilt: 0, speed: 0 });
@@ -425,7 +425,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     }
     if ((larva.state === "crawl" || larva.state === "cocoon") && !alive(larva.host)) {
       larva.el.remove();
-      Object.assign(larva, { state: "away", until: clock + between(20_000, 60_000) });
+      Object.assign(larva, { state: "away", until: clock + between(20_000, 60_000, random) });
       return;
     }
     if (larva.state === "crawl" && clock >= larva.until) {
@@ -468,7 +468,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     if (fly.state === "gone") {
       if (gap < 6 || fly.x < -20 || fly.x > width + 20 || fly.y < -20) {
         fly.el.remove();
-        Object.assign(fly, { state: "away", until: clock + between(20_000, 60_000) });
+        Object.assign(fly, { state: "away", until: clock + between(20_000, 60_000, random) });
       }
     } else if (gap < 2) Object.assign(fly, { state: "sip", until: clock + 1500, vx: 0, vy: 0 });
   }
@@ -494,9 +494,10 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
 
   function moveShrooms() {
     if (shrooms.length < visitors.mushroom && clock >= nextShroom) {
-      const x = findShade(garden, width, [...shrooms.map((shroom) => shroom.x), ...standing().map((plant) => plant.base)]);
-      if (x !== null) shrooms.push({ x, born: clock, dies: clock + between(60_000, 150_000), size: 0.8 + Math.random() * 0.5, el: shape(MUSHROOM) });
-      nextShroom = clock + between(8000, 25_000);
+      const x = findShade(garden, width, [...shrooms.map((shroom) => shroom.x), ...standing().map((plant) => plant.base)], random);
+      if (x !== null)
+        shrooms.push({ x, born: clock, dies: clock + between(60_000, 150_000, random), size: 0.8 + random() * 0.5, el: shape(MUSHROOM) });
+      nextShroom = clock + between(8000, 25_000, random);
     }
     shrooms = shrooms.filter((shroom) => {
       if (clock < shroom.dies) return true;
@@ -517,7 +518,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
       : kind === "fluff"
         ? { fill: "none", "stroke-width": 0.6 }
         : {};
-    motes.push({ ...type, x, y, vx, vy, age: 0, seed: Math.random() * TAU, el: shape(type.d, attrs) });
+    motes.push({ ...type, x, y, vx, vy, age: 0, seed: random() * TAU, el: shape(type.d, attrs) });
   }
 
   function moveMotes(seconds) {
@@ -527,7 +528,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
       const gone = landed || m.age > m.life || m.x < -10 || m.x > width + 10 || m.y < -10;
       if (!gone) return true;
       m.el.remove();
-      if (landed && Math.random() < m.sow) sow(m.x, m.kinds);
+      if (landed && random() < m.sow) sow(m.x, m.kinds);
       return false;
     });
   }
@@ -548,9 +549,9 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
 
   function blowGust(seconds) {
     if (!gust && clock >= nextGust) {
-      const dir = Math.random() < 0.5 ? 1 : -1;
-      gust = { dir, front: dir > 0 ? -20 : width + 20, strength: 12 + Math.random() * 14 };
-      nextGust = clock + between(25_000, 70_000);
+      const dir = random() < 0.5 ? 1 : -1;
+      gust = { dir, front: dir > 0 ? -20 : width + 20, strength: 12 + random() * 14 };
+      nextGust = clock + between(25_000, 70_000, random);
     }
     wind += ((gust ? gust.dir * gust.strength * 1.5 : 0) - wind) * Math.min(1, seconds);
     if (!gust) return;
@@ -603,7 +604,9 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
       for (const bird of birds) {
         const tree = pick(standing().filter((plant) => plant.kind === TREE));
         bird.perch = tree && perchOn(tree);
-        if (bird.perch) Object.assign(bird, { state: "perched", x: bird.perch.x, y: bird.perch.y, until: Infinity, hop: Infinity });
+        if (!bird.perch) continue;
+        Object.assign(bird, { state: "perched", x: bird.perch.x, y: bird.perch.y, until: Infinity, hop: Infinity });
+        bird.el.setAttribute("visibility", "visible");
       }
       for (const spider of spiders) if (spin(spider)) moveSpider(spider, 0);
       for (const larva of larvae) {
@@ -627,7 +630,7 @@ export function inhabit(layer, { width, height, visitors, garden, standing, sow,
     },
     fall(plant) {
       if (plant.puff && !plant.blown) blow(plant);
-      for (const bloom of plant.blooms.slice(0, 6)) if (Math.random() < 0.6) mote("petal", bloom.x, bloom.y);
+      for (const bloom of plant.blooms.slice(0, 6)) if (random() < 0.6) mote("petal", bloom.x, bloom.y);
       for (let i = plant.kind === TREE ? 3 : 1; i > 0 && plant.twigs.length; i--) {
         const twig = pick(plant.twigs);
         mote("seed", twig.x, twig.y);
