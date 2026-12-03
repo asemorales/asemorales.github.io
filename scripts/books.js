@@ -44,6 +44,7 @@ const IMAGE_MIN = 300;
 const IMAGE_HEIGHT = 400;
 const IMAGE_WIDEST = 4 / 3;
 const SYNCED = ["Open Library", "Readwise"];
+const FIRST_YEAR = 2000;
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const text = (value) => (value ?? "").replace(/\s+/g, " ").trim();
@@ -65,6 +66,10 @@ export function parseShelf(entries, shelf) {
     };
   });
 }
+
+export const parseYear = (html) => new Set([...html.matchAll(/href="\/works\/(OL\d+W)/g)].map((m) => m[1]));
+
+export const finishDate = (logged, year) => (year && !logged?.startsWith(year) ? year : logged);
 
 const key = (value) => (value ?? "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
@@ -298,6 +303,16 @@ async function fetchShelves(user) {
   return books;
 }
 
+async function fetchYears(user) {
+  const years = {};
+  for (let year = FIRST_YEAR; year <= new Date().getFullYear(); year++) {
+    const res = await request(`${OPEN_LIBRARY}/people/${user}/books/already-read/year/${year}`, IDENTIFIED);
+    if (!res.ok) return null;
+    for (const id of parseYear(await res.text())) years[id] = String(year);
+  }
+  return years;
+}
+
 async function fetchReader(token) {
   const documents = [];
   let cursor = "";
@@ -418,6 +433,8 @@ async function lookUp(book, { edition, cover: logged }, refresh) {
 /** Books from Open Library. A cached book keeps its title, author, description, and dates. Only new books are looked up, or the covers of every book on a refresh. */
 async function openLibrary(user, cached, save, refresh) {
   const books = await fetchShelves(user);
+  const years = await fetchYears(user);
+  if (!years) console.warn("An Open Library yearly page failed, so sync kept the cached finish dates.");
   await fs.mkdir(COVERS, { recursive: true });
   const data = {};
   let looked = 0;
@@ -433,8 +450,10 @@ async function openLibrary(user, cached, save, refresh) {
         await save(data);
       }
     }
-    const kept = known && { title: known.title, author: known.author, added: known.added, read: known.shelf === book.shelf ? known.read : book.read };
-    data[book.url] = { ...book, ...kept, description, source: "Open Library" };
+    const logged = known?.shelf === book.shelf ? (known.read ?? book.read) : book.read;
+    const read = book.shelf === "read" ? finishDate(logged, years?.[book.cover]) : logged;
+    const kept = known && { title: known.title, author: known.author, added: known.added };
+    data[book.url] = { ...book, ...kept, read, description, source: "Open Library" };
   }
   console.log(`Read ${books.length} book(s) from Open Library and looked up ${looked}.`);
   return data;

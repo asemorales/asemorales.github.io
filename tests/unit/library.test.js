@@ -7,6 +7,7 @@ import {
   cleanAuthor,
   cleanTitle,
   describe as summarize,
+  finishDate,
   imageSize,
   paperId,
   parseArxiv,
@@ -14,6 +15,7 @@ import {
   parseReader,
   parseShelf,
   parseSiteName,
+  parseYear,
   syncLibrary,
 } from "../../scripts/books.js";
 import { sync, SyncError } from "../../scripts/sync.js";
@@ -155,6 +157,16 @@ describe("parseShelf", () => {
       read: null,
       lookup: { edition: null, cover: null },
     });
+  });
+
+  it("dates a book by its check-in year when it was logged as read in another year", () => {
+    expect([...parseYear('<a href="/works/OL1W/A?edition=x"></a><a href="/works/OL1W/A"></a><a href="/works/OL2W/B"></a>')]).toEqual([
+      "OL1W",
+      "OL2W",
+    ]);
+    expect(finishDate("2026-11-30", "2013")).toBe("2013");
+    expect(finishDate("2013-05-01", "2013")).toBe("2013-05-01");
+    expect(finishDate("2026-11-30", undefined)).toBe("2026-11-30");
   });
 
   it("cuts an Open Library description down to plain text", () => {

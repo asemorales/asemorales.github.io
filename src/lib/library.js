@@ -134,7 +134,7 @@ export function shelve(books, library) {
       skip: !!entry.skip,
       owned: !!entry.owned,
       after: entry.after ?? [],
-      finished: entry.status === "read" ? (entry.finished ?? book.read ?? null) : null,
+      finished: entry.status === "read" ? (book.read ?? entry.finished ?? null) : null,
     };
   });
 }
