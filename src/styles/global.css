@@ -1283,6 +1283,9 @@
   .library h2 {
     @apply mt-10 mb-3 flex items-baseline gap-3 text-xl sm:text-2xl;
   }
+  .library h3 {
+    @apply mt-6 mb-3 flex items-baseline gap-3 text-lg sm:text-xl;
+  }
   .library .count {
     @apply font-mono text-sm font-normal text-dim lining-nums;
   }

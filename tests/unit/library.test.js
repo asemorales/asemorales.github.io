@@ -36,14 +36,14 @@ ${HEAD}
 ## Read
 
 ${HEAD}
-| [Done](${URL}/OL3W) | Cy Scribe | Book | Open Library | #logic |
+| [Done](${URL}/OL3W) | Cy Scribe | Book | Open Library | #logic #Analytical |
 | [Undated](${URL}/OL4W) | Di Penn | Book | Open Library | |
 | [A \\| Paper](https://example.org/wiki/Proof_%28logic%29) | | Research article | Readwise | #logic |
 `;
 const PAPER = "https://example.org/wiki/Proof_%28logic%29";
 
 describe("parseLibrary", () => {
-  it("reads the status from the heading, and the tags, marks, and prerequisites from the row", () => {
+  it("reads the status from the heading, and the tags, marks, reading level, and prerequisites from the row", () => {
     expect(parseLibrary(LIBRARY)).toEqual({
       problems: [],
       entries: {
@@ -58,7 +58,7 @@ describe("parseLibrary", () => {
           owned: true,
           after: [`${URL}/OL3W`, `${URL}/OL1W`],
         },
-        [`${URL}/OL3W`]: { title: "Done", author: "Cy Scribe", status: "read", type: "book", tags: ["logic"] },
+        [`${URL}/OL3W`]: { title: "Done", author: "Cy Scribe", status: "read", type: "book", tags: ["logic"], level: "analytical" },
         [`${URL}/OL4W`]: { title: "Undated", author: "Di Penn", status: "read", type: "book", tags: [] },
         [PAPER]: { title: "A | Paper", author: "", status: "read", type: "article", tags: ["logic"] },
       },
@@ -355,7 +355,7 @@ describe("shelve", () => {
     expect(shelved.map((b) => b.recent)).toEqual(["2026-01-01", "2026-02-02", "2026-03-03"]);
   });
 
-  it("takes the title, author, status, type, tags, and cover from the vault, and leaves out an unlisted item or a copy", () => {
+  it("takes the title, author, status, level, type, tags, and cover from the vault, reads an untagged read item inspectionally, and leaves out an unlisted item or a copy", () => {
     expect(shelve(books, { [READER]: listed[READER] })).toHaveLength(1);
     expect(shelve(books, { [READER]: { ...listed[READER], copy: true } })).toHaveLength(0);
     const [a, b, c] = shelve(books, {
@@ -366,6 +366,7 @@ describe("shelve", () => {
       title: "Ā",
       author: "Ẋ",
       status: "read",
+      level: "inspectional",
       type: "book",
       tags: ["mine"],
       finished: "2026-04-04",
@@ -388,7 +389,7 @@ describe("shelve", () => {
     expect(c).toMatchObject({ site: "", private: true });
   });
 
-  it("makes a popover card with the author, venue, status, tags, escaped description, and the reasons for a next read before its description", () => {
+  it("makes a popover card with the author, venue, status or reading level, tags, escaped description, and the reasons for a next read before its description", () => {
     const shelved = shelve(books, { [`${URL}/OL1W`]: { title: "A", author: "X", status: "to-read", tags: ["logic", "math"] }, ...listed });
     const picks = [{ book: shelved[0], parts: [{ name: "Genre", why: "<b>" }] }];
     const cards = bookCards(shelved, picks);
@@ -402,8 +403,8 @@ describe("shelve", () => {
         { paragraphs: ["&lt;i&gt;d&lt;/i&gt;"] },
       ],
     });
-    expect(cards["https://www.example.org/b"].meta).toEqual(["Y", "J, 2020", "Read"]);
-    expect(cards[READER]).toEqual({ title: "C", meta: ["Read"], paragraphs: [] });
+    expect(cards["https://www.example.org/b"].meta).toEqual(["Y", "J, 2020", "Read inspectionally"]);
+    expect(cards[READER]).toEqual({ title: "C", meta: ["Read inspectionally"], paragraphs: [] });
   });
 });
 
@@ -546,7 +547,7 @@ describe("sync", () => {
         after: [`${URL}/OL3W`, `${URL}/OL1W`],
         cover: "Skipped Vol.png",
       },
-      [`${URL}/OL3W`]: { title: "Done", author: "Cy Scribe", status: "read", type: "book", tags: ["logic"] },
+      [`${URL}/OL3W`]: { title: "Done", author: "Cy Scribe", status: "read", type: "book", tags: ["logic"], level: "analytical" },
       [`${URL}/OL4W`]: { title: "Undated", author: "Di Penn", status: "read", type: "book", tags: [] },
       [PAPER]: { title: "A | Paper", author: "", status: "read", type: "article", tags: ["logic"] },
     });

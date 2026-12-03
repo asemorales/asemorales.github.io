@@ -48,13 +48,15 @@ test.describe("library", () => {
     const links = page.locator("nav.toc a");
     expect(await links.count()).toBeGreaterThan(0);
     for (const href of await links.evaluateAll((all) => all.map((a) => a.getAttribute("href")))) {
-      await expect(page.locator(`h2${href}`)).toBeVisible();
+      await expect(page.locator(`:is(h2, h3)${href}`)).toBeVisible();
     }
     await expect(page.locator('main [href^="https://read.readwise.io"]')).toHaveCount(0);
     if (viewport!.width < 1200) return;
     if (javaScriptEnabled) {
       await page.locator("#next + .shelf .book").first().hover();
       await expect(page.locator("#link-popover .popover-reasons dt").first()).toBeVisible();
+      await page.locator(".library h3 a").first().hover();
+      await expect(page.locator("#link-popover")).toContainText("Wikipedia");
     }
     const right = (sel: string) => page.locator(sel).evaluate((el) => el.getBoundingClientRect().right);
     expect(await right(".library-wide")).toBeGreaterThan((await right(".library .column")) + 100);

@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { decodeHTML } from "entities";
 import { clip } from "../src/lib/summary.js";
+import { LEVEL_URL } from "../src/lib/library.js";
 import { classify, notesByLink } from "../src/lib/links.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -129,8 +130,8 @@ async function main(refresh) {
   const files = (await fs.readdir(NOTES)).filter((f) => f.endsWith(".md"));
   const notes = await Promise.all(files.map(async (f) => [f, await fs.readFile(path.join(NOTES, f), "utf8")]));
   const byLink = notesByLink(notes);
-  const usedIn = (url) => `(in ${byLink.get(url).join(", ")})`;
-  const linked = [...byLink.keys()].sort();
+  const usedIn = (url) => `(in ${byLink.get(url)?.join(", ") ?? "the library"})`;
+  const linked = [...new Set([...byLink.keys(), ...Object.values(LEVEL_URL)])].sort();
   const next = {};
   const warnings = [];
   for (const url of linked) {

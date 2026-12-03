@@ -6,7 +6,7 @@ import linkStatus from "../data/links-status.json";
 import { archived } from "../lib/dead-links.js";
 import { GLOSSARY } from "../lib/glossary.js";
 import { day } from "../lib/date.js";
-import { bookCards, nextReads, shelve } from "../lib/library.js";
+import { bookCards, LEVEL_LABEL, LEVEL_URL, nextReads, shelve } from "../lib/library.js";
 import { linkedSources } from "../lib/notes";
 import type { CardText } from "../types";
 import { headingCards, linkCard, noteCard, paragraphHtml, termCards } from "../lib/popovers.js";
@@ -39,6 +39,15 @@ export async function GET() {
       out[url] = card;
       if (dead) out[dead.href] = card;
     }
+  }
+  for (const [level, url] of Object.entries(LEVEL_URL)) {
+    out[url] ??= linkCard({
+      url,
+      text: LEVEL_LABEL[level as keyof typeof LEVEL_LABEL],
+      card: (cards as Record<string, { title: string; meta: string[]; text: string }>)[url],
+      annotation: undefined,
+      deadSince: undefined,
+    });
   }
   (Object.values(out) as CardText[]).forEach(renderText);
   const shelved = shelve(books, library);

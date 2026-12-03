@@ -491,6 +491,24 @@
     "meta": ["Wikipedia"],
     "text": "Homophily is a concept in sociology describing the tendency of individuals to associate and bond with similar others, as in the proverb \"birds of a feather flock together\". The presence of homophily has been discovered in a vast array of network studies: over 100 studies have observed homophily in some form or another, and they establish that similarity is associated with connection."
   },
+  "https://en.wikipedia.org/wiki/How_to_Read_a_Book#Analytical_reading": {
+    "kind": "wikipedia",
+    "title": "Analytical reading",
+    "meta": ["Wikipedia", "How to Read a Book"],
+    "text": "Analytical reading aims to understand a single book thoroughly. It is also referred to as thorough reading or complete reading."
+  },
+  "https://en.wikipedia.org/wiki/How_to_Read_a_Book#Inspectional_reading": {
+    "kind": "wikipedia",
+    "title": "Inspectional reading",
+    "meta": ["Wikipedia", "How to Read a Book"],
+    "text": "The aim of inspectional reading is to form a grasp of a book's topic, structure, and main arguments within a limited amount of time. This level of reading seeks to answer the question \"What is the book about?\" in a short amount of time. This may be done, for instance, by inspecting the book's title, table of contents, index, and selected titles."
+  },
+  "https://en.wikipedia.org/wiki/How_to_Read_a_Book#Syntopical_reading": {
+    "kind": "wikipedia",
+    "title": "Syntopical reading",
+    "meta": ["Wikipedia", "How to Read a Book"],
+    "text": "Syntopical reading aims to form an objective analysis of a subject by reading multiple books on the same subject. Syntopical reading is commonly done as a step in conducting research, while writing a literature review."
+  },
   "https://en.wikipedia.org/wiki/Hybrid_regime#Semi-democracy": {
     "kind": "wikipedia",
     "title": "Hybrid regime",

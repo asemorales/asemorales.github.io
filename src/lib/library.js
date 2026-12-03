@@ -2,6 +2,11 @@ import { escapeText } from "entities";
 
 export const STATUSES = ["reading", "to-read", "read", "stopped"];
 export const STATUS_LABEL = { reading: "Currently reading", "to-read": "To read", read: "Read", stopped: "Stopped reading" };
+export const LEVELS = ["syntopical", "analytical", "inspectional"];
+export const LEVEL_LABEL = { syntopical: "Read syntopically", analytical: "Read analytically", inspectional: "Read inspectionally" };
+export const LEVEL_URL = Object.fromEntries(
+  LEVELS.map((level) => [level, `https://en.wikipedia.org/wiki/How_to_Read_a_Book#${level[0].toUpperCase()}${level.slice(1)}_reading`]),
+);
 export const bookUrl = (id) => `https://openlibrary.org/works/${id}`;
 export const SOURCES = ["Open Library", "Readwise", "Goodreads"];
 export const itemCount = (n) => `(${n} ${n === 1 ? "item" : "items"})`;
@@ -16,6 +21,7 @@ const SUGGESTIONS = 7;
 const LINK = /\[.*?\]\((https?:\/\/[^)\s]+)\)/g;
 const TITLE = /^\[(.*)\]\((https?:\/\/[^)\s]+)\)$/;
 const FLAGS = ["skip", "owned", "copy"];
+const UNTAGGED_LEVEL = "inspectional";
 const HEADER = ["Title", "Author", "Type", "Source", "Tags"];
 const HEADINGS = STATUSES.map((s) => `"${STATUS_LABEL[s]}"`).join(", ");
 const PRIVATE = /^https:\/\/read\.readwise\.io\//;
@@ -98,12 +104,14 @@ export function parseLibrary(markdown) {
     const after = [...marks.matchAll(LINK)].map((link) => linkKey(link[1]));
     const rest = marks.replace(LINK, "");
     const tags = [...new Set([...rest.matchAll(/#([\w-]+)/g)].map((t) => t[1].toLowerCase()))];
+    const level = LEVELS.find((l) => tags.includes(l));
     entries[linkKey(m[2])] = {
       title: m[1],
       author,
       status,
       type,
-      tags: tags.filter((t) => !FLAGS.includes(t)),
+      tags: tags.filter((t) => !FLAGS.includes(t) && !LEVELS.includes(t)),
+      ...(level && { level }),
       ...Object.fromEntries(FLAGS.filter((flag) => tags.includes(flag)).map((flag) => [flag, true])),
       ...(after.length && { after }),
     };
@@ -132,6 +140,7 @@ export function shelve(books, library) {
       description: book.description,
       added: book.added,
       status: entry.status,
+      level: entry.status === "read" ? (entry.level ?? UNTAGGED_LEVEL) : null,
       type: entry.type,
       tags: entry.tags,
       skip: !!entry.skip,
@@ -154,7 +163,7 @@ export function bookCards(shelved, picks = []) {
       const paragraphs = b.description ? [escapeText(b.description)] : [];
       const card = {
         title: b.title,
-        meta: [b.author, [b.venue, b.year].filter(Boolean).join(", "), STATUS_LABEL[b.status]].filter(Boolean),
+        meta: [b.author, [b.venue, b.year].filter(Boolean).join(", "), b.level ? LEVEL_LABEL[b.level] : STATUS_LABEL[b.status]].filter(Boolean),
         ...(b.tags.length && { tags: b.tags }),
         paragraphs,
       };

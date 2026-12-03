@@ -6,7 +6,7 @@ import library from "../data/library.json";
 import Base from "../layouts/Base.astro";
 import { day } from "../lib/date.js";
 import { description } from "../lib/summary.js";
-import { itemCount, nextReads, shelve, STATUS_LABEL, STATUSES, TYPE_LABEL, TYPES } from "../lib/library.js";
+import { itemCount, LEVEL_LABEL, LEVEL_URL, LEVELS, nextReads, shelve, STATUS_LABEL, STATUSES, TYPE_LABEL, TYPES } from "../lib/library.js";
 
 interface Shelved {
   url: string;
@@ -16,6 +16,7 @@ interface Shelved {
   site: string;
   private: boolean;
   status: string;
+  level: string | null;
   type: string;
   tags: string[];
   finished: string | null;
@@ -26,9 +27,17 @@ const Introduction = introduction && (await render(introduction)).Content;
 const all = (shelve(books, library) as Shelved[]).sort((a, b) => b.recent.localeCompare(a.recent) || a.title.localeCompare(b.title));
 const byStatus = Map.groupBy(all, (b) => b.status);
 const read = byStatus.get("read") ?? [];
+const byLevel = Map.groupBy(read, (b) => b.level);
 const last = read.find((b) => b.finished);
 const picks = nextReads(all, day(new Date())) as { book: Shelved }[];
-const count = (status: string) => byStatus.get(status)?.length ?? 0;
+const shelves = STATUSES.map((status) => ({
+  id: status,
+  label: STATUS_LABEL[status as keyof typeof STATUS_LABEL],
+  books: byStatus.get(status) ?? [],
+  levels: (status === "read" ? LEVELS : [])
+    .map((level) => ({ id: level, label: LEVEL_LABEL[level as keyof typeof LEVEL_LABEL], href: LEVEL_URL[level], books: byLevel.get(level) ?? [] }))
+    .filter((level) => level.books.length),
+})).filter((shelf) => shelf.books.length);
 const tags = [...new Set(all.flatMap((b) => b.tags))].sort();
 ---
 
@@ -42,9 +51,18 @@ const tags = [...new Set(all.flatMap((b) => b.tags))].sort();
             <a href="#next">Next to read</a>
           </li>
         )}
-        {STATUSES.filter(count).map((status) => (
+        {shelves.map((shelf) => (
           <li>
-            <a href={`#status-${status}`}>{STATUS_LABEL[status as keyof typeof STATUS_LABEL]}</a>
+            <a href={`#status-${shelf.id}`}>{shelf.label}</a>
+            {shelf.levels.length > 0 && (
+              <ol>
+                {shelf.levels.map((level) => (
+                  <li>
+                    <a href={`#status-${level.id}`}>{level.label}</a>
+                  </li>
+                ))}
+              </ol>
+            )}
           </li>
         ))}
       </ol>
@@ -104,12 +122,23 @@ const tags = [...new Set(all.flatMap((b) => b.tags))].sort();
           <Shelf books={picks.map(({ book }) => book)} />
         </section>
       )}
-      {STATUSES.filter(count).map((status) => (
-        <section aria-labelledby={`status-${status}`}>
-          <h2 id={`status-${status}`}>
-            {STATUS_LABEL[status as keyof typeof STATUS_LABEL]} <span class="count">{itemCount(count(status))}</span>
+      {shelves.map(({ id, label, books, levels }) => (
+        <section aria-labelledby={`status-${id}`}>
+          <h2 id={`status-${id}`}>
+            {label} <span class="count">{itemCount(books.length)}</span>
           </h2>
-          <Shelf books={byStatus.get(status)!} last={last} />
+          {levels.length ? (
+            levels.map((level) => (
+              <section aria-labelledby={`status-${level.id}`}>
+                <h3 id={`status-${level.id}`}>
+                  <a href={level.href}>{level.label}</a> <span class="count">{itemCount(level.books.length)}</span>
+                </h3>
+                <Shelf books={level.books} last={last} />
+              </section>
+            ))
+          ) : (
+            <Shelf books={books} last={last} />
+          )}
         </section>
       ))}
     </div>
