@@ -45,6 +45,7 @@ const IMAGE_HEIGHT = 400;
 const IMAGE_WIDEST = 4 / 3;
 const SYNCED = ["Open Library", "Readwise"];
 const FIRST_YEAR = 2000;
+const POINTER = /^see(?: work)?:?\s+https?:\/\/openlibrary\.org\/works\/(OL\d+W)\S*$/i;
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const text = (value) => (value ?? "").replace(/\s+/g, " ").trim();
@@ -422,7 +423,10 @@ const hasCover = (book) => exists(coverFile(book));
 async function lookUp(book, { edition, cover: logged }, refresh) {
   const found = edition ? await json(`${OPEN_LIBRARY}${edition}.json`, IDENTIFIED) : null;
   const work = describe(found?.description) ? null : await json(`${book.url}.json`, IDENTIFIED);
-  const description = describe(found?.description) || describe(work?.description);
+  const text = describe(found?.description) || describe(work?.description);
+  const other = text.match(POINTER)?.[1];
+  const moved = other && other !== book.cover ? await json(`${OPEN_LIBRARY}/works/${other}.json`, IDENTIFIED) : null;
+  const description = other ? describe(moved?.description) : text;
   const cover = [found?.covers?.[0], logged, work?.covers?.[0]].find((id) => id > 0);
   const image = cover && (refresh || !(await hasCover(book))) && (await request(`https://covers.openlibrary.org/b/id/${cover}-L.jpg`, IDENTIFIED));
   if (image?.ok) await fs.writeFile(coverFile(book), Buffer.from(await image.arrayBuffer()));
@@ -442,9 +446,10 @@ async function openLibrary(user, cached, save, refresh) {
     console.log(`  Open Library, ${STATUS_LABEL[book.shelf]}: ${[book.title, book.author].filter(Boolean).join(" by ")}`);
     const known = cached[book.url];
     let description = known?.description;
-    if (!known || refresh) {
+    const pointed = POINTER.test(description ?? "");
+    if (!known || refresh || pointed) {
       const found = await lookUp(book, lookup, refresh).catch((e) => console.warn(`  Lookup failed for "${book.title}": ${e.message}`));
-      if (!known) description = found;
+      if (!known || pointed) description = found;
       if (found !== undefined && ++looked % 25 === 0) {
         console.log(`  Looked up ${looked} book(s).`);
         await save(data);
