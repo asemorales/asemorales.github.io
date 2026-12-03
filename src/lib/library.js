@@ -1,7 +1,7 @@
 import { escapeText } from "entities";
 
-export const STATUSES = ["reading", "to-read", "read"];
-export const STATUS_LABEL = { reading: "Currently reading", "to-read": "To read", read: "Read" };
+export const STATUSES = ["reading", "to-read", "read", "stopped"];
+export const STATUS_LABEL = { reading: "Currently reading", "to-read": "To read", read: "Read", stopped: "Stopped reading" };
 export const bookUrl = (id) => `https://openlibrary.org/works/${id}`;
 export const SOURCES = ["Open Library", "Readwise", "Goodreads"];
 export const itemCount = (n) => `(${n} ${n === 1 ? "item" : "items"})`;
@@ -195,7 +195,7 @@ export function suggest(shelved, today) {
     }
   }
 
-  const unread = new Map(shelved.filter((b) => b.status !== "read").map((b) => [b.url, b]));
+  const unread = new Map(shelved.filter((b) => b.status === "reading" || b.status === "to-read").map((b) => [b.url, b]));
   const prerequisites = (book) => {
     const next = [...unread.values()].find((b) => b.after.includes(book.url));
     if (next) return { score: 1, why: `before ${next.title}` };
