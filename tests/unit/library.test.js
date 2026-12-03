@@ -149,6 +149,7 @@ describe("parseShelf", () => {
         shelf: "read",
         added: "2024-03-01",
         read: "2024-03-01",
+        accessed: "2024-03-01",
         lookup: { edition: "/books/OL1M", cover: 7 },
       },
     ]);
@@ -246,6 +247,7 @@ describe("parseReader", () => {
       shelf: "to-read",
       added: "2026-01-02",
       read: null,
+      accessed: "2026-03-04",
     });
     expect(upload).toMatchObject({ url: "https://read.readwise.io/read/abc", author: "", siteName: "", image: null });
     expect(opened.shelf).toBe("reading");
@@ -335,13 +337,23 @@ describe("shelve", () => {
       added: "2026-01-01",
       read: "2026-02-02",
     },
-    [READER]: { title: "C", author: "", description: "", shelf: "read", added: "2026-01-01", read: null },
+    [READER]: { title: "C", author: "", description: "", shelf: "read", added: "2026-01-01", read: null, accessed: "2026-03-03" },
   };
 
   const listed = {
     "https://www.example.org/b": { title: "B", author: "Y", status: "read", tags: [] },
     [READER]: { title: "C", author: "", status: "read", tags: [] },
   };
+
+  it("dates each item by when it was finished, preferring the fetched date, or else by when it was last opened or added", () => {
+    const b = { ...listed["https://www.example.org/b"], finished: "2026-09-09" };
+    const shelved = shelve(books, {
+      [`${URL}/OL1W`]: { title: "A", author: "X", status: "to-read", tags: [] },
+      "https://www.example.org/b": b,
+      [READER]: listed[READER],
+    });
+    expect(shelved.map((b) => b.recent)).toEqual(["2026-01-01", "2026-02-02", "2026-03-03"]);
+  });
 
   it("takes the title, author, status, type, tags, and cover from the vault, and leaves out an unlisted item or a copy", () => {
     expect(shelve(books, { [READER]: listed[READER] })).toHaveLength(1);

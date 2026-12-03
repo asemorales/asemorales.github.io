@@ -63,6 +63,7 @@ export function parseShelf(entries, shelf) {
       shelf,
       added: date(logged_date),
       read: shelf === "read" ? date(logged_date) : null,
+      accessed: date(logged_date),
       lookup: { edition: logged_edition ?? null, cover: work.cover_id ?? null },
     };
   });
@@ -131,6 +132,7 @@ export function parseReader(documents) {
         shelf,
         added: date(d.saved_at),
         read: shelf === "read" ? date((d.location === "archive" ? d.last_moved_at : d.last_opened_at) ?? d.saved_at) : null,
+        accessed: date(d.last_opened_at),
       };
     });
 }
@@ -499,7 +501,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       .then((documents) =>
         documents.map((d) => {
           const known = cached[d.url];
-          return known ? { ...known, image: d.image, shelf: d.shelf, read: known.shelf === d.shelf ? known.read : d.read } : d;
+          return known ? { ...known, image: d.image, shelf: d.shelf, accessed: d.accessed, read: known.shelf === d.shelf ? known.read : d.read } : d;
         }),
       )
       .then((documents) => lookUpPapers(documents, isNew))

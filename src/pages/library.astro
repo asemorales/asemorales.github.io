@@ -19,12 +19,13 @@ interface Shelved {
   type: string;
   tags: string[];
   finished: string | null;
+  recent: string;
 }
 const introduction = await getEntry("library", "library");
 const Introduction = introduction && (await render(introduction)).Content;
-const all = (shelve(books, library) as Shelved[]).sort((a, b) => a.title.localeCompare(b.title));
+const all = (shelve(books, library) as Shelved[]).sort((a, b) => b.recent.localeCompare(a.recent) || a.title.localeCompare(b.title));
 const byStatus = Map.groupBy(all, (b) => b.status);
-const read = (byStatus.get("read") ?? []).sort((a, b) => (b.finished ?? "").localeCompare(a.finished ?? ""));
+const read = byStatus.get("read") ?? [];
 const last = read.find((b) => b.finished);
 const picks = nextReads(all, day(new Date())) as { book: Shelved }[];
 const count = (status: string) => byStatus.get(status)?.length ?? 0;

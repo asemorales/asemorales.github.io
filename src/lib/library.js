@@ -111,11 +111,14 @@ export function parseLibrary(markdown) {
   return { entries, problems };
 }
 
+const latest = (...dates) => dates.filter(Boolean).sort().at(-1) ?? "";
+
 /** The fetched items that the vault lists and does not mark as copies, with the vault's title, author, status, tags, and cover. */
 export function shelve(books, library) {
   return Object.entries(books).flatMap(([url, book]) => {
     const entry = library[url];
     if (!entry || entry.copy) return [];
+    const finished = entry.status === "read" ? (book.read ?? entry.finished ?? null) : null;
     return {
       url,
       cover: entry.cover ?? book.cover,
@@ -134,7 +137,8 @@ export function shelve(books, library) {
       skip: !!entry.skip,
       owned: !!entry.owned,
       after: entry.after ?? [],
-      finished: entry.status === "read" ? (book.read ?? entry.finished ?? null) : null,
+      finished,
+      recent: finished ?? latest(book.accessed, book.added),
     };
   });
 }
