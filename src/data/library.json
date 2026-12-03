@@ -2346,14 +2346,6 @@
     "tags": ["genetics", "evolution"],
     "owned": true
   },
-  "https://openlibrary.org/works/OL3923600W": {
-    "title": "A Pattern Language",
-    "author": "Christopher Alexander",
-    "status": "to-read",
-    "type": "book",
-    "tags": ["architecture", "aesthetics"],
-    "owned": true
-  },
   "https://openlibrary.org/works/OL14909099W": {
     "title": "Debt",
     "author": "David Graeber",
@@ -2567,14 +2559,6 @@
     "status": "to-read",
     "type": "book",
     "tags": ["education", "math-education", "computer-science"],
-    "owned": true
-  },
-  "https://openlibrary.org/works/OL272388W": {
-    "title": "The Gulag Archipelago",
-    "author": "Aleksandr Solzhenitsyn",
-    "status": "to-read",
-    "type": "book",
-    "tags": ["history", "politics", "memoir"],
     "owned": true
   },
   "https://openlibrary.org/works/OL27812526W": {
@@ -5358,12 +5342,27 @@
     "type": "book",
     "tags": ["poetry", "fiction", "classic", "how-to-read-a-book-list"]
   },
+  "https://openlibrary.org/works/OL57167W": {
+    "title": "Time for Life: The Surprising Ways Americans Use Their Time",
+    "author": "John P. Robinson, Geoffrey Godbey",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["sociology", "statistics"]
+  },
+  "https://www.metaculus.com/notebooks/15760/wisdom-of-the-crowd-vs-the-best-of-the-best-of-the-best/": {
+    "title": "Wisdom of the Crowd vs. the Best of the Best of the Best",
+    "author": "",
+    "status": "to-read",
+    "type": "website",
+    "tags": ["probability", "statistics", "rationality"]
+  },
   "https://openlibrary.org/works/OL17091839W": {
     "title": "The Martian",
     "author": "Andy Weir",
     "status": "read",
     "type": "book",
     "tags": ["fiction", "sci-fi"],
+    "level": "analytical",
     "owned": true
   },
   "https://www.goodreads.com/book/show/54961012": {
@@ -5371,7 +5370,9 @@
     "author": "Thomas Nagel",
     "status": "read",
     "type": "book",
-    "tags": ["philosophy", "essays"]
+    "tags": ["philosophy", "essays"],
+    "level": "analytical",
+    "copy": true
   },
   "https://openlibrary.org/works/OL137915W": {
     "title": "Teaching as a Subversive Activity",
@@ -5402,6 +5403,7 @@
     "status": "read",
     "type": "book",
     "tags": ["ai", "politics"],
+    "level": "analytical",
     "finished": "2026-10-31"
   },
   "https://openlibrary.org/works/OL2936542W": {
@@ -5410,6 +5412,7 @@
     "status": "read",
     "type": "book",
     "tags": ["complexity"],
+    "level": "analytical",
     "owned": true,
     "finished": "2026-10-31"
   },
@@ -5419,6 +5422,7 @@
     "status": "read",
     "type": "book",
     "tags": ["physics", "math", "essays"],
+    "level": "analytical",
     "finished": "2026-10-31"
   },
   "https://openlibrary.org/works/OL15408648W": {
@@ -5435,6 +5439,7 @@
     "status": "read",
     "type": "book",
     "tags": ["philosophy", "religion", "classic", "how-to-read-a-book-list"],
+    "level": "analytical",
     "finished": "2026-10-31"
   },
   "https://openlibrary.org/works/OL2815702W": {
@@ -5442,7 +5447,8 @@
     "author": "Frida Kahlo",
     "status": "read",
     "type": "book",
-    "tags": ["art", "memoir"]
+    "tags": ["art", "memoir"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL4781294W": {
     "title": "Introduction to Algorithms",
@@ -5456,7 +5462,8 @@
     "author": "G. H. Hardy",
     "status": "read",
     "type": "book",
-    "tags": ["math", "essays", "memoir"]
+    "tags": ["math", "essays", "memoir"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL37935703W": {
     "title": "Foundational Papers in Complexity Science: Volume 1",
@@ -5464,6 +5471,7 @@
     "status": "read",
     "type": "book",
     "tags": ["complexity", "paper", "favorites"],
+    "level": "syntopical",
     "owned": true
   },
   "https://openlibrary.org/works/OL2927329W": {
@@ -5472,6 +5480,7 @@
     "status": "read",
     "type": "book",
     "tags": ["computer-science", "logic", "textbook"],
+    "level": "analytical",
     "owned": true,
     "after": ["https://openlibrary.org/works/OL33370820W"],
     "finished": "2026-09-24"
@@ -5481,21 +5490,24 @@
     "author": "Malcolm Gladwell",
     "status": "read",
     "type": "book",
-    "tags": ["sociology", "psychology"]
+    "tags": ["sociology", "psychology"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL1230715W": {
     "title": "The Plague",
     "author": "Albert Camus",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "philosophy"]
+    "tags": ["fiction", "philosophy"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL100672W": {
     "title": "Candide",
     "author": "Voltaire",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic", "philosophy", "how-to-read-a-book-list"]
+    "tags": ["fiction", "classic", "philosophy", "how-to-read-a-book-list"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL244537W": {
     "title": "The Art of War",
@@ -5509,7 +5521,8 @@
     "author": "Mark Twain",
     "status": "read",
     "type": "book",
-    "tags": ["memoir", "classic"]
+    "tags": ["memoir", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL1966485W": {
     "title": "The God Delusion: A Study of Religious Belief and Skepticism",
@@ -5523,7 +5536,8 @@
     "author": "Ray Bradbury",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "sci-fi"]
+    "tags": ["fiction", "sci-fi"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL166894W": {
     "title": "Crime and Punishment",
@@ -5531,6 +5545,7 @@
     "status": "read",
     "type": "book",
     "tags": ["fiction", "classic", "how-to-read-a-book-list"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL63009W": {
@@ -5539,6 +5554,7 @@
     "status": "read",
     "type": "book",
     "tags": ["fiction", "classic"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL24138848W": {
@@ -5546,7 +5562,8 @@
     "author": "Isaac Asimov",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "sci-fi", "short-stories"]
+    "tags": ["fiction", "sci-fi", "short-stories"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL20708586W": {
     "title": "The Precipice",
@@ -5561,84 +5578,96 @@
     "author": "George Orwell",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic", "politics"]
+    "tags": ["fiction", "classic", "politics"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL15456208W": {
     "title": "The Haves and the Have-Nots: A Brief and Idiosyncratic History of Global Inequality",
     "author": "Branko Milanović",
     "status": "read",
     "type": "book",
-    "tags": ["economics", "inequality"]
+    "tags": ["economics", "inequality"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL51831W": {
     "title": "The Republic",
     "author": "Plato",
     "status": "read",
     "type": "book",
-    "tags": ["philosophy", "politics", "classic"]
+    "tags": ["philosophy", "politics", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL1230601W": {
     "title": "The Myth of Sisyphus",
     "author": "Albert Camus",
     "status": "read",
     "type": "book",
-    "tags": ["philosophy", "essays"]
+    "tags": ["philosophy", "essays"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL498556W": {
     "title": "The Metamorphosis",
     "author": "Franz Kafka",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL1230613W": {
     "title": "The Stranger",
     "author": "Albert Camus",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "philosophy"]
+    "tags": ["fiction", "philosophy"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL1865528W": {
     "title": "The Bell Jar",
     "author": "Sylvia Plath",
     "status": "read",
     "type": "book",
-    "tags": ["fiction"]
+    "tags": ["fiction"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL10263W": {
     "title": "The Little Prince",
     "author": "Antoine de Saint-Exupéry",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL274505W": {
     "title": "One Hundred Years of Solitude",
     "author": "Gabriel García Márquez",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL455327W": {
     "title": "Lord of the Flies",
     "author": "William Golding",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL1168083W": {
     "title": "1984",
     "author": "George Orwell",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic", "politics"]
+    "tags": ["fiction", "classic", "politics"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL17930368W": {
     "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
     "author": "James Clear",
     "status": "read",
     "type": "book",
-    "tags": ["self-help", "psychology"]
+    "tags": ["self-help", "psychology"],
+    "level": "analytical"
   },
   "https://violetagordeljevic.substack.com/p/everyone-wants-a-child-like-eileen": {
     "title": "Everyone Wants a Child Like Eileen Gu",
@@ -5654,6 +5683,7 @@
     "status": "read",
     "type": "article",
     "tags": ["complexity", "philosophy-of-science", "paper"],
+    "level": "analytical",
     "finished": "2026-11-05"
   },
   "https://philosophy.as.uky.edu/sites/default/files/The%20Absurd%20-%20Thomas%20Nagel.pdf": {
@@ -5662,6 +5692,7 @@
     "status": "read",
     "type": "article",
     "tags": ["philosophy", "essays", "paper"],
+    "level": "analytical",
     "finished": "2026-11-03"
   },
   "https://arxiv.org/pdf/2606.31877v1": {
@@ -5678,6 +5709,7 @@
     "status": "read",
     "type": "article",
     "tags": ["emergence", "philosophy", "paper"],
+    "level": "analytical",
     "finished": "2026-11-02"
   },
   "https://admiralcloudberg.medium.com/dining-with-death-the-2001-avjet-aspen-crash-608e0056d244": {
@@ -5686,6 +5718,7 @@
     "status": "read",
     "type": "website",
     "tags": ["engineering", "history"],
+    "level": "analytical",
     "finished": "2026-11-02"
   },
   "https://algorithmicbotany.org/papers/abop/abop.lowquality.pdf": {
@@ -5694,6 +5727,7 @@
     "status": "read",
     "type": "book",
     "tags": ["biology", "math", "computer-science"],
+    "level": "analytical",
     "finished": "2026-10-30"
   },
   "https://terrytao.wordpress.com/2026/10/21/mathematics-is-a-subject-for-the-young/": {
@@ -5710,6 +5744,7 @@
     "status": "read",
     "type": "website",
     "tags": ["math", "essays", "favorite"],
+    "level": "analytical",
     "finished": "2026-10-17"
   },
   "https://read.readwise.io/read/01m3qwz8z2gw7yw505nbd5f3f8": {
@@ -5718,6 +5753,7 @@
     "status": "read",
     "type": "article",
     "tags": ["math", "classic", "paper"],
+    "level": "analytical",
     "finished": "2026-09-30"
   },
   "https://read.readwise.io/read/01m3kf2pz5sjvs1bfz7d5tprah": {
@@ -5743,6 +5779,7 @@
     "status": "read",
     "type": "article",
     "tags": ["math", "ai", "paper"],
+    "level": "analytical",
     "finished": "2026-08-20"
   },
   "https://arxiv.org/pdf/2607.24136": {
@@ -5751,6 +5788,7 @@
     "status": "read",
     "type": "article",
     "tags": ["math", "learning", "favorite", "paper"],
+    "level": "analytical",
     "finished": "2026-07-29"
   },
   "https://francisheylighen.substack.com/p/the-hard-problem-of-consciousness": {
@@ -5791,6 +5829,7 @@
     "status": "read",
     "type": "website",
     "tags": ["self-help", "research"],
+    "level": "analytical",
     "finished": "2026-05-25"
   },
   "https://carlhendrick.substack.com/p/the-death-of-the-university-degree": {
@@ -5807,6 +5846,7 @@
     "status": "read",
     "type": "website",
     "tags": ["education", "learning", "favorite"],
+    "level": "analytical",
     "finished": "2026-05-25"
   },
   "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/": {
@@ -5815,6 +5855,7 @@
     "status": "read",
     "type": "website",
     "tags": ["writing", "politics", "essays"],
+    "level": "analytical",
     "finished": "2026-05-19"
   },
   "https://jamilzaki.substack.com/p/you-dont-need-to-write-for-anyone": {
@@ -5831,6 +5872,7 @@
     "status": "read",
     "type": "website",
     "tags": ["ai", "progress"],
+    "level": "analytical",
     "finished": "2026-05-16"
   },
   "https://blog.cosmos-institute.org/p/authors-vs-characters-the-new-class": {
@@ -5847,6 +5889,7 @@
     "status": "read",
     "type": "website",
     "tags": ["economics"],
+    "level": "analytical",
     "finished": "2026-05-14"
   },
   "https://www.noemamag.com/emergence-is-not-engineering": {
@@ -5855,6 +5898,7 @@
     "status": "read",
     "type": "website",
     "tags": ["emergence", "complexity", "biology"],
+    "level": "analytical",
     "finished": "2026-05-04"
   },
   "https://amateurcriticism.substack.com/p/the-kind-of-short-stories-people": {
@@ -5863,6 +5907,7 @@
     "status": "read",
     "type": "website",
     "tags": ["fiction", "writing"],
+    "level": "analytical",
     "finished": "2026-04-26"
   },
   "https://www.tkm.kit.edu/downloads/TKM1_2011_more_is_different_PWA.pdf": {
@@ -5871,6 +5916,7 @@
     "status": "read",
     "type": "article",
     "tags": ["emergence", "complexity", "physics", "paper", "sfi"],
+    "level": "analytical",
     "finished": "2026-11-02"
   },
   "https://sfiscience.substack.com/p/the-biophysics-of-paradigm-change": {
@@ -5879,6 +5925,7 @@
     "status": "read",
     "type": "website",
     "tags": ["complexity", "philosophy-of-science"],
+    "level": "analytical",
     "finished": "2026-04-23"
   },
   "https://www.persuasion.community/p/the-strange-ways-people-actand-how": {
@@ -5887,6 +5934,7 @@
     "status": "read",
     "type": "website",
     "tags": ["evolution", "psychology"],
+    "level": "analytical",
     "finished": "2026-04-21"
   },
   "https://arxiv.org/pdf/2604.09911": {
@@ -5895,6 +5943,7 @@
     "status": "read",
     "type": "article",
     "tags": ["ai", "complexity", "paper"],
+    "level": "analytical",
     "finished": "2026-04-20"
   },
   "https://sfiscience.substack.com/p/the-problem-of-translation-and-semantic": {
@@ -5903,6 +5952,7 @@
     "status": "read",
     "type": "website",
     "tags": ["complexity", "language"],
+    "level": "analytical",
     "finished": "2026-04-20"
   },
   "https://bigthinkmedia.substack.com/p/3-philosophical-debates-from-the": {
@@ -5919,6 +5969,7 @@
     "status": "read",
     "type": "website",
     "tags": ["complexity", "epistemology"],
+    "level": "analytical",
     "finished": "2026-04-20"
   },
   "https://samuelalbanie.com/files/SIGBOVIK23-LLMs_are_Efficient_Publication_Scoopers.pdf": {
@@ -5935,6 +5986,7 @@
     "status": "read",
     "type": "website",
     "tags": ["writing", "language"],
+    "level": "analytical",
     "finished": "2026-04-19"
   },
   "https://www.quantamagazine.org/june-huh-high-school-dropout-wins-the-fields-medal-20220705/#:~:text=This%20preference%20for%20routine%20%E2%80%94,together%20to%20make%20a%20blanket.": {
@@ -5982,70 +6034,80 @@
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL362698W": {
     "title": "As You Like It",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL362694W": {
     "title": "Twelfth Night, or What You Will",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL362695W": {
     "title": "Antony and Cleopatra",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL362427W": {
     "title": "Romeo and Juliet",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL259010W": {
     "title": "A Midsummer Night's Dream",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL362690W": {
     "title": "The Taming of the Shrew",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL258902W": {
     "title": "Macbeth",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL258850W": {
     "title": "Othello",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL9170454W": {
     "title": "Hamlet",
     "author": "William Shakespeare",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL17491992W": {
     "title": "Introducing Kant",
@@ -6061,6 +6123,7 @@
     "status": "read",
     "type": "book",
     "tags": ["fiction"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL93227W": {
@@ -6068,7 +6131,8 @@
     "author": "Dante Alighieri",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic", "religion"]
+    "tags": ["fiction", "classic", "religion"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL17713267W": {
     "title": "Deep Work",
@@ -6076,6 +6140,7 @@
     "status": "read",
     "type": "book",
     "tags": ["self-help", "attention"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL23959209W": {
@@ -6084,6 +6149,7 @@
     "status": "read",
     "type": "book",
     "tags": ["politics", "philippines", "sociology"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL8928012W": {
@@ -6100,14 +6166,7 @@
     "status": "read",
     "type": "book",
     "tags": ["systems-thinking", "complexity"],
-    "owned": true
-  },
-  "https://openlibrary.org/works/OL21690394W": {
-    "title": "Scout Mindset",
-    "author": "Julia Galef",
-    "status": "read",
-    "type": "book",
-    "tags": ["rationality", "psychology", "epistemology"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL19764617W": {
@@ -6116,6 +6175,7 @@
     "status": "read",
     "type": "book",
     "tags": ["self-help", "psychology"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL16568759W": {
@@ -6132,6 +6192,7 @@
     "status": "read",
     "type": "book",
     "tags": ["effective-altruism", "ethics"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL20638197W": {
@@ -6155,42 +6216,49 @@
     "author": "Aristotle",
     "status": "read",
     "type": "book",
-    "tags": ["philosophy", "ethics", "classic"]
+    "tags": ["philosophy", "ethics", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL61982W": {
     "title": "The Odyssey",
     "author": "Homer",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic", "how-to-read-a-book-list"]
+    "tags": ["fiction", "classic", "how-to-read-a-book-list"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL10432709W": {
     "title": "The Brothers Karamazov",
     "author": "Fyodor Dostoevsky",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic", "philosophy", "how-to-read-a-book-list"]
+    "tags": ["fiction", "classic", "philosophy", "how-to-read-a-book-list"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL66554W": {
     "title": "Pride and Prejudice",
     "author": "Jane Austen",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic", "how-to-read-a-book-list"]
+    "tags": ["fiction", "classic", "how-to-read-a-book-list"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL41593929W": {
     "title": "Life on the Mississippi",
     "author": "Mark Twain",
     "status": "read",
     "type": "book",
-    "tags": ["memoir", "history", "classic"]
+    "tags": ["memoir", "history", "classic"],
+    "level": "analytical",
+    "copy": true
   },
   "https://openlibrary.org/works/OL53908W": {
     "title": "Adventures of Huckleberry Finn",
     "author": "Mark Twain",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic", "how-to-read-a-book-list"]
+    "tags": ["fiction", "classic", "how-to-read-a-book-list"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL24156W": {
     "title": "Dr. Jekyll and Mr. Hyde",
@@ -6198,6 +6266,7 @@
     "status": "read",
     "type": "book",
     "tags": ["fiction", "classic"],
+    "level": "analytical",
     "finished": "2026-11-13"
   },
   "https://gwern.net/suzanne-delage#the-story": {
@@ -6206,6 +6275,7 @@
     "status": "read",
     "type": "website",
     "tags": ["fiction", "writing"],
+    "level": "analytical",
     "finished": "2026-11-13"
   },
   "https://www.robinsloan.com/notes/home-cooked-app/": {
@@ -6214,6 +6284,7 @@
     "status": "read",
     "type": "website",
     "tags": ["software", "essays"],
+    "level": "analytical",
     "finished": "2026-11-13"
   },
   "https://minutes.substack.com/p/on-grindslop": {
@@ -6222,6 +6293,7 @@
     "status": "read",
     "type": "website",
     "tags": ["ai", "essays"],
+    "level": "analytical",
     "finished": "2026-11-13"
   },
   "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2": {
@@ -6230,6 +6302,7 @@
     "status": "read",
     "type": "website",
     "tags": ["philosophy", "religion", "classic"],
+    "level": "analytical",
     "finished": "2026-11-13"
   },
   "https://mathstodon.xyz/@tao/113479000564381543": {
@@ -6245,6 +6318,7 @@
     "status": "read",
     "type": "website",
     "tags": ["ai", "economics"],
+    "level": "analytical",
     "finished": "2026-11-13"
   },
   "https://en.wikipedia.org/wiki/Galen": {
@@ -6253,6 +6327,7 @@
     "status": "read",
     "type": "website",
     "tags": ["medicine", "history"],
+    "level": "analytical",
     "finished": "2026-11-13"
   },
   "https://openlibrary.org/works/OL45361W": {
@@ -6260,7 +6335,8 @@
     "author": "Jacob Grimm, Wilhelm Grimm",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "short-stories", "classic"]
+    "tags": ["fiction", "short-stories", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL1069300W": {
     "title": "The Interpretation of Dreams",
@@ -6274,28 +6350,32 @@
     "author": "Arnold M. Ludwig",
     "status": "read",
     "type": "book",
-    "tags": ["psychology", "politics", "leadership"]
+    "tags": ["psychology", "politics", "leadership"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL468431W": {
     "title": "The Great Gatsby",
     "author": "F. Scott Fitzgerald",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "classic"]
+    "tags": ["fiction", "classic"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL18941W": {
     "title": "Fight Club",
     "author": "Chuck Palahniuk",
     "status": "read",
     "type": "book",
-    "tags": ["fiction"]
+    "tags": ["fiction"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL20715162W": {
     "title": "Persepolis 1 & 2",
     "author": "Marjane Satrapi",
     "status": "read",
     "type": "book",
-    "tags": ["memoir", "history", "politics"]
+    "tags": ["memoir", "history", "politics"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL21208765W": {
     "title": "The Boy, the Mole, the Fox and the Horse",
@@ -6303,6 +6383,7 @@
     "status": "read",
     "type": "book",
     "tags": ["fiction", "self-help"],
+    "level": "analytical",
     "finished": "2026-11-14"
   },
   "https://x.com/illscience/status/2076714595994206358/?a=-Az_bsKHcjUBUBSZZw8&s=09&rw_tt_thread=True": {
@@ -6334,7 +6415,8 @@
     "author": "Suzanne Collins",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "sci-fi"]
+    "tags": ["fiction", "sci-fi"],
+    "level": "analytical"
   },
   "https://teredu.substack.com/p/math-20-does-not-exist": {
     "title": "Math 2.0 does not exist",
@@ -6350,6 +6432,7 @@
     "status": "read",
     "type": "website",
     "tags": ["education", "language"],
+    "level": "analytical",
     "finished": "2026-11-24"
   },
   "https://amplesa.substack.com/p/why-biology-wasnt-made-to-last": {
@@ -6358,6 +6441,7 @@
     "status": "read",
     "type": "website",
     "tags": ["biology", "evolution"],
+    "level": "analytical",
     "finished": "2026-11-24"
   },
   "https://www.dwarkesh.com/p/annus-mirabilis": {
@@ -6366,6 +6450,7 @@
     "status": "read",
     "type": "website",
     "tags": ["science", "history", "creativity"],
+    "level": "analytical",
     "finished": "2026-11-24"
   },
   "https://read.readwise.io/read/01m71fp5g8zxnymxy8d99fkvct": {
@@ -6373,7 +6458,8 @@
     "author": "Michael Macnamara, Wietske Kistner",
     "status": "read",
     "type": "website",
-    "tags": ["logic", "writing", "aesthetics"]
+    "tags": ["logic", "writing", "aesthetics"],
+    "level": "analytical"
   },
   "https://davidoks.blog/p/why-the-atm-didnt-kill-bank-teller": {
     "title": "Why ATMs didn’t kill bank teller jobs, but the iPhone did",
@@ -6381,6 +6467,7 @@
     "status": "read",
     "type": "website",
     "tags": ["economics", "technology"],
+    "level": "analytical",
     "finished": "2026-11-24"
   },
   "https://slimemoldtimemold.com/2022/02/17/charter-houses/": {
@@ -6395,7 +6482,8 @@
     "author": "Horace Miner",
     "status": "read",
     "type": "book",
-    "tags": ["anthropology", "sociology", "essays"]
+    "tags": ["anthropology", "sociology", "essays"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL98169W": {
     "title": "On the Genealogy of Morality",
@@ -6409,7 +6497,8 @@
     "author": "Shirley Jackson",
     "status": "read",
     "type": "book",
-    "tags": ["fiction", "short-stories"]
+    "tags": ["fiction", "short-stories"],
+    "level": "analytical"
   },
   "https://www.lesswrong.com/posts/jinzzbPHshif8nmnw/do-not-conquer-what-you-cannot-defend": {
     "title": "Do not conquer what you cannot defend",
@@ -6417,6 +6506,7 @@
     "status": "read",
     "type": "website",
     "tags": ["rationality"],
+    "level": "analytical",
     "finished": "2026-11-25"
   },
   "https://www.lesswrong.com/posts/2TPph4EGZ6trEbtku/explainers-shoot-high-aim-low": {
@@ -6424,7 +6514,8 @@
     "author": "Eliezer Yudkowsky",
     "status": "read",
     "type": "website",
-    "tags": ["writing", "education"]
+    "tags": ["writing", "education"],
+    "level": "analytical"
   },
   "https://gwern.net/doc/science/1986-hamming#footnotes": {
     "title": "You And Your Research",
@@ -6432,6 +6523,7 @@
     "status": "read",
     "type": "website",
     "tags": ["research", "science", "essays"],
+    "level": "analytical",
     "after": ["https://openlibrary.org/works/OL1867037W"]
   },
   "https://slate.com/business/2013/01/the-myth-of-technological-unemployment.html": {
@@ -6440,6 +6532,7 @@
     "status": "read",
     "type": "website",
     "tags": ["economics", "technology"],
+    "level": "analytical",
     "finished": "2026-11-25"
   },
   "https://openlibrary.org/works/OL1968368W": {
@@ -6461,7 +6554,8 @@
     "author": "Dan Brown",
     "status": "read",
     "type": "book",
-    "tags": ["fiction"]
+    "tags": ["fiction"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL18734527W": {
     "title": "ACT Made Simple",
@@ -6475,7 +6569,9 @@
     "author": "Frida Kahlo",
     "status": "read",
     "type": "book",
-    "tags": ["art", "biography", "notebooks"]
+    "tags": ["art", "biography", "notebooks"],
+    "level": "analytical",
+    "copy": true
   },
   "https://openlibrary.org/works/OL1002138W": {
     "title": "The Passion According to G.H.",
@@ -6483,6 +6579,7 @@
     "status": "read",
     "type": "book",
     "tags": ["fiction"],
+    "level": "analytical",
     "finished": "2026-12-01"
   },
   "https://en.wikipedia.org/wiki/Citizen_Kane": {
@@ -6490,7 +6587,33 @@
     "author": "Wikipedia contributors",
     "status": "read",
     "type": "website",
-    "tags": ["media", "art"]
+    "tags": ["media", "art"],
+    "level": "analytical"
+  },
+  "https://openlibrary.org/works/OL487444W": {
+    "title": "How to Read a Book",
+    "author": "Mortimer J. Adler, Charles Van Doren",
+    "status": "read",
+    "type": "book",
+    "tags": ["learning", "writing", "self-help", "classic"],
+    "level": "analytical",
+    "finished": "2026-12-03"
+  },
+  "https://read.readwise.io/read/01m8xqbg9ec2pw7akm4vazda7m": {
+    "title": "Toward an epistemology of Wikipedia",
+    "author": "Don Fallis",
+    "status": "read",
+    "type": "article",
+    "tags": ["epistemology", "paper"]
+  },
+  "https://openlibrary.org/works/OL272388W": {
+    "title": "The Gulag Archipelago",
+    "author": "Aleksandr Solzhenitsyn",
+    "status": "read",
+    "type": "book",
+    "tags": ["history", "politics", "memoir"],
+    "owned": true,
+    "finished": "2026-12-03"
   },
   "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
     "title": "Group Theory And The Rubik's Cube",
@@ -6755,11 +6878,49 @@
     "type": "website",
     "tags": ["economics", "ethics", "inequality", "philosophy"]
   },
-  "https://openlibrary.org/works/OL487444W": {
+  "https://openlibrary.org/works/OL3923600W": {
+    "title": "A Pattern Language",
+    "author": "Christopher Alexander",
+    "status": "reading",
+    "type": "book",
+    "tags": ["architecture", "aesthetics"],
+    "owned": true
+  },
+  "https://read.readwise.io/read/01m8vfeg1n1z4x10fgqj55gjdd": {
     "title": "How to Read a Book",
     "author": "Mortimer J. Adler, Charles Van Doren",
     "status": "reading",
+    "type": "website",
+    "tags": [],
+    "copy": true
+  },
+  "https://openlibrary.org/works/OL14908941W": {
+    "title": "Mockingjay",
+    "author": "Suzanne Collins",
+    "status": "stopped",
     "type": "book",
-    "tags": ["learning", "writing", "self-help", "classic"]
+    "tags": ["fiction", "sci-fi"]
+  },
+  "https://openlibrary.org/works/OL9302660W": {
+    "title": "Predictably Irrational: The Hidden Forces That Shape Our Decisions",
+    "author": "Dan Ariely",
+    "status": "stopped",
+    "type": "book",
+    "tags": ["behavioral-economics", "psychology", "decision-making"]
+  },
+  "https://openlibrary.org/works/OL5749849W": {
+    "title": "Blink: The Power of Thinking Without Thinking",
+    "author": "Malcolm Gladwell",
+    "status": "stopped",
+    "type": "book",
+    "tags": ["psychology", "decision-making", "intuition"]
+  },
+  "https://openlibrary.org/works/OL21690394W": {
+    "title": "Scout Mindset",
+    "author": "Julia Galef",
+    "status": "stopped",
+    "type": "book",
+    "tags": ["rationality", "psychology", "epistemology"],
+    "owned": true
   }
 }
