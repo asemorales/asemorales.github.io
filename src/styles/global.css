@@ -1340,7 +1340,8 @@
   .library ol {
     @apply mt-3 list-decimal pl-6 text-base leading-normal sm:text-lg;
   }
-  .book {
+  .book,
+  .shelf-more {
     --book: 8rem;
     @apply relative block shrink-0 no-underline;
   }
@@ -1424,6 +1425,30 @@
     padding-bottom: var(--board);
     @apply flex items-end;
   }
+  @media screen {
+    .library-wide:not([data-filtering]) .shelf:not(:has(.shelf-more :checked)) li.shelf-extra,
+    .library-wide[data-filtering] .shelf li.shelf-more,
+    .shelf:has(.shelf-more :checked) li.shelf-more,
+    .shelf li.shelf-more.shelf-more-wide {
+      display: none;
+    }
+  }
+  @media screen and (width >= 80rem) {
+    .library-wide:not([data-filtering]) .shelf:not(:has(.shelf-more :checked)) li.shelf-extra:not(.shelf-extra-wide),
+    .library-wide:not([data-filtering]) .shelf:not(:has(.shelf-more :checked)) li.shelf-more.shelf-more-wide {
+      display: flex;
+    }
+    .shelf li.shelf-more:not(.shelf-more-wide) {
+      display: none;
+    }
+  }
+  .shelf-more label {
+    height: var(--book);
+    @apply flex w-24 cursor-pointer items-center justify-center border border-frame p-1.5 text-center text-sm text-dim hover:border-ink hover:text-ink;
+  }
+  .shelf-more label:has(:focus-visible) {
+    @apply border-ink text-ink outline outline-offset-2 outline-ink;
+  }
 
   .prose-page h2 {
     @apply mt-10 mb-3 text-xl sm:text-2xl;
@@ -1460,6 +1485,7 @@
   .block-tools,
   .margin-toggle,
   .library-search,
+  .shelf-more,
   .sidenav {
     display: none !important;
   }

@@ -1,6 +1,6 @@
 ---
 import { getEntry, render } from "astro:content";
-import Book from "../components/Book.astro";
+import Shelf from "../components/Shelf.astro";
 import books from "../data/books.json";
 import library from "../data/library.json";
 import Base from "../layouts/Base.astro";
@@ -30,11 +30,6 @@ const last = read.find((b) => b.finished);
 const picks = nextReads(all, day(new Date())) as { book: Shelved }[];
 const count = (status: string) => byStatus.get(status)?.length ?? 0;
 const tags = [...new Set(all.flatMap((b) => b.tags))].sort();
-const filterable = (book: Shelved) => ({
-  "data-search": [book.title, book.author].join(" "),
-  "data-tags": book.tags.join(" "),
-  "data-type": book.type,
-});
 ---
 
 <Base title="Library" description={description(introduction?.body ?? "", "Books I am reading, have read, and plan to read.")} wide>
@@ -106,13 +101,7 @@ const filterable = (book: Shelved) => ({
       {picks.length > 0 && (
         <section aria-labelledby="next">
           <h2 id="next">Next to read</h2>
-          <ul class="shelf">
-            {picks.map(({ book }) => (
-              <li {...filterable(book)}>
-                <Book book={book} />
-              </li>
-            ))}
-          </ul>
+          <Shelf books={picks.map(({ book }) => book)} />
         </section>
       )}
       {STATUSES.filter(count).map((status) => (
@@ -120,13 +109,7 @@ const filterable = (book: Shelved) => ({
           <h2 id={`status-${status}`}>
             {STATUS_LABEL[status as keyof typeof STATUS_LABEL]} <span class="count">{itemCount(count(status))}</span>
           </h2>
-          <ul class="shelf">
-            {byStatus.get(status)!.map((book) => (
-              <li {...filterable(book)}>
-                <Book book={book} finished={book === last} />
-              </li>
-            ))}
-          </ul>
+          <Shelf books={byStatus.get(status)!} last={last} />
         </section>
       ))}
     </div>
@@ -148,10 +131,12 @@ const filterable = (book: Shelved) => ({
       count: section.querySelector<HTMLElement>(".count"),
       items: [...section.querySelectorAll<HTMLElement>("li[data-search]")],
     }));
+    const wide = document.querySelector<HTMLElement>(".library-wide")!;
     const filter = () => {
       const matches = matcher(input.value);
       const tags = boxes.filter((box) => box.checked).map((box) => box.value);
       const type = types.find((radio) => radio.checked)?.value ?? "";
+      wide.toggleAttribute("data-filtering", input.value.trim() !== "" || tags.length > 0 || type !== "");
       let found = 0;
       for (const { section, count, items } of sections) {
         for (const li of items) {
@@ -159,7 +144,7 @@ const filterable = (book: Shelved) => ({
           const ofType = !type || li.dataset.type === type;
           li.hidden = !matches(li.dataset.search ?? "") || !ofType || !tags.every((tag) => own.includes(tag));
         }
-        const shown = section.querySelectorAll(".shelf li:not([hidden])").length;
+        const shown = section.querySelectorAll(".shelf li[data-search]:not([hidden])").length;
         if (count) count.textContent = itemCount(shown);
         section.hidden = !shown;
         found += shown;

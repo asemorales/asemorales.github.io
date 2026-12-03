@@ -1,0 +1,33 @@
+---
+import Book from "./Book.astro";
+
+interface Props {
+  books: (Parameters<typeof Book>[0]["book"] & { author: string })[];
+  last?: unknown;
+}
+
+const SHOWN = 14;
+const SHOWN_WIDE = 21;
+const { books, last } = Astro.props;
+const extra = (i: number) => [i >= SHOWN && "shelf-extra", i >= SHOWN_WIDE && "shelf-extra-wide"].filter(Boolean).join(" ") || undefined;
+const more = [
+  { shown: SHOWN, class: "shelf-more" },
+  { shown: SHOWN_WIDE, class: "shelf-more shelf-more-wide" },
+].filter(({ shown }) => books.length > shown);
+---
+
+<ul class="shelf">
+  {books.map((book, i) => (
+    <li class={extra(i)} data-search={[book.title, book.author].join(" ")} data-tags={book.tags.join(" ")} data-type={book.type}>
+      <Book book={book} finished={book === last} />
+    </li>
+  ))}
+  {more.map(({ shown, class: name }) => (
+    <li class={name}>
+      <label>
+        <input type="checkbox" class="sr-only" />
+        See +{books.length - shown} more
+      </label>
+    </li>
+  ))}
+</ul>

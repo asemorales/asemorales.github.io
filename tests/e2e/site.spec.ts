@@ -60,6 +60,26 @@ test.describe("library", () => {
     expect(await right(".library-wide")).toBeGreaterThan((await right(".library .column")) + 100);
   });
 
+  test("caps each shelf at 14 items, or 21 on wide screens, and shows the rest on request", async ({ page, viewport, javaScriptEnabled }) => {
+    await page.goto("/library/");
+    const shelf = page.locator(".shelf:has(.shelf-more-wide)").first();
+    test.skip((await shelf.count()) === 0, "needs a shelf with more than 21 items");
+    const items = shelf.locator("li[data-search]");
+    const more = shelf.locator(".shelf-more:visible");
+    const shown = viewport!.width >= 1280 ? 21 : 14;
+    await expect(shelf.locator("li[data-search]:visible")).toHaveCount(shown);
+    await expect(more).toHaveText(`See +${(await items.count()) - shown} more`);
+    if (javaScriptEnabled) {
+      await page.locator("#library-search").fill((await items.last().getAttribute("data-search"))!);
+      await expect(items.last()).toBeVisible();
+      await expect(more).toHaveCount(0);
+      await page.locator("#library-search").fill("");
+    }
+    await more.locator("label").click();
+    await expect(more).toHaveCount(0);
+    await expect(shelf.locator("li[data-search]:visible")).toHaveCount(await items.count());
+  });
+
   test("filters the shelves by a search, tags, and type", async ({ page, javaScriptEnabled }) => {
     await page.goto("/library/");
     const input = page.locator("#library-search");
