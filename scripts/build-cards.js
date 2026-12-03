@@ -64,6 +64,11 @@ export function parseWikipedia(r) {
   return { title: r.title, meta: ["Wikipedia"], text: clip(r.extract ?? "") };
 }
 
+export function parseWikipediaSection({ line }, article, html) {
+  const text = firstParagraph(html).replace(/(?<=[.!?])\s+[^.!?]*:$/, "");
+  return text ? { title: decode(line), meta: ["Wikipedia", article], text } : null;
+}
+
 function firstParagraph(html) {
   const content = html.replace(/<(script|style|noscript|nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi, "");
   const main = content.match(/<(?:main|article)\b[\s\S]*/i)?.[0] ?? content;
@@ -100,8 +105,18 @@ export async function fetchCard(url) {
       if (!card.text) card.text = openalexAbstract(await get(`https://api.openalex.org/works/doi:${encodeURIComponent(c.id)}`).catch(() => null));
       return { kind: c.kind, ...card };
     }
-    case "wikipedia":
+    case "wikipedia": {
+      const api = `https://${c.lang}.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&page=${c.id}`;
+      const anchor = decodeURIComponent(new URL(url).hash.slice(1));
+      if (anchor && !anchor.startsWith(":~:")) {
+        const { parse } = await get(`${api}&prop=sections`);
+        const section = parse?.sections?.find((s) => s.anchor === anchor);
+        const html = section && (await get(`${api}&prop=text&section=${section.index}`)).parse?.text;
+        const card = html && parseWikipediaSection(section, parse.title, html);
+        if (card) return { kind: c.kind, ...card };
+      }
       return { kind: c.kind, ...parseWikipedia(await get(`https://${c.lang}.wikipedia.org/api/rest_v1/page/summary/${c.id}`)) };
+    }
     default: {
       const page = parsePage(await get(url, "text"));
       return page && { kind: c.kind, ...page };

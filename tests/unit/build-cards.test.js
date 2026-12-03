@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { classify, notesByLink } from "../../src/lib/links.js";
-import { openalexAbstract, parseArxiv, parseCrossref, parseGithub, parsePage } from "../../scripts/build-cards.js";
+import { openalexAbstract, parseArxiv, parseCrossref, parseGithub, parsePage, parseWikipediaSection } from "../../scripts/build-cards.js";
 
 describe("build-cards", () => {
   it("maps each link to the notes that use it, once per note", () => {
@@ -74,5 +74,16 @@ describe("build-cards", () => {
     const opening = "This opening paragraph is long enough to count, it&#x27;s <em>real</em>.";
     const html = `<title>T</title><nav><p>A navigation paragraph that is long enough to count as one.</p></nav><main><p>Menu</p><p>${opening}</p><p>A later paragraph that is also long enough to count.</p></main>`;
     expect(parsePage(html).text).toBe("This opening paragraph is long enough to count, it's real.");
+  });
+
+  it("reads the first paragraph of a Wikipedia section under the section's heading, without the sentence that opens a list", () => {
+    const html =
+      '<div class="mw-parser-output"><div class="mw-heading"><h3 id="Syntopical_reading">Syntopical reading</h3></div><p>Syntopical reading aims to form an objective analysis of a subject. It has five steps:</p><ol><li>a</li></ol></div>';
+    expect(parseWikipediaSection({ line: "Syntopical reading" }, "How to Read a Book", html)).toEqual({
+      title: "Syntopical reading",
+      meta: ["Wikipedia", "How to Read a Book"],
+      text: "Syntopical reading aims to form an objective analysis of a subject.",
+    });
+    expect(parseWikipediaSection({ line: "Empty" }, "How to Read a Book", "<ul><li>a list only</li></ul>")).toBeNull();
   });
 });
