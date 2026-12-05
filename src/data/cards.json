@@ -155,6 +155,12 @@
     "meta": ["Wikipedia"],
     "text": "arXiv is an independent, open-access repository of electronic preprints and postprints approved for posting after moderation, but not peer reviewed. It consists of scientific papers in the fields of mathematics, physics, astronomy, electrical engineering, computer science, quantitative biology, statistics, mathematical finance, and economics, which can be accessed online."
   },
+  "https://en.wikipedia.org/wiki/Aseity": {
+    "kind": "wikipedia",
+    "title": "Aseity",
+    "meta": ["Wikipedia"],
+    "text": "Aseity is the property by which a being exists of and from itself."
+  },
   "https://en.wikipedia.org/wiki/Assembly_language": {
     "kind": "wikipedia",
     "title": "Assembly language",
@@ -184,6 +190,12 @@
     "title": "Cellular automaton",
     "meta": ["Wikipedia"],
     "text": "A cellular automaton is a discrete model of computation studied in automata theory. Cellular automata are also called cellular spaces, tessellation automata, homogeneous structures, cellular structures, tessellation structures, and iterative arrays. Cellular automata have found application in various areas, including physics, theoretical biology, and microstructure modeling."
+  },
+  "https://en.wikipedia.org/wiki/Chinese_characters": {
+    "kind": "wikipedia",
+    "title": "Chinese characters",
+    "meta": ["Wikipedia"],
+    "text": "Chinese characters are logographs used to write the Chinese languages and others from regions historically influenced by Chinese culture, including Japan, Korea, and Vietnam. Of the four independently invented writing systems accepted by scholars, they represent the only one that has remained in continuous use."
   },
   "https://en.wikipedia.org/wiki/Citation": {
     "kind": "wikipedia",
@@ -407,6 +419,12 @@
     "meta": ["Wikipedia"],
     "text": "In artificial intelligence, a foundation model (FM), also known as large x model, is a machine learning or deep learning model trained on vast datasets so that it can be applied across a wide range of use cases. Generative AI applications like large language models (LLMs) are common examples of foundation models."
   },
+  "https://en.wikipedia.org/wiki/Functional_completeness": {
+    "kind": "wikipedia",
+    "title": "Functional completeness",
+    "meta": ["Wikipedia"],
+    "text": "In logic, a functionally complete set of logical connectives or Boolean operators is one that can be used to express all possible truth tables by combining members of the set into a Boolean expression. A well-known complete set of connectives is { AND, NOT }. Each of the singleton sets { NAND } and { NOR } is functionally complete."
+  },
   "https://en.wikipedia.org/wiki/Funding_of_science": {
     "kind": "wikipedia",
     "title": "Funding of science",
@@ -515,6 +533,12 @@
     "meta": ["Wikipedia"],
     "text": "A hybrid regime is a type of political system often created as a result of an incomplete democratic transition from an authoritarian regime to a democratic one. Hybrid regimes are categorized as having a combination of autocratic features with democratic ones and can simultaneously hold political repressions and regular elections."
   },
+  "https://en.wikipedia.org/wiki/I_Am_that_I_Am": {
+    "kind": "wikipedia",
+    "title": "I Am that I Am",
+    "meta": ["Wikipedia"],
+    "text": "\"I Am that I Am\" is a common English translation of the Hebrew phrase אֶהְיֶה אֲשֶׁר אֶהְיֶה, which appears in the Hebrew Bible. The phrase is also translated as \"I am who I am\", \"I am that (I) am\", \"I will become what I choose to become\", \"I am what I am\", \"I will be what I will be\", \"I create what(ever) I create\", or \"I am the Existing One\"."
+  },
   "https://en.wikipedia.org/wiki/Ignaz_Semmelweis": {
     "kind": "wikipedia",
     "title": "Ignaz Semmelweis",
@@ -556,6 +580,12 @@
     "title": "KISS principle",
     "meta": ["Wikipedia"],
     "text": "KISS is a design principle first noted by the U.S. Navy in 1960. First seen partly in American English by at least 1938, KISS implies that simplicity should be a design goal. The phrase has been associated with aircraft engineer Kelly Johnson. The term \"KISS principle\" was in popular use by 1970."
+  },
+  "https://en.wikipedia.org/wiki/Kanji": {
+    "kind": "wikipedia",
+    "title": "Kanji",
+    "meta": ["Wikipedia"],
+    "text": "Kanji are logographic Chinese characters, historically adapted from Chinese writing scripts, used in the writing of Japanese. They comprised a major part of the Japanese writing system during the time of Old Japanese and are still used today, along with the subsequently derived syllabic (phonographic) scripts of hiragana and katakana."
   },
   "https://en.wikipedia.org/wiki/Knowledge_argument": {
     "kind": "wikipedia",
@@ -712,6 +742,12 @@
     "title": "Partially ordered set",
     "meta": ["Wikipedia"],
     "text": "In mathematics, especially order theory, a partial order on a set is an arrangement such that, for certain pairs of elements, one precedes the other. The word partial is used to indicate that not every pair of elements needs to be comparable; that is, there may be pairs for which neither element precedes the other. Partial orders thus generalize total orders, in which every pair is comparable."
+  },
+  "https://en.wikipedia.org/wiki/Pathological_demand_avoidance": {
+    "kind": "wikipedia",
+    "title": "Pathological demand avoidance",
+    "meta": ["Wikipedia"],
+    "text": "Pathological demand avoidance (PDA), or extreme demand avoidance (EDA), or persistent drive (for) autonomy (PDA) is a behavioral profile characterized by an intense resistance to complying with requests or expectations and extreme efforts to avoid social demands."
   },
   "https://en.wikipedia.org/wiki/Pens%C3%A9es": {
     "kind": "wikipedia",

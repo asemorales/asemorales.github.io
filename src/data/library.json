@@ -983,13 +983,6 @@
     "tags": ["philosophy-of-science", "history"],
     "owned": true
   },
-  "https://openlibrary.org/works/OL51948W": {
-    "title": "Apology",
-    "author": "Plato",
-    "status": "to-read",
-    "type": "book",
-    "tags": ["philosophy", "classic"]
-  },
   "https://openlibrary.org/works/OL26841W": {
     "title": "Discipline and Punish: The Birth of the Prison",
     "author": "Michel Foucault",
@@ -5356,6 +5349,97 @@
     "type": "website",
     "tags": ["probability", "statistics", "rationality"]
   },
+  "https://blog.rootsofprogress.org/the-four-hour-workday-prediction": {
+    "title": "Why didn't we get the four-hour workday?",
+    "author": "The Roots of Progress",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL43357W": {
+    "title": "Asya",
+    "author": "Ivan Sergeevich Turgenev",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL3333455W": {
+    "title": "The Man Who Knew Infinity",
+    "author": "Robert Kanigel",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL45499W": {
+    "title": "Tao te Ching",
+    "author": "老子",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1088554W": {
+    "title": "In Praise of Idleness and Other Essays",
+    "author": "Bertrand Russell",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL3737039W": {
+    "title": "Limits to Growth",
+    "author": "Donella H. Meadows",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL6450612W": {
+    "title": "Social limits to growth",
+    "author": "Fred Hirsch",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL19857132W": {
+    "title": "The China Model: Political Meritocracy and the Limits of Democracy",
+    "author": "Daniel A. Bell",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL2670501W": {
+    "title": "The End of History and the Last Man",
+    "author": "Francis Fukuyama",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL166970W": {
+    "title": "The House of the Dead",
+    "author": "Fiódor Dostoievski",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://gwern.net/fiction/mulberry": {
+    "title": "The Mulberry Tree",
+    "author": "Gwern Branwen",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://gwern.net/interview-dwarkesh": {
+    "title": "Dwarkesh Patel Interview",
+    "author": "Gwern",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://www.lesswrong.com/posts/5yFRd3cjLpm3Nd6Di/argument-screens-off-authority": {
+    "title": "Argument Screens Off Authority",
+    "author": "Eliezer Yudkowsky",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
   "https://openlibrary.org/works/OL17091839W": {
     "title": "The Martian",
     "author": "Andy Weir",
@@ -5683,7 +5767,7 @@
     "status": "read",
     "type": "article",
     "tags": ["complexity", "philosophy-of-science", "paper"],
-    "level": "analytical",
+    "level": "syntopical",
     "finished": "2026-11-05"
   },
   "https://philosophy.as.uky.edu/sites/default/files/The%20Absurd%20-%20Thomas%20Nagel.pdf": {
@@ -6557,13 +6641,6 @@
     "tags": ["fiction"],
     "level": "analytical"
   },
-  "https://openlibrary.org/works/OL18734527W": {
-    "title": "ACT Made Simple",
-    "author": "Russ Harris",
-    "status": "read",
-    "type": "book",
-    "tags": ["therapy", "psychology", "self-help"]
-  },
   "https://openlibrary.org/works/OL17200307W": {
     "title": "The Diary of Frida Kahlo",
     "author": "Frida Kahlo",
@@ -6614,6 +6691,45 @@
     "tags": ["history", "politics", "memoir"],
     "owned": true,
     "finished": "2026-12-03"
+  },
+  "https://ci.acm.org/2025/wp-content/uploads/CI2025_paper_46.pdf": {
+    "title": "Mathematical Analysis of the Hong-Page Framework",
+    "author": "Álvaro Romaniega",
+    "status": "read",
+    "type": "website",
+    "tags": ["paper", "mathematics", "probability", "politics"],
+    "level": "syntopical"
+  },
+  "https://read.readwise.io/read/01m8yfpp481k1hnktgkvzk3e27": {
+    "title": "Fatal errors and misuse of mathematics in the Hong-Page Theorem and Landemore's epistemic argument",
+    "author": "Álvaro Romaniega",
+    "status": "read",
+    "type": "website",
+    "tags": ["paper", "mathematics", "probability", "politics"],
+    "level": "syntopical"
+  },
+  "https://read.readwise.io/read/01m8yehhsfscdbgh6270ebsfea": {
+    "title": "Does Diversity Trump Ability? An Example of the Misuse of Mathematics in the Social Sciences",
+    "author": "Abigail Thompson",
+    "status": "read",
+    "type": "website",
+    "tags": ["paper", "mathematics", "probability", "politics"],
+    "level": "syntopical"
+  },
+  "https://openlibrary.org/works/OL51948W": {
+    "title": "Apology",
+    "author": "Plato",
+    "status": "read",
+    "type": "book",
+    "tags": ["philosophy", "classic"],
+    "finished": "2026-12-05"
+  },
+  "https://plato.stanford.edu/entries/jury-theorems/": {
+    "title": "Jury Theorems",
+    "author": "Stanford Report",
+    "status": "read",
+    "type": "website",
+    "tags": []
   },
   "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
     "title": "Group Theory And The Rubik's Cube",
