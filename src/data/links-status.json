@@ -92,6 +92,10 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/AI-assisted_software_development": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/A_Mathematician's_Apology": {
     "firstSeen": "2026-11-30",
     "failures": 0
@@ -100,12 +104,20 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/Agile_software_development": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Analects": {
     "firstSeen": "2026-11-30",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/ArXiv": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Aseity": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Assembly_language": {
@@ -128,8 +140,16 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/Chinese_characters": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Citation": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Citizen_Kane": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Classical_mechanics": {
@@ -138,6 +158,10 @@
   },
   "https://en.wikipedia.org/wiki/Coarse-grained_modeling": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Cognitive_reframing": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Cold_start_%28recommender_systems%29": {
@@ -184,8 +208,16 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/DSRP": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/De_facto_and_de_jure": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Development_studies": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Dimensionality_reduction": {
@@ -256,8 +288,20 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/Foundation_model#Frontier_models": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Functional_completeness": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Funding_of_science": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Goodhart%27s_law": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Goodhart's_law": {
@@ -300,12 +344,20 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/Hedge_%28linguistics%29": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Homophily": {
     "firstSeen": "2026-11-30",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Hybrid_regime#Semi-democracy": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/I_Am_that_I_Am": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Ignaz_Semmelweis": {
@@ -336,6 +388,10 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/Kanji": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Knowledge_argument": {
     "firstSeen": "2026-11-30",
     "failures": 0
@@ -354,6 +410,10 @@
   },
   "https://en.wikipedia.org/wiki/Large_language_model": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Lead_time": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Link_rot": {
@@ -420,12 +480,24 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/Orson_Welles": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Ozymandias": {
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/Pareto_principle": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Partially_ordered_set": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Pathological_demand_avoidance": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Pens%C3%A9es": {
@@ -488,6 +560,14 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/Scope_creep": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Scrum_(project_management)#Sprint": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Self-organized_criticality": {
     "firstSeen": "2026-11-30",
     "failures": 0
@@ -508,6 +588,10 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/St._Scholastica%27s_College%2C_Manila": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/Stack_Exchange": {
     "firstSeen": "2026-11-30",
     "failures": 0
@@ -522,6 +606,14 @@
   },
   "https://en.wikipedia.org/wiki/Symmetry_breaking": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Systems_development_life_cycle": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Technical_debt": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Technological_unemployment": {
@@ -548,12 +640,20 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://en.wikipedia.org/wiki/The_Unaccountability_Machine": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://en.wikipedia.org/wiki/The_purpose_of_a_system_is_what_it_does": {
     "firstSeen": "2026-11-30",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Thermodynamic_limit": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Time_management#Eisenhower_method": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Turing_Award": {
@@ -604,6 +704,10 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://mail.emcawiki.net/Epistemic_Status": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://minutes.substack.com/p/on-grindslop": {
     "firstSeen": "2026-11-30",
     "failures": 0
@@ -640,6 +744,10 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://plato.stanford.edu/entries/certainty/#KinCer": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
   "https://readwise.io/read": {
     "firstSeen": "2026-11-30",
     "failures": 0
@@ -658,6 +766,10 @@
   },
   "https://stephango.com/": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://stephango.com/understand": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://stephango.com/vault": {
@@ -706,6 +818,18 @@
   },
   "https://www.eastgate.com/garden/Enter.html": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://www.hendrik-erz.de/post/dedication-social-pressure-and-spite": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
+  "https://www.leanproduction.com/theory-of-constraints/": {
+    "firstSeen": "2026-12-07",
+    "failures": 0
+  },
+  "https://www.lesswrong.com/posts/cvDtmPNCyrkpg4d4F/units-of-exchange": {
+    "firstSeen": "2026-12-07",
     "failures": 0
   },
   "https://www.lesswrong.com/posts/jinzzbPHshif8nmnw/do-not-conquer-what-you-cannot-defend": {

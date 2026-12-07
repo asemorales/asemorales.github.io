@@ -69,13 +69,13 @@
     "kind": "page",
     "title": "Complexity Digest – Networking the complexity community since 1999",
     "meta": [],
-    "text": "Nothing really exists in isolation. Almost every part of our lives exists in a network. Consciousness arises from what neurons do together, life from what genes and proteins do together, society from what we do together."
+    "text": "Eörs Szathmáry is a professor of evolutionary biology at Eötvös Loránd University in Budapest and one of the leading theorists of major evolutionary transitions. With John Maynard Smith, he coauthored the landmark 1995 book The Major Transitions in Evolution, which examined the pivotal transitions through which simpler evolutionary units have combined to form new, more complex levels of…"
   },
   "https://creativecommons.org/licenses/by-nc-sa/4.0/": {
     "kind": "page",
     "title": "Deed - Attribution-NonCommercial-ShareAlike 4.0 International - Creative Commons",
     "meta": [],
-    "text": "As we mark a quarter-century of empowering creators and keeping knowledge free, your support helps us shape the next 25 years. Help us kick off our end-of-year giving campaign early. Donate today!"
+    "text": "For the last 25 years, CC has worked to build a thriving global commons. We need your support to continue our work for another 25 years. Donate today!"
   },
   "https://doi.org/10.1007%2Fs13194-012-0056-8": {
     "kind": "doi",
@@ -117,7 +117,7 @@
     "kind": "page",
     "title": "Wikipedia, the free encyclopedia",
     "meta": [],
-    "text": "Fremantle Prison was built in Fremantle, Australia, between 1851 and 1859 using penal labour. Royal commissions in 1898 and 1911 instigated prison reforms; after World War II, reforms lagged behind those occurring elsewhere in Australia and the world."
+    "text": "A map is a representation of geographic reality. Maps are used for a wide range of purposes, including navigation, scientific research, governance, and warfare. Maps were important tools in the Age of Discovery, when mariners used them to explore new lands. In the late 17th century, thematic maps were developed to portray data such as rainfall or population density."
   },
   "https://en.wikipedia.org/wiki/AI-assisted_software_development": {
     "kind": "wikipedia",
@@ -207,7 +207,7 @@
     "kind": "wikipedia",
     "title": "Citizen Kane",
     "meta": ["Wikipedia"],
-    "text": "Citizen Kane is a 1941 American drama film directed, produced by, and starring Orson Welles and co-written by Welles and Herman J. Mankiewicz, and was Welles's first feature film. The quasi-biographical film examines the life and legacy of Charles Foster Kane, played by Welles, a composite character based on American media barons William Randolph Hearst and Joseph Pulitzer, and Chicago tycoons…"
+    "text": "Citizen Kane is a 1941 American drama film directed, produced by, and starring Orson Welles, who co-wrote the screenplay with Herman J. Mankiewicz. The quasi-biographical film examines the life and legacy of Charles Foster Kane, played by Welles, a composite character based on American media barons William Randolph Hearst and Joseph Pulitzer, and Chicago tycoons Samuel Insull and Harold…"
   },
   "https://en.wikipedia.org/wiki/Classical_mechanics": {
     "kind": "wikipedia",
@@ -415,9 +415,9 @@
   },
   "https://en.wikipedia.org/wiki/Foundation_model#Frontier_models": {
     "kind": "wikipedia",
-    "title": "Foundation model",
-    "meta": ["Wikipedia"],
-    "text": "In artificial intelligence, a foundation model (FM), also known as large x model, is a machine learning or deep learning model trained on vast datasets so that it can be applied across a wide range of use cases. Generative AI applications like large language models (LLMs) are common examples of foundation models."
+    "title": "Frontier models",
+    "meta": ["Wikipedia", "Foundation model"],
+    "text": "Certain highly advanced foundation models are termed \"frontier models\", whether because they expand the frontier (state of the art) or because they are considered above a certain threshold of risk.[1]"
   },
   "https://en.wikipedia.org/wiki/Functional_completeness": {
     "kind": "wikipedia",
@@ -519,7 +519,7 @@
     "kind": "wikipedia",
     "title": "Inspectional reading",
     "meta": ["Wikipedia", "How to Read a Book"],
-    "text": "The aim of inspectional reading is to form a grasp of a book's topic, structure, and main arguments within a limited amount of time. This level of reading seeks to answer the question \"What is the book about?\" in a short amount of time. This may be done, for instance, by inspecting the book's title, table of contents, index, and selected titles."
+    "text": "The aim of inspectional reading is to form a grasp of a book's topic, structure, and main arguments within a limited amount of time. This level of reading seeks to answer the question \"What is the book about?\" in a short amount of time. This may be done, for instance, by inspecting the book's title, table of contents, index, and selected chapters."
   },
   "https://en.wikipedia.org/wiki/How_to_Read_a_Book#Syntopical_reading": {
     "kind": "wikipedia",
@@ -615,7 +615,7 @@
     "kind": "wikipedia",
     "title": "Large language model",
     "meta": ["Wikipedia"],
-    "text": "A large language model (LLM) is a machine learning model trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots, such as ChatGPT, Claude, Vibe, Gemini, Grok, Qwen and DeepSeek."
+    "text": "A large language model (LLM) is a machine learning model trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots, such as ChatGPT, Claude, Muse, Vibe, Gemini, Grok, Qwen and DeepSeek."
   },
   "https://en.wikipedia.org/wiki/Lead_time": {
     "kind": "wikipedia",
@@ -847,9 +847,9 @@
   },
   "https://en.wikipedia.org/wiki/Scrum_(project_management)#Sprint": {
     "kind": "wikipedia",
-    "title": "Scrum (project management)",
-    "meta": ["Wikipedia"],
-    "text": "Scrum is an agile management team collaboration framework commonly used in software development and other industries."
+    "title": "Sprint",
+    "meta": ["Wikipedia", "Scrum (project management)"],
+    "text": "A sprint (also known as a design sprint, iteration, or timebox) is a fixed period of time wherein team members work on a specific goal. Each sprint is normally between one week and one month, with two weeks being the most common. The goal of the sprint should be to produce something that is tangible and \"done\", and the goal is treated as immutable to give the team certainty."
   },
   "https://en.wikipedia.org/wiki/Self-organized_criticality": {
     "kind": "wikipedia",
@@ -895,9 +895,9 @@
   },
   "https://en.wikipedia.org/wiki/Straw_man#Steelmanning": {
     "kind": "wikipedia",
-    "title": "Straw man",
-    "meta": ["Wikipedia"],
-    "text": "A straw man fallacy is the informal fallacy of refuting an argument different from the one actually under discussion, while not recognizing or acknowledging the distinction. One who engages in this fallacy is said to be \"attacking a straw man\"."
+    "title": "Steelmanning",
+    "meta": ["Wikipedia", "Straw man"],
+    "text": "A steel man argument (or steelmanning) is the opposite of a straw man argument. Steelmanning is the practice of applying the rhetorical principle of charity through addressing the strongest form of the other person's argument, even if it is not the one they explicitly presented."
   },
   "https://en.wikipedia.org/wiki/Stuart_Kauffman": {
     "kind": "wikipedia",
@@ -979,9 +979,9 @@
   },
   "https://en.wikipedia.org/wiki/Time_management#Eisenhower_method": {
     "kind": "wikipedia",
-    "title": "Time management",
-    "meta": ["Wikipedia"],
-    "text": "Time management is the process of planning and exercising conscious control of time spent on specific activities—especially to increase effectiveness, efficiency, and productivity."
+    "title": "Eisenhower method",
+    "meta": ["Wikipedia", "Time management"],
+    "text": "The Eisenhower method or Eisenhower principle is a method that utilizes the principles of importance and urgency to organize priorities and workload. This method stems from a quote attributed to Dwight D. Eisenhower: \"I have two kinds of problems, the urgent and the important."
   },
   "https://en.wikipedia.org/wiki/Turing_Award": {
     "kind": "wikipedia",
@@ -1016,7 +1016,7 @@
   "https://github.com/adobe-fonts/source-serif": {
     "kind": "github",
     "title": "adobe-fonts/source-serif",
-    "meta": ["GitHub", "★ 2,408"],
+    "meta": ["GitHub", "★ 2,416"],
     "text": "Typeface for setting text in many sizes, weights, and languages. Designed to complement Source Sans."
   },
   "https://github.com/asemorales/asemorales.github.io": {
