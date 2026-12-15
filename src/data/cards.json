@@ -69,7 +69,7 @@
     "kind": "page",
     "title": "Complexity Digest – Networking the complexity community since 1999",
     "meta": [],
-    "text": "Eörs Szathmáry is a professor of evolutionary biology at Eötvös Loránd University in Budapest and one of the leading theorists of major evolutionary transitions. With John Maynard Smith, he coauthored the landmark 1995 book The Major Transitions in Evolution, which examined the pivotal transitions through which simpler evolutionary units have combined to form new, more complex levels of…"
+    "text": "Power grids must modernize to meet climate goals while maintaining reliable and stable operating conditions. Yet progress is hindered by a limited understanding of the stochastic processes underlying grid frequency and phase-angle fluctuations, which are induced by the growing penetration of renewable generation, consumer demand fluctuations, and market trading."
   },
   "https://creativecommons.org/licenses/by-nc-sa/4.0/": {
     "kind": "page",
@@ -117,13 +117,13 @@
     "kind": "page",
     "title": "Wikipedia, the free encyclopedia",
     "meta": [],
-    "text": "A map is a representation of geographic reality. Maps are used for a wide range of purposes, including navigation, scientific research, governance, and warfare. Maps were important tools in the Age of Discovery, when mariners used them to explore new lands. In the late 17th century, thematic maps were developed to portray data such as rainfall or population density."
+    "text": "Brian Eaton (15 December 1916 – 17 October 1992) was a senior commander in the Royal Australian Air Force (RAAF). He was posted to No. 3 Squadron in 1943, flying P-40 Kittyhawks in North Africa. Despite being shot down three times in a ten-day period, Eaton quickly became the unit's commanding officer, and was awarded the Distinguished Flying Cross."
   },
   "https://en.wikipedia.org/wiki/AI-assisted_software_development": {
     "kind": "wikipedia",
     "title": "AI-assisted software development",
     "meta": ["Wikipedia"],
-    "text": "AI-assisted software development is the use of large language models (LLMs) and AI agents to assist software developers in software development. It can be used in a range of tasks, from writing source code to debugging, testing, and documentation. The practice can sometimes improve the velocity of software delivery, but at the cost of taking on substantive quality risks."
+    "text": "Large language models (LLMs) and AI agents have been used in software development, from writing code to debugging, testing, and documentation. The practice can sometimes improve the velocity of software delivery, but at the cost of taking on substantive quality risks."
   },
   "https://en.wikipedia.org/wiki/A_Mathematician's_Apology": {
     "kind": "wikipedia",
@@ -243,7 +243,7 @@
     "kind": "wikipedia",
     "title": "Commensurability (philosophy of science)",
     "meta": ["Wikipedia"],
-    "text": "Commensurability is a concept in the philosophy of science whereby scientific theories are said to be \"commensurable\" if scientists can discuss the theories using a shared nomenclature that allows direct comparison of them to determine which one is more valid or useful."
+    "text": "Commensurability is a concept in the philosophy of science where scientific theories use a shared nomenclature that allows direct comparison to determine which one is more valid or useful. Theories are incommensurable if they embed starkly contrasting conceptual frameworks without sufficient overlap permitting direct comparison or cite empirical evidence favoring one theory over the other."
   },
   "https://en.wikipedia.org/wiki/Complex_system": {
     "kind": "wikipedia",
@@ -327,7 +327,7 @@
     "kind": "wikipedia",
     "title": "Discretization error",
     "meta": ["Wikipedia"],
-    "text": "In numerical analysis, computational physics, and simulation, discretization error is the error resulting from the fact that a function of a continuous variable is represented in the computer by a finite number of evaluations, for example, on a lattice. Discretization error can usually be reduced by using a more finely spaced lattice, with an increased computational cost."
+    "text": "In numerical analysis, computational physics, and simulation, discretization error is the error resulting from the fact that a function of a continuous variable is represented in the computer by a finite number of evaluations, for example, on a lattice. Discretization error can usually be reduced by using a more finely spaced lattice, with a increased computational cost."
   },
   "https://en.wikipedia.org/wiki/Don't_repeat_yourself": {
     "kind": "wikipedia",
@@ -435,13 +435,13 @@
     "kind": "wikipedia",
     "title": "Goodhart's law",
     "meta": ["Wikipedia"],
-    "text": "Goodhart's law is an adage that has been stated as, \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea of the adage in a 1975 article on monetary policy in the United Kingdom:Any observed statistical regularity will tend to collapse once pressure is placed upon it for control…"
+    "text": "Goodhart's law is an economic systems observation expressed in various ways, such as \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom:Any observed statistical regularity will tend to collapse once pressure is placed upon…"
   },
   "https://en.wikipedia.org/wiki/Goodhart's_law": {
     "kind": "wikipedia",
     "title": "Goodhart's law",
     "meta": ["Wikipedia"],
-    "text": "Goodhart's law is an adage that has been stated as, \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea of the adage in a 1975 article on monetary policy in the United Kingdom:Any observed statistical regularity will tend to collapse once pressure is placed upon it for control…"
+    "text": "Goodhart's law is an economic systems observation expressed in various ways, such as \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom:Any observed statistical regularity will tend to collapse once pressure is placed upon…"
   },
   "https://en.wikipedia.org/wiki/Gregor_Mendel": {
     "kind": "wikipedia",
@@ -615,7 +615,7 @@
     "kind": "wikipedia",
     "title": "Large language model",
     "meta": ["Wikipedia"],
-    "text": "A large language model (LLM) is a machine learning model trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots, such as ChatGPT, Claude, Muse, Vibe, Gemini, Grok, Qwen and DeepSeek."
+    "text": "A large language model (LLM) is a machine learning model trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots such as ChatGPT, Claude and Gemini."
   },
   "https://en.wikipedia.org/wiki/Lead_time": {
     "kind": "wikipedia",
@@ -861,7 +861,7 @@
     "kind": "wikipedia",
     "title": "Separation of concerns",
     "meta": ["Wikipedia"],
-    "text": "Separation of concerns (SoC) is a design principle in computer science and software engineering; it holds that a complex problem should be divided into distinct concerns — aspects or issues — that can be analyzed, addressed or managed individually, even when they belong to the same system. This allows focusing on one issue at a time, reducing cognitive load and complexity."
+    "text": "In computer science and software engineering, separation of concerns (SoC) is a software design pattern stating a complex problem should be divided into distinct \"concerns\" — aspects or issues — that can be analyzed, addressed or managed individually, even when they belong to the same system. This allows focusing on one issue at a time, reducing cognitive load and complexity."
   },
   "https://en.wikipedia.org/wiki/Spaced_repetition": {
     "kind": "wikipedia",
@@ -1016,7 +1016,7 @@
   "https://github.com/adobe-fonts/source-serif": {
     "kind": "github",
     "title": "adobe-fonts/source-serif",
-    "meta": ["GitHub", "★ 2,416"],
+    "meta": ["GitHub", "★ 2,417"],
     "text": "Typeface for setting text in many sizes, weights, and languages. Designed to complement Source Sans."
   },
   "https://github.com/asemorales/asemorales.github.io": {
@@ -1041,7 +1041,7 @@
     "kind": "page",
     "title": "Design Of This Website · Gwern.net",
     "meta": [],
-    "text": "CSS, JS, Internet archiving, typography, meta"
+    "text": "CSS⁠, JS⁠, Internet archiving⁠, typography⁠, meta"
   },
   "https://link.springer.com/article/10.1007/s11192-024-04936-1": {
     "kind": "page",
