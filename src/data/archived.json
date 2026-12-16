@@ -181,6 +181,10 @@
     "submitted": "2026-11-06",
     "job": "spn2-3a53dc36aa9e26fa9e2d79e86a8bbb91606ab2d7"
   },
+  "https://en.wikipedia.org/wiki/DSRP": {
+    "submitted": "2026-12-16",
+    "job": "spn2-ac6c6927893adfbc6c15fd876ab6da38e863af91"
+  },
   "https://en.wikipedia.org/wiki/Effective_accelerationism": {
     "submitted": "2026-11-06"
   },
@@ -501,6 +505,9 @@
     "submitted": "2026-11-06",
     "job": "spn2-07104a870958a134330e730ce67e37518d012d04"
   },
+  "https://en.wikipedia.org/wiki/The_Unaccountability_Machine": {
+    "submitted": "2026-12-16"
+  },
   "https://en.wikipedia.org/wiki/Thermodynamic_limit": {
     "submitted": "2026-11-13"
   },
@@ -544,6 +551,9 @@
   },
   "https://gwern.net/design": {
     "submitted": "2026-11-06"
+  },
+  "https://harpers.org/archive/1932/10/in-praise-of-idleness/": {
+    "submitted": "2026-12-16"
   },
   "https://link.springer.com/article/10.1007/s11192-024-04936-1": {
     "submitted": "2026-11-06",
