@@ -80,6 +80,10 @@
   "https://en.wikipedia.org/wiki/ArXiv": {
     "submitted": "2026-11-11"
   },
+  "https://en.wikipedia.org/wiki/Aseity": {
+    "submitted": "2026-12-05",
+    "job": "spn2-40190bd355e1c99d6d0d17dc19529c5e8170b983"
+  },
   "https://en.wikipedia.org/wiki/Assembly_language": {
     "submitted": "2026-11-06"
   },
@@ -95,6 +99,9 @@
   },
   "https://en.wikipedia.org/wiki/Cellular_automaton": {
     "submitted": "2026-11-06"
+  },
+  "https://en.wikipedia.org/wiki/Chinese_characters": {
+    "submitted": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Citation": {
     "submitted": "2026-11-06",
@@ -262,6 +269,9 @@
     "submitted": "2026-11-06",
     "job": "spn2-2960cf327e94b2f41d48da43a80123d03c0d799d"
   },
+  "https://en.wikipedia.org/wiki/I_Am_that_I_Am": {
+    "submitted": "2026-12-05"
+  },
   "https://en.wikipedia.org/wiki/Ignaz_Semmelweis": {
     "submitted": "2026-11-06"
   },
@@ -281,6 +291,9 @@
   },
   "https://en.wikipedia.org/wiki/Joint_probability_distribution": {
     "submitted": "2026-11-11"
+  },
+  "https://en.wikipedia.org/wiki/Kanji": {
+    "submitted": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/KISS_principle": {
     "submitted": "2026-11-09"
