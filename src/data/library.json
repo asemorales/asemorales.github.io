@@ -2638,13 +2638,6 @@
     "type": "book",
     "tags": ["fiction", "sci-fi", "classic"]
   },
-  "https://openlibrary.org/works/OL46241W": {
-    "title": "I, Robot",
-    "author": "Isaac Asimov",
-    "status": "to-read",
-    "type": "book",
-    "tags": ["fiction", "sci-fi", "robotics", "classic"]
-  },
   "https://openlibrary.org/works/OL46395W": {
     "title": "The Gods Themselves",
     "author": "Isaac Asimov",
@@ -5440,6 +5433,125 @@
     "type": "website",
     "tags": []
   },
+  "https://openlibrary.org/works/OL2123017W": {
+    "title": "From two to five",
+    "author": "Корней Иванович Чуковский",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1542633W": {
+    "title": "Education and peace",
+    "author": "Maria Montessori",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1542640W": {
+    "title": "Montessori Method - Maria Montessori",
+    "author": "Maria Montessori",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL3025647W": {
+    "title": "The creation of states in international law",
+    "author": "Crawford, James",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL21270730W": {
+    "title": "Essay Towards a Philosophy of Education",
+    "author": "Charlotte M. Mason",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL4806522W": {
+    "title": "Parents and children",
+    "author": "Charlotte M. Mason",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL4806518W": {
+    "title": "Ourselves",
+    "author": "Charlotte M. Mason",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL4806524W": {
+    "title": "School education",
+    "author": "Charlotte M. Mason",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL279949W": {
+    "title": "Learning to read",
+    "author": "Jeanne S. Chall",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL16328898W": {
+    "title": "Home education series",
+    "author": "Charlotte M. Mason",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL2964090W": {
+    "title": "The Case of \"Peter Pan\" (Language, Discourse, Society)",
+    "author": "Jacqueline Rose",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL46368W": {
+    "title": "The Complete Robot",
+    "author": "Isaac Asimov",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://uva.theopenscholar.com/montessori-science-program/publications-new": {
+    "title": "Publications",
+    "author": "Montessori Science Program",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://en.wikipedia.org/wiki/Roman_question": {
+    "title": "Roman question",
+    "author": "",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://web.mit.edu/allanmc/www/benjamin.pdf": {
+    "title": "The Work of Art in the Age of Mechanical Reproduction",
+    "author": "Walter Benjamin",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://jiewei.xyz/notes/plaisir.pdf": {
+    "title": "The Joy of Mathematics",
+    "author": "Jean-Pierre Serre",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://comdig.cssociety.org/2026/12/05/cultural-proximity-reveals-a-local-premium-in-collective-memory-2/": {
+    "title": "Cultural proximity reveals a local premium in collective memory",
+    "author": "",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
   "https://openlibrary.org/works/OL17091839W": {
     "title": "The Martian",
     "author": "Andy Weir",
@@ -6729,7 +6841,15 @@
     "author": "Stanford Report",
     "status": "read",
     "type": "website",
-    "tags": []
+    "tags": ["philosophy", "politics", "ethics"]
+  },
+  "https://openlibrary.org/works/OL46739W": {
+    "title": "Wally's stories",
+    "author": "Vivian Gussin Paley",
+    "status": "read",
+    "type": "book",
+    "tags": ["psychology", "children"],
+    "level": "analytical"
   },
   "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
     "title": "Group Theory And The Rubik's Cube",

@@ -7,7 +7,7 @@ tags: ["cognition","systems-thinking"]
 
 ## Being "lazy" and "hard-working" are fixed narratives
 
-Often, people label themselves or others as lazy or hard-working. These may be true, but they are manifestations of a fixed mindset: once one accepts the label, they can easily explain the success or failure of their work and system to being lazy or hard-working, thereby allowing a surface-level analysis of themselves, their systems, and why they act the way they do. Therefore, the labels of lazy and hard working are themselves "lazy" analyses of one's character.
+Often, people label themselves or others as lazy or hard-working. These may be true, but they are manifestations of a fixed mindset: once one accepts the label, they can easily explain the success or failure of their work and system to being lazy or hard-working, thereby allowing a surface-level analysis of themselves, their systems, and why they act the way they do. Therefore, the labels of lazy and hard working are themselves "lazy" analyses of one's character[^9].
 
 ## Laziness and industriousness have use cases
 
@@ -87,3 +87,5 @@ This asks questions such as:
 [^7]: [Don't delegate understanding.](https://stephango.com/understand)
 
 [^8]: [[understand-dont-solve|Seek to understand a system rather than solve a problem]], because [the purpose of a system is what it does](https://en.wikipedia.org/wiki/The_purpose_of_a_system_is_what_it_does)
+
+[^9]: I considered the title "In Praise of Laziness", which amuses me mainly as a reference to Russell's ["In Praise of Idleness"](https://harpers.org/archive/1932/10/in-praise-of-idleness/), but it wouldn't be very descriptive of the core claim herein.

@@ -5,7 +5,7 @@ updated: 2026-11-04
 tags: ["research","guide"]
 ---
 
-This page lists some personal advice for getting [research assistant](https://en.wikipedia.org/wiki/Research_assistant) positions in university[^4] research labs, based on my personal experiences[^3]. This is most helpful for students and people from industry, who might be unfamiliar with university research lab norms.
+This page lists personal advice for getting [research assistant](https://en.wikipedia.org/wiki/Research_assistant) positions in university[^4] research labs, based on my personal experience[^3]. This is most helpful for students and people from industry, who might be unfamiliar with university research lab norms.
 
 ***
 
