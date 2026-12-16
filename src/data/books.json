@@ -215,6 +215,150 @@
     "description": "",
     "source": "Open Library"
   },
+  "https://openlibrary.org/works/OL2123017W": {
+    "url": "https://openlibrary.org/works/OL2123017W",
+    "cover": "OL2123017W",
+    "title": "From two to five",
+    "author": "Корней Иванович Чуковский",
+    "shelf": "to-read",
+    "added": "2026-12-14",
+    "read": null,
+    "accessed": "2026-12-14",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL1542633W": {
+    "url": "https://openlibrary.org/works/OL1542633W",
+    "cover": "OL1542633W",
+    "title": "Education and peace",
+    "author": "Maria Montessori",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "Lectures given by the Italian educator Maria Montessori at various times at international congresses and peace councils. mainly in the 1930's.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL1542640W": {
+    "url": "https://openlibrary.org/works/OL1542640W",
+    "cover": "OL1542640W",
+    "title": "Montessori Method - Maria Montessori",
+    "author": "Maria Montessori",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL3025647W": {
+    "url": "https://openlibrary.org/works/OL3025647W",
+    "cover": "OL3025647W",
+    "title": "The creation of states in international law",
+    "author": "Crawford, James",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL21270730W": {
+    "url": "https://openlibrary.org/works/OL21270730W",
+    "cover": "OL21270730W",
+    "title": "Essay Towards a Philosophy of Education",
+    "author": "Charlotte M. Mason",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL4806522W": {
+    "url": "https://openlibrary.org/works/OL4806522W",
+    "cover": "OL4806522W",
+    "title": "Parents and children",
+    "author": "Charlotte M. Mason",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL4806518W": {
+    "url": "https://openlibrary.org/works/OL4806518W",
+    "cover": "OL4806518W",
+    "title": "Ourselves",
+    "author": "Charlotte M. Mason",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL4806524W": {
+    "url": "https://openlibrary.org/works/OL4806524W",
+    "cover": "OL4806524W",
+    "title": "School education",
+    "author": "Charlotte M. Mason",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL279949W": {
+    "url": "https://openlibrary.org/works/OL279949W",
+    "cover": "OL279949W",
+    "title": "Learning to read",
+    "author": "Jeanne S. Chall",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL16328898W": {
+    "url": "https://openlibrary.org/works/OL16328898W",
+    "cover": "OL16328898W",
+    "title": "Home education series",
+    "author": "Charlotte M. Mason",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": "2026-12-13",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL2964090W": {
+    "url": "https://openlibrary.org/works/OL2964090W",
+    "cover": "OL2964090W",
+    "title": "The Case of \"Peter Pan\" (Language, Discourse, Society)",
+    "author": "Jacqueline Rose",
+    "shelf": "to-read",
+    "added": "2026-12-11",
+    "read": null,
+    "accessed": "2026-12-11",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL46368W": {
+    "url": "https://openlibrary.org/works/OL46368W",
+    "cover": "OL46368W",
+    "title": "The Complete Robot",
+    "author": "Isaac Asimov",
+    "shelf": "to-read",
+    "added": "2026-12-05",
+    "read": null,
+    "accessed": "2026-12-05",
+    "description": "The complete collection of Isaac Asimov’s classic Robot stories. In these stories, Asimov creates the Three Laws of Robotics and ushers in the Robot Age – when Earth is ruled by master-machines and when robots are more human than mankind.",
+    "source": "Open Library"
+  },
   "https://openlibrary.org/works/OL43357W": {
     "url": "https://openlibrary.org/works/OL43357W",
     "cover": "OL43357W",
@@ -645,18 +789,6 @@
     "read": null,
     "accessed": "2026-12-02",
     "description": "In the following pages I have confined myself in the main to those problems of philosophy in regard to which I thought it possible to say something positive and constructive, since merely negative criticism seemed out of place.",
-    "source": "Open Library"
-  },
-  "https://openlibrary.org/works/OL27810496W": {
-    "url": "https://openlibrary.org/works/OL27810496W",
-    "cover": "OL27810496W",
-    "title": "Remembrance of Things Past",
-    "author": "Marcel Proust",
-    "shelf": "to-read",
-    "added": "2026-12-02",
-    "read": null,
-    "accessed": "2026-12-02",
-    "description": "",
     "source": "Open Library"
   },
   "https://openlibrary.org/works/OL301143W": {
@@ -1269,6 +1401,18 @@
     "read": null,
     "accessed": "2026-12-02",
     "description": "It adds to the charm of this book to remember that it is virtually a picture of the author's own boyhood. It is an excellent picture of the life of a struggling English youth in the middle of the last century. The pictures of Canterbury and London are true pictures and through these pages walk one of Dickens' wonderful processions of characters, quaint and humorous, villainous and tragic.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL27810496W": {
+    "url": "https://openlibrary.org/works/OL27810496W",
+    "cover": "OL27810496W",
+    "title": "Remembrance of Things Past",
+    "author": "Marcel Proust",
+    "shelf": "to-read",
+    "added": "2026-12-02",
+    "read": null,
+    "accessed": "2026-12-02",
+    "description": "",
     "source": "Open Library"
   },
   "https://openlibrary.org/works/OL8763776W": {
@@ -4151,18 +4295,6 @@
     "description": "One of the great masterworks of science fiction, the Foundation novels of Isaac Asimov are unsurpassed for their unique blend of nonstop action, daring ideas, and extensive world-building. The story of our future begins with the history of Foundation and its greatest psychohistorian: Hari Seldon. For twelve thousand years the Galactic Empire has ruled supreme. Now it is dying.",
     "source": "Open Library"
   },
-  "https://openlibrary.org/works/OL46241W": {
-    "url": "https://openlibrary.org/works/OL46241W",
-    "cover": "OL46241W",
-    "title": "I, Robot",
-    "author": "Isaac Asimov",
-    "shelf": "to-read",
-    "added": "2026-11-13",
-    "read": null,
-    "accessed": "2026-11-13",
-    "description": "I, Robot is a fixup novel of science fiction short stories or essays by American writer Isaac Asimov. The stories originally appeared in the American magazines Super Science Stories and Astounding Science Fiction between 1940 and 1950 and were then compiled into a book for stand-alone publication by Gnome Press in 1950, in an initial edition of 5,000 copies.",
-    "source": "Open Library"
-  },
   "https://openlibrary.org/works/OL46395W": {
     "url": "https://openlibrary.org/works/OL46395W",
     "cover": "OL46395W",
@@ -4413,18 +4545,6 @@
     "read": null,
     "accessed": "2026-11-13",
     "description": "\"A bold and all-embracing exploration of the nature and progress of knowledge from one of today's great thinkers. Throughout history, mankind has struggled to understand life's mysteries, from the mundane to the seemingly miraculous.",
-    "source": "Open Library"
-  },
-  "https://openlibrary.org/works/OL19994659W": {
-    "url": "https://openlibrary.org/works/OL19994659W",
-    "cover": "OL19994659W",
-    "title": "Linked",
-    "author": "Albert-László Barabási",
-    "shelf": "to-read",
-    "added": "2026-11-13",
-    "read": null,
-    "accessed": "2026-11-13",
-    "description": "\"Albert-Laszlo Barabasi, the nation's foremost expert in the new science of networks, takes us on an intellectual adventure to prove that social networks, corporations, and living organisms are more similar than previously thought.",
     "source": "Open Library"
   },
   "https://openlibrary.org/works/OL16532648W": {
@@ -4881,6 +5001,18 @@
     "read": null,
     "accessed": "2026-11-12",
     "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL19994659W": {
+    "url": "https://openlibrary.org/works/OL19994659W",
+    "cover": "OL19994659W",
+    "title": "Linked",
+    "author": "Albert-László Barabási",
+    "shelf": "to-read",
+    "added": "2026-11-13",
+    "read": null,
+    "accessed": "2026-11-13",
+    "description": "\"Albert-Laszlo Barabasi, the nation's foremost expert in the new science of networks, takes us on an intellectual adventure to prove that social networks, corporations, and living organisms are more similar than previously thought.",
     "source": "Open Library"
   },
   "https://openlibrary.org/works/OL3493377W": {
@@ -6863,6 +6995,18 @@
     "description": "",
     "source": "Open Library"
   },
+  "https://openlibrary.org/works/OL46739W": {
+    "url": "https://openlibrary.org/works/OL46739W",
+    "cover": "OL46739W",
+    "title": "Wally's stories",
+    "author": "Vivian Gussin Paley",
+    "shelf": "read",
+    "added": "2026-12-11",
+    "read": "2026-12-11",
+    "accessed": "2026-12-11",
+    "description": "Publisher's description: Vivian Paley's account of her kindergarten classroom, where children are encouraged to learn by using their fantasies and stories. The book describes the evolution of both teacher and students as they grow to understand each other through this unusual teaching method.",
+    "source": "Open Library"
+  },
   "https://openlibrary.org/works/OL16804289W": {
     "url": "https://openlibrary.org/works/OL16804289W",
     "cover": "OL16804289W",
@@ -7931,6 +8075,73 @@
     "description": "\"When it comes to what we believe, humans see what they want to see. In other words, we have what Julia Galef calls a \"soldier\" mindset. From tribalism and wishful thinking, to rationalizing in our personal lives and everything in between, we are driven to defend the ideas we most want to believe--and shoot down those we don't.",
     "source": "Open Library"
   },
+  "https://uva.theopenscholar.com/montessori-science-program/publications-new": {
+    "url": "https://uva.theopenscholar.com/montessori-science-program/publications-new",
+    "title": "Publications",
+    "author": "Montessori Science Program",
+    "siteName": "Get Started with OpenScholar",
+    "description": "Research suggests Montessori education can improve academic, social, and emotional outcomes for children. Benefits may be strongest when children attend Montessori preschool for several years. Studies also suggest Montessori may help reduce gaps between student groups.",
+    "image": "https://uva.theopenscholar.com/files/styles/width_150/public/montessori-science-program/files/40-dsc04368.jpg?itok=mpdR1jt-",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": null,
+    "source": "Readwise"
+  },
+  "https://en.wikipedia.org/wiki/Roman_question": {
+    "url": "https://en.wikipedia.org/wiki/Roman_question",
+    "title": "Roman question",
+    "author": "",
+    "siteName": "Wikipedia",
+    "description": "The Roman question was a dispute over the pope’s political rule and Italy’s control of Rome. After Italian troops took Rome, popes rejected Italy’s authority and stayed inside the Vatican. The Lateran Pacts of 1929 settled the dispute by making Vatican City an independent state.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/BrecciaPortaPia.jpg/1200px-BrecciaPortaPia.jpg",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": null,
+    "source": "Readwise"
+  },
+  "https://web.mit.edu/allanmc/www/benjamin.pdf": {
+    "url": "https://web.mit.edu/allanmc/www/benjamin.pdf",
+    "title": "The Work of Art in the Age of Mechanical Reproduction",
+    "author": "Walter Benjamin",
+    "siteName": "Massachusetts Institute of Technology",
+    "description": "Mechanical reproduction robs art of its unique presence in time and space. Film and photography turn art into mass exhibition and open it to scientific analysis. New technical methods change art's nature and how people receive it.",
+    "image": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/8111851/ddWgA3pnuZB0bJ3H1ffZd947F-EDeYoV2gFBqjDvKTI-cover-8111851.png",
+    "shelf": "to-read",
+    "added": "2026-12-13",
+    "read": null,
+    "accessed": null,
+    "cover": "e5965ee9a57ef1f8",
+    "source": "Readwise"
+  },
+  "https://jiewei.xyz/notes/plaisir.pdf": {
+    "url": "https://jiewei.xyz/notes/plaisir.pdf",
+    "title": "The Joy of Mathematics",
+    "author": "Jean-Pierre Serre",
+    "siteName": "Jiewei Xiong",
+    "description": "Jean-Pierre Serre describes the pleasure of seeing advanced mathematics unfold. He shows how old problems, surprising counterexamples, and deep theories can shape new discoveries. Mathematics often finds important uses for ideas only many years later.",
+    "image": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/530003892/61dBE3XEKBT8xLDYRQIvJewSufYrMaw5BVm8_rXHios-cove_owlX7AP.png",
+    "shelf": "to-read",
+    "added": "2026-12-10",
+    "read": null,
+    "accessed": null,
+    "cover": "fa542d4351e80615",
+    "source": "Readwise"
+  },
+  "https://comdig.cssociety.org/2026/12/05/cultural-proximity-reveals-a-local-premium-in-collective-memory-2/": {
+    "url": "https://comdig.cssociety.org/2026/12/05/cultural-proximity-reveals-a-local-premium-in-collective-memory-2/",
+    "title": "Cultural proximity reveals a local premium in collective memory",
+    "author": "",
+    "siteName": "Complexity Digest",
+    "description": "People remember famous people from their own country and language better. Events like awards and deaths briefly boost local attention, while global attention rises more slowly and lasts longer. The study shows that collective memory varies by place and over time.",
+    "image": "https://comdig.cssociety.org/wp-content/uploads/2026/12/cfbd24c6-f21e-4119-b764-38abd5792e3c-1.jpg",
+    "shelf": "to-read",
+    "added": "2026-12-07",
+    "read": null,
+    "accessed": null,
+    "source": "Readwise"
+  },
   "https://gwern.net/fiction/mulberry": {
     "url": "https://gwern.net/fiction/mulberry",
     "title": "The Mulberry Tree",
@@ -8415,7 +8626,7 @@
     "read": null,
     "cover": "6cbf2057329d6029",
     "source": "Readwise",
-    "accessed": "2026-11-30"
+    "accessed": null
   },
   "https://www.merriam-webster.com/wordplay/learned-fools-freshman-sophomore-and-the-rest": {
     "url": "https://www.merriam-webster.com/wordplay/learned-fools-freshman-sophomore-and-the-rest",
@@ -8525,7 +8736,7 @@
     "read": "2026-11-24",
     "cover": "b04eabfe7d86595a",
     "source": "Readwise",
-    "accessed": "2026-11-24"
+    "accessed": "2026-12-13"
   },
   "https://www.lesswrong.com/posts/DG5ziWvEyaxRoWNYG/the-measurement-problem-of-consciousness": {
     "url": "https://www.lesswrong.com/posts/DG5ziWvEyaxRoWNYG/the-measurement-problem-of-consciousness",
@@ -8748,7 +8959,7 @@
     "read": "2026-11-24",
     "cover": "0d301dacf67fd667",
     "source": "Readwise",
-    "accessed": "2026-11-24"
+    "accessed": null
   },
   "https://apenwarr.ca/log/20211229-the-gift-of-its-your-problem-now": {
     "url": "https://apenwarr.ca/log/20211229-the-gift-of-its-your-problem-now",
@@ -9194,7 +9405,7 @@
     "added": "2026-11-08",
     "read": null,
     "source": "Readwise",
-    "accessed": "2026-11-22"
+    "accessed": null
   },
   "https://ncetm.org.uk/teaching-for-mastery/mastery-materials/primary-mastery-professional-development/": {
     "url": "https://ncetm.org.uk/teaching-for-mastery/mastery-materials/primary-mastery-professional-development/",
@@ -9576,7 +9787,7 @@
     "read": null,
     "cover": "cc2af5e50fdf81dd",
     "source": "Readwise",
-    "accessed": "2026-11-13"
+    "accessed": null
   },
   "https://arxiv.org/pdf/0809.0151": {
     "url": "https://arxiv.org/pdf/0809.0151",
@@ -9788,7 +9999,7 @@
     "read": "2026-11-13",
     "cover": "30b122fe09578e4c",
     "source": "Readwise",
-    "accessed": "2026-11-13"
+    "accessed": null
   },
   "https://algorithmicbotany.org/papers/abop/abop.lowquality.pdf": {
     "url": "https://algorithmicbotany.org/papers/abop/abop.lowquality.pdf",
@@ -12058,7 +12269,7 @@
     "read": null,
     "cover": "a47c778ce4c1274d",
     "source": "Readwise",
-    "accessed": "2026-03-21"
+    "accessed": null
   },
   "https://forum.effectivealtruism.org/posts/KfPeEd7oMSeFWnKji/how-much-peace-can-a-dollar-buy": {
     "url": "https://forum.effectivealtruism.org/posts/KfPeEd7oMSeFWnKji/how-much-peace-can-a-dollar-buy",
