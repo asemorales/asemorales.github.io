@@ -215,6 +215,18 @@
     "description": "",
     "source": "Open Library"
   },
+  "https://openlibrary.org/works/OL2896994W": {
+    "url": "https://openlibrary.org/works/OL2896994W",
+    "cover": "OL2896994W",
+    "title": "Artificial Intelligence",
+    "author": "Stuart J. Russell",
+    "shelf": "to-read",
+    "added": "2026-12-18",
+    "read": null,
+    "accessed": "2026-12-20",
+    "description": "3rd",
+    "source": "Open Library"
+  },
   "https://openlibrary.org/works/OL93925W": {
     "url": "https://openlibrary.org/works/OL93925W",
     "cover": "OL93925W",
@@ -285,18 +297,6 @@
     "read": null,
     "accessed": "2026-12-19",
     "description": "How six women moved from being computers to being the original programmers of the world’s first powerful electronic brain, the ENIAC.",
-    "source": "Open Library"
-  },
-  "https://openlibrary.org/works/OL2896994W": {
-    "url": "https://openlibrary.org/works/OL2896994W",
-    "cover": "OL2896994W",
-    "title": "Artificial Intelligence",
-    "author": "Stuart J. Russell",
-    "shelf": "to-read",
-    "added": "2026-12-18",
-    "read": null,
-    "accessed": "2026-12-18",
-    "description": "3rd",
     "source": "Open Library"
   },
   "https://openlibrary.org/works/OL8958585W": {
