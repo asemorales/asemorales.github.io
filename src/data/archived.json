@@ -65,6 +65,9 @@
   "https://en.wikipedia.org/wiki/A_Mathematician's_Apology": {
     "submitted": "2026-11-06"
   },
+  "https://en.wikipedia.org/wiki/A_Thousand_Plateaus": {
+    "submitted": "2026-12-20"
+  },
   "https://en.wikipedia.org/wiki/Abstraction_(computer_science)": {
     "submitted": "2026-11-06"
   },
@@ -690,6 +693,10 @@
   "https://www.unife.it/economia/lm.economia/insegnamenti/economia-applicata-avanzata/mat-did/frattini/ff4-arthur1989.pdf": {
     "submitted": "2026-11-06",
     "job": "spn2-7b6633d01c68f5498761723d040a3c7e5e50ae25"
+  },
+  "https://youtu.be/fpjHZc9bbFk?si=JkaJtIbQYY3whi4e": {
+    "submitted": "2026-12-20",
+    "job": "spn2-a520c9d9844e3fffc1edc2dda22bbeff0439a9fe"
   },
   "https://zettelkasten.de/posts/collectors-fallacy/": {
     "submitted": "2026-11-13",
