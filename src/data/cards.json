@@ -131,6 +131,12 @@
     "meta": ["Wikipedia"],
     "text": "A Mathematician's Apology is a 1940 essay by British mathematician G. H. Hardy which defends the pursuit of mathematics for its own sake. Central to Hardy's \"apology\" – in the sense of a formal justification or defence – is an argument that mathematics has value independent of its applications."
   },
+  "https://en.wikipedia.org/wiki/A_Thousand_Plateaus": {
+    "kind": "wikipedia",
+    "title": "A Thousand Plateaus",
+    "meta": ["Wikipedia"],
+    "text": "A Thousand Plateaus: Capitalism and Schizophrenia is a 1980 book by the French philosopher Gilles Deleuze and the French psychoanalyst Félix Guattari. It is the second and final volume of their collaborative work Capitalism and Schizophrenia."
+  },
   "https://en.wikipedia.org/wiki/Abstraction_(computer_science)": {
     "kind": "wikipedia",
     "title": "Abstraction (computer science)",

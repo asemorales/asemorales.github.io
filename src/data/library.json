@@ -2435,14 +2435,6 @@
     "tags": ["science", "philosophy-of-science", "fallibilism"],
     "owned": true
   },
-  "https://openlibrary.org/works/OL19994659W": {
-    "title": "Linked",
-    "author": "Albert-László Barabási",
-    "status": "to-read",
-    "type": "book",
-    "tags": ["science", "networks"],
-    "owned": true
-  },
   "https://openlibrary.org/works/OL16532648W": {
     "title": "Under the Stacks",
     "author": "Saul Hofileña",
@@ -2721,13 +2713,6 @@
     "status": "to-read",
     "type": "book",
     "tags": ["fiction", "politics", "classic"]
-  },
-  "https://openlibrary.org/works/OL64365W": {
-    "title": "Brave New World",
-    "author": "Aldous Huxley",
-    "status": "to-read",
-    "type": "book",
-    "tags": ["fiction", "sci-fi", "classic", "utopia"]
   },
   "https://goodscienceproject.org/articles/a-progress-studies-history-of-early-mit-part-1-training-the-engineers-who-built-the-country/": {
     "title": "A Progress Studies History of Early MIT—Part 1: Training the engineers who built the country",
@@ -3731,13 +3716,6 @@
     "status": "to-read",
     "type": "book",
     "tags": ["philosophy", "epistemology", "classic", "how-to-read-a-book-list"]
-  },
-  "https://openlibrary.org/works/OL27810496W": {
-    "title": "Remembrance of Things Past",
-    "author": "Marcel Proust",
-    "status": "to-read",
-    "type": "book",
-    "tags": ["fiction", "classic", "how-to-read-a-book-list"]
   },
   "https://openlibrary.org/works/OL301143W": {
     "title": "The State and Revolution",
@@ -5552,6 +5530,168 @@
     "type": "website",
     "tags": []
   },
+  "https://openlibrary.org/works/OL93925W": {
+    "title": "Mille plateaux",
+    "author": "Gilles Deleuze",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL137916W": {
+    "title": "Amusing Ourselves to Death",
+    "author": "Neil Postman",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL64440W": {
+    "title": "Brave New World and Brave New World Revisited",
+    "author": "Aldous Huxley",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1077972W": {
+    "title": "Figuring",
+    "author": "Shakuntala Devi",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL32292919W": {
+    "title": "Neoreaction a Basilisk",
+    "author": "Elizabeth Sandifer",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL25461722W": {
+    "title": "Proving Ground",
+    "author": "Kathy Kleiman",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL2896994W": {
+    "title": "Artificial Intelligence",
+    "author": "Stuart J. Russell",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL8958585W": {
+    "title": "La frantumaglia",
+    "author": "Elena Ferrante",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1204971W": {
+    "title": "The Computer and the Brain",
+    "author": "John Von Neumann",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL2959131W": {
+    "title": "The second self",
+    "author": "Sherry Turkle",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL81601W": {
+    "title": "On Writing",
+    "author": "Stephen King",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1190289W": {
+    "title": "À la recherche du temps perdu",
+    "author": "Marcel Proust",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL8201326W": {
+    "title": "Linked",
+    "author": "Albert-László Barabási",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://vermicell.com/blog/pdf-to-epub-heuristics": {
+    "title": "PDF to EPUB is mostly heuristics",
+    "author": "Vermicell",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://iopscience.iop.org/article/10.1088/2632-072X/aec650/pdf": {
+    "title": "The geometry of urban order",
+    "author": "Marc Barthelemy, Geoff Boeing",
+    "status": "to-read",
+    "type": "article",
+    "tags": []
+  },
+  "https://aixrisks.com/": {
+    "title": "How could AI pose an existential risk?",
+    "author": "Hugo Save",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": {
+    "title": "Why I Believe Anthropic Is Not Trustworthy",
+    "author": "mrinank",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://scottaaronson.blog/?p=266": {
+    "title": "What Google Won’t Find",
+    "author": "michael vassar",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://catherinefaherty.com/wp-content/uploads/2017/09/Why-I-dislike-person-first-language-by-Jim-Sinclair.pdf": {
+    "title": "Why I Dislike 'Person First' Language",
+    "author": "Jim Sinclair",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://scottaaronson.blog/?p=304": {
+    "title": "Ten Signs a Claimed Mathematical Breakthrough is Wrong",
+    "author": "Alternative-Science Respectability Checklist",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://augmentedserendipity.com/posts/do-we-think-in-words-language-of-thought#lt-explainer": {
+    "title": "Do we think in words?",
+    "author": "Augmented Serendipity",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://anatomyof.ai/": {
+    "title": "Anatomy of an AI System",
+    "author": "Anatomy of an AI System",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://bactra.org/reviews/wolfram/": {
+    "title": "A New Kind of Science",
+    "author": "Stephen Wolfram",
+    "status": "to-read",
+    "type": "website",
+    "tags": [],
+    "copy": true
+  },
   "https://openlibrary.org/works/OL17091839W": {
     "title": "The Martian",
     "author": "Andy Weir",
@@ -6850,6 +6990,34 @@
     "type": "book",
     "tags": ["psychology", "children"],
     "level": "analytical"
+  },
+  "https://openlibrary.org/works/OL6679521W": {
+    "title": "The Tokyo puzzles",
+    "author": "Kōzaburō Fujimura",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL3948124W": {
+    "title": "Mathematics, a human endeavour",
+    "author": "Harold R. Jacobs",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1892622W": {
+    "title": "The Universe in a Nutshell",
+    "author": "Stephen Hawking",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL39599473W": {
+    "title": "The Illustrated A Brief History of Time / The Universe in a Nutshell",
+    "author": "Stephen Hawking",
+    "status": "read",
+    "type": "book",
+    "tags": []
   },
   "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
     "title": "Group Theory And The Rubik's Cube",

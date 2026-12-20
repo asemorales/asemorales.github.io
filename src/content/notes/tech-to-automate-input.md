@@ -6,7 +6,7 @@ tags: ["technology","guide"]
 ---
 
 *Ceteris paribus*, the quality of what you produce is affected by three factors:
-1. the quantity of what you consume
+1. the quantity of what you consume[^9]
 2. the quality of what you consume
 3. your ability to synthesize[^1]
 
@@ -77,3 +77,5 @@ Useful techniques with [large language models](https://en.wikipedia.org/wiki/Lar
 [^7]: [Culturally default behaviors fill spare time with others’ ideas](https://notes.andymatuschak.org/zMmH3GBLKotdP4t1sdSvEQJ)
 
 [^8]: See [[learning-is-connection|learning is the act of making connections]]
+
+[^9]: To create beauty, you must first experience it.
