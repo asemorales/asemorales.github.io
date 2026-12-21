@@ -5,9 +5,7 @@ updated: 2026-12-01
 tags: ["cognition","systems-thinking"]
 ---
 
-## Being "lazy" and "hard-working" are fixed narratives
-
-Often, people label themselves or others as lazy or hard-working. These may be true, but they are manifestations of a fixed mindset: once one accepts the label, they can easily explain the success or failure of their work and system to being lazy or hard-working, thereby allowing a surface-level analysis of themselves, their systems, and why they act the way they do. Therefore, the labels of lazy and hard working are themselves "lazy" analyses of one's character[^9].
+Being "lazy" and "hard-working" are fixed narratives. Often, people label themselves or others as lazy or hard-working. These may be true, but they are manifestations of a fixed mindset: once one accepts the label, they can easily explain the success or failure of their work and system to being lazy or hard-working, thereby allowing a surface-level analysis of themselves, their systems, and why they act the way they do. Therefore, the labels of lazy and hard working are themselves "lazy" analyses of one's character[^9].
 
 ## Laziness and industriousness have use cases
 
@@ -19,7 +17,7 @@ Both are neutral attributes, neither positive or negative, until put into contex
 
 ## Intentionality outperforms both laziness and industriousness
 
-**Real life often calls for a mix of both strategies.** Accepting that oneself is "lazy" or "hard-working" is inefficient by reality's standards of what is the optimal strategy.
+**Often, real life calls for a mix of both strategies.** Accepting that oneself is "lazy" or "hard-working" is inefficient by reality's standards of what is the optimal strategy.
 
 By ascribing oneself to the attribute of "lazy" or "hard-working", most of which are labels others place onto us that we learn to internalize, one accepts that they unintentionally default to one mode or another, and is therefore more likely to continue that behavior, creating a reinforcing feedback loop that is suboptimal in practice. It is analogous to believing through fixed mindset that one is "too dumb/old/lazy" to do $X$, and practicing a growth mindset is to let go of those labels and prioritize growth through intentionality.
 
