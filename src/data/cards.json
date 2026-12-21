@@ -473,6 +473,12 @@
     "meta": ["Wikipedia"],
     "text": "The h-index is an author-level metric that measures both the productivity and citation impact of the publications, initially used for an individual scientist or scholar. The h-index correlates with success indicators such as winning the Nobel Prize, being accepted for research fellowships and holding positions at top universities."
   },
+  "https://en.wikipedia.org/wiki/Hal_Abelson": {
+    "kind": "wikipedia",
+    "title": "Hal Abelson",
+    "meta": ["Wikipedia"],
+    "text": "Harold Abelson is an American mathematician and computer scientist. He is a professor of computer science and engineering in the Department of Electrical Engineering and Computer Science at the Massachusetts Institute of Technology (MIT), a founding director of both Creative Commons and the Free Software Foundation, creator of the MIT App Inventor platform, and co-author of the widely used…"
+  },
   "https://en.wikipedia.org/wiki/Halting_problem": {
     "kind": "wikipedia",
     "title": "Halting problem",
