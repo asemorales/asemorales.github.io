@@ -228,6 +228,10 @@
   "https://en.wikipedia.org/wiki/Foundation_model#Frontier_models": {
     "submitted": "2026-12-02"
   },
+  "https://en.wikipedia.org/wiki/Functional_completeness": {
+    "submitted": "2026-12-21",
+    "job": "spn2-2c05b829ebd953f7d2eff4d0ca079974348cc0f2"
+  },
   "https://en.wikipedia.org/wiki/Funding_of_science": {
     "submitted": "2026-11-06"
   },
@@ -389,6 +393,10 @@
   "https://en.wikipedia.org/wiki/Partially_ordered_set": {
     "submitted": "2026-11-13"
   },
+  "https://en.wikipedia.org/wiki/Pathological_demand_avoidance": {
+    "submitted": "2026-12-21",
+    "job": "spn2-3671910ea666d859568510e458842396994a2255"
+  },
   "https://en.wikipedia.org/wiki/Pens%C3%A9es": {
     "submitted": "2026-11-08"
   },
@@ -460,6 +468,10 @@
   },
   "https://en.wikipedia.org/wiki/Spontaneous_symmetry_breaking": {
     "submitted": "2026-11-13"
+  },
+  "https://en.wikipedia.org/wiki/St._Scholastica%27s_College%2C_Manila": {
+    "submitted": "2026-12-21",
+    "job": "spn2-26b68c63970852d7e5868eddfce3c3dc16ada7ee"
   },
   "https://en.wikipedia.org/wiki/Stack_Exchange": {
     "submitted": "2026-11-09"
