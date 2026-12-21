@@ -9,7 +9,7 @@
   },
   "https://algorithmicbotany.org/papers/": {
     "firstSeen": "2026-11-30",
-    "failures": 1
+    "failures": 0
   },
   "https://archive.org/details/autobiographical1979eins": {
     "firstSeen": "2026-11-30",
@@ -98,6 +98,10 @@
   },
   "https://en.wikipedia.org/wiki/A_Mathematician's_Apology": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/A_Thousand_Plateaus": {
+    "firstSeen": "2026-12-21",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Abstraction_(computer_science)": {
@@ -322,6 +326,10 @@
   },
   "https://en.wikipedia.org/wiki/H-index": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://en.wikipedia.org/wiki/Hal_Abelson": {
+    "firstSeen": "2026-12-21",
     "failures": 0
   },
   "https://en.wikipedia.org/wiki/Halting_problem": {
@@ -700,6 +708,10 @@
     "firstSeen": "2026-11-30",
     "failures": 0
   },
+  "https://harpers.org/archive/1932/10/in-praise-of-idleness/": {
+    "firstSeen": "2026-12-21",
+    "failures": 0
+  },
   "https://link.springer.com/article/10.1007/s11192-024-04936-1": {
     "firstSeen": "2026-11-30",
     "failures": 0
@@ -850,6 +862,14 @@
   },
   "https://www.unife.it/economia/lm.economia/insegnamenti/economia-applicata-avanzata/mat-did/frattini/ff4-arthur1989.pdf": {
     "firstSeen": "2026-11-30",
+    "failures": 0
+  },
+  "https://youtu.be/-J_xL4IGhJA?si=rmYA09j_VB4WePAw": {
+    "firstSeen": "2026-12-21",
+    "failures": 0
+  },
+  "https://youtu.be/fpjHZc9bbFk?si=JkaJtIbQYY3whi4e": {
+    "firstSeen": "2026-12-21",
     "failures": 0
   },
   "https://zettelkasten.de/posts/collectors-fallacy/": {
