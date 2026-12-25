@@ -161,6 +161,10 @@
   "https://en.wikipedia.org/wiki/Crystal_structure": {
     "submitted": "2026-11-11"
   },
+  "https://en.wikipedia.org/wiki/Cura_personalis": {
+    "submitted": "2026-12-25",
+    "job": "spn2-5ce8fb44751092a40dc7fd0982404f19bd739874"
+  },
   "https://en.wikipedia.org/wiki/De_facto_and_de_jure": {
     "submitted": "2026-11-06"
   },
@@ -625,6 +629,13 @@
   },
   "https://shiki.style/": {
     "submitted": "2026-11-06"
+  },
+  "https://simple.wikipedia.org/wiki/Simple_English_Wikipedia": {
+    "submitted": "2026-12-25"
+  },
+  "https://simple.wikipedia.org/wiki/Wikipedia%3AHow_to_write_Simple_English_pages": {
+    "submitted": "2026-12-25",
+    "job": "spn2-1f8af6812727e169578724d7ffd487edd09ed5ee"
   },
   "https://slate.com/business/2013/01/the-myth-of-technological-unemployment.html": {
     "submitted": "2026-12-01",
