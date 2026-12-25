@@ -5656,20 +5656,6 @@
     "type": "website",
     "tags": []
   },
-  "https://catherinefaherty.com/wp-content/uploads/2017/09/Why-I-dislike-person-first-language-by-Jim-Sinclair.pdf": {
-    "title": "Why I Dislike 'Person First' Language",
-    "author": "Jim Sinclair",
-    "status": "to-read",
-    "type": "website",
-    "tags": []
-  },
-  "https://scottaaronson.blog/?p=304": {
-    "title": "Ten Signs a Claimed Mathematical Breakthrough is Wrong",
-    "author": "Alternative-Science Respectability Checklist",
-    "status": "to-read",
-    "type": "website",
-    "tags": []
-  },
   "https://augmentedserendipity.com/posts/do-we-think-in-words-language-of-thought#lt-explainer": {
     "title": "Do we think in words?",
     "author": "Augmented Serendipity",
@@ -5691,6 +5677,97 @@
     "type": "website",
     "tags": [],
     "copy": true
+  },
+  "https://openlibrary.org/works/OL17643261W": {
+    "title": "Why Johnny can't add",
+    "author": "",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL22541818W": {
+    "title": "The Garden of Forking Paths",
+    "author": "Jorge Luis Borges",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL104850W": {
+    "title": "The Aleph and other stories, 1933-1969",
+    "author": "Jorge Luis Borges",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL19598241W": {
+    "title": "Tanner Lectures in Human Values",
+    "author": "Amartya Sen",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL2365005W": {
+    "title": "The accumulation of capital",
+    "author": "Rosa Luxemburg",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL38077032W": {
+    "title": "Photographs of British Algae",
+    "author": "Anna Atkins",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL19729672W": {
+    "title": "What editors do",
+    "author": "Peter Ginna",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL15835702W": {
+    "title": "Dear genius",
+    "author": "Ursula Nordstrom",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL47357622W": {
+    "title": "The Business of Books",
+    "author": "André Schiffrin",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL460029W": {
+    "title": "aha!",
+    "author": "Martin Gardner",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL17323593W": {
+    "title": "Thing Explainer",
+    "author": "Randall Munroe",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL23176860W": {
+    "title": "Book from the ground",
+    "author": "Xu, Bing",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://archium.ateneo.edu/cgi/viewcontent.cgi?article=1483&context=paha": {
+    "title": "Interview with Karina A. Bolasco",
+    "author": "",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
   },
   "https://openlibrary.org/works/OL17091839W": {
     "title": "The Martian",
@@ -7019,6 +7096,37 @@
     "type": "book",
     "tags": []
   },
+  "https://openlibrary.org/works/OL25262422W": {
+    "title": "Post Growth",
+    "author": "Tim Jackson",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://catherinefaherty.com/wp-content/uploads/2017/09/Why-I-dislike-person-first-language-by-Jim-Sinclair.pdf": {
+    "title": "Why I Dislike 'Person First' Language",
+    "author": "Jim Sinclair",
+    "status": "read",
+    "type": "website",
+    "tags": [],
+    "finished": "2026-12-25"
+  },
+  "https://scottaaronson.blog/?p=304": {
+    "title": "Ten Signs a Claimed Mathematical Breakthrough is Wrong",
+    "author": "Alternative-Science Respectability Checklist",
+    "status": "read",
+    "type": "website",
+    "tags": [],
+    "finished": "2026-12-25"
+  },
+  "https://forum.effectivealtruism.org/posts/q2TfTirvspCTH2vbZ/the-best-cause-will-disappoint-you-an-intro-to-the": {
+    "title": "The best cause will disappoint you: An intro to the optimisers curse",
+    "author": "titotal",
+    "status": "read",
+    "type": "website",
+    "tags": ["effective-altruism", "decision-making"],
+    "finished": "2026-12-25"
+  },
   "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
     "title": "Group Theory And The Rubik's Cube",
     "author": "Hannah Provenza",
@@ -7232,13 +7340,6 @@
     "status": "reading",
     "type": "article",
     "tags": ["statistics", "science", "research", "paper"]
-  },
-  "https://forum.effectivealtruism.org/posts/q2TfTirvspCTH2vbZ/the-best-cause-will-disappoint-you-an-intro-to-the": {
-    "title": "The best cause will disappoint you: An intro to the optimisers curse",
-    "author": "titotal",
-    "status": "reading",
-    "type": "website",
-    "tags": ["effective-altruism", "decision-making"]
   },
   "https://daiwz.net/course/logic/books/AMIL2edn.pdf": {
     "title": "A Mathematical Introduction to Logic",
