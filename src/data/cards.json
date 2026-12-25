@@ -299,6 +299,12 @@
     "meta": ["Wikipedia"],
     "text": "In crystallography, crystal structure is a description of the ordered arrangement of atoms, ions, or molecules in a crystalline material. Ordered structures occur from the intrinsic nature of constituent particles to form symmetric patterns that repeat along the principal directions of three-dimensional space in matter."
   },
+  "https://en.wikipedia.org/wiki/Cura_personalis": {
+    "kind": "wikipedia",
+    "title": "Cura personalis",
+    "meta": ["Wikipedia"],
+    "text": "Cura personalis is a Latin phrase that translates to \"personal care\" but is widely translated as \"care for the entire person.\" Cura personalis suggests individualized attention to the needs of the other."
+  },
   "https://en.wikipedia.org/wiki/DSRP": {
     "kind": "wikipedia",
     "title": "DSRP",
@@ -1144,6 +1150,18 @@
     "title": "Shiki",
     "meta": [],
     "text": "TextMate grammar powered, same engine as your VS Code. Improves with VS Code."
+  },
+  "https://simple.wikipedia.org/wiki/Simple_English_Wikipedia": {
+    "kind": "wikipedia",
+    "title": "Simple English Wikipedia",
+    "meta": ["Wikipedia"],
+    "text": "The Simple English Wikipedia is a Simple English language or Learning English version of Wikipedia, an online encyclopedia, written in a language that is easy to understand, but still is natural and correct."
+  },
+  "https://simple.wikipedia.org/wiki/Wikipedia%3AHow_to_write_Simple_English_pages": {
+    "kind": "wikipedia",
+    "title": "Wikipedia:How to write Simple English pages",
+    "meta": ["Wikipedia"],
+    "text": ""
   },
   "https://slate.com/business/2013/01/the-myth-of-technological-unemployment.html": {
     "kind": "page",
