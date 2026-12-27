@@ -143,6 +143,12 @@
     "meta": ["Wikipedia"],
     "text": "In software, an abstraction provides access while hiding details that otherwise might make access more challenging. It focuses attention on details of greater importance. Examples include the abstract data type which separates use from the representation of data and functions that form a call tree that is more general at the base and more specific towards the leaves."
   },
+  "https://en.wikipedia.org/wiki/Adult_neurogenesis": {
+    "kind": "wikipedia",
+    "title": "Adult neurogenesis",
+    "meta": ["Wikipedia"],
+    "text": "Adult neurogenesis is the process in which neurons are generated from neural stem cells in the adult. This process differs from prenatal neurogenesis."
+  },
   "https://en.wikipedia.org/wiki/Agile_software_development": {
     "kind": "wikipedia",
     "title": "Agile software development",
@@ -178,6 +184,12 @@
     "title": "Author-level metrics",
     "meta": ["Wikipedia"],
     "text": "Author-level metrics are citation metrics that measure the bibliometric impact of individual authors, researchers, academics, and scholars. Many metrics have been developed that take into account varying numbers of factors."
+  },
+  "https://en.wikipedia.org/wiki/Bomb_pulse": {
+    "kind": "wikipedia",
+    "title": "Bomb pulse",
+    "meta": ["Wikipedia"],
+    "text": "The bomb pulse is the sudden increase of carbon-14 (14C) in Earth's atmosphere due to the hundreds of above-ground nuclear tests that started in 1945 and intensified after 1950 until 1963, when the Limited Test Ban Treaty was signed by the United States, the Soviet Union and the United Kingdom. These blasts were followed by an almost doubling of the relative concentration of 14C in the atmosphere."
   },
   "https://en.wikipedia.org/wiki/C++": {
     "kind": "wikipedia",

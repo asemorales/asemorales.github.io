@@ -5,7 +5,7 @@ updated: 2026-12-20
 tags: ["writing","creative"]
 ---
 
-When one sits down to write, the usual process is to write into an empty editor. This might be writing a stream-of-consciousness, creating an outline, dumping scattered ideas, or so on. Ironically, this form of writing as traditional writing editors support it does not seem very conducive to writing.
+When one sits down to write, the usual process is to write into an empty editor. This might be writing in a manner of stream-of-consciousness, creating an outline, dumping scattered ideas, or so on. Ironically, this form of writing as traditional writing editors support it does not seem very conducive to writing.
 
 In [The Making of Disco Elysium](https://youtu.be/fpjHZc9bbFk?si=JkaJtIbQYY3whi4e), the writers use Articy to write dialogue trees. The process of writing this involves adding a dialog box, each with a short sentence, linking boxes together, and adding more and more short sentences in new boxes. One of the writers states:
 

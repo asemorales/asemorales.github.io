@@ -5769,6 +5769,41 @@
     "type": "website",
     "tags": []
   },
+  "https://openlibrary.org/works/OL34516374W": {
+    "title": "Instantiation",
+    "author": "Greg Egan",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL20336389W": {
+    "title": "International Macroeconomics",
+    "author": "Robert C. Feenstra",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL3936256W": {
+    "title": "The winner's curse",
+    "author": "Richard H. Thaler",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1934468W": {
+    "title": "The dappled world",
+    "author": "Nancy Cartwright",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://www.nber.org/system/files/working_papers/w1926/w1926.pdf": {
+    "title": "w1926",
+    "author": "",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
   "https://openlibrary.org/works/OL17091839W": {
     "title": "The Martian",
     "author": "Andy Weir",
@@ -7126,6 +7161,34 @@
     "type": "website",
     "tags": ["effective-altruism", "decision-making"],
     "finished": "2026-12-25"
+  },
+  "https://openlibrary.org/works/OL1142154W": {
+    "title": "Old Possum's Book of Practical Cats (Harvest Book)",
+    "author": "T. S. Eliot",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1515165W": {
+    "title": "The monkey's paw",
+    "author": "W. W. Jacobs",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL459942W": {
+    "title": "Mathematical Carnival",
+    "author": "Martin Gardner",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL460005W": {
+    "title": "The 2nd Scientific American Book of Mathematical Puzzles & Diversions",
+    "author": "Martin Gardner",
+    "status": "read",
+    "type": "book",
+    "tags": []
   },
   "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
     "title": "Group Theory And The Rubik's Cube",
