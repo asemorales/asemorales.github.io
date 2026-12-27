@@ -215,6 +215,54 @@
     "description": "",
     "source": "Open Library"
   },
+  "https://openlibrary.org/works/OL34516374W": {
+    "url": "https://openlibrary.org/works/OL34516374W",
+    "cover": "OL34516374W",
+    "title": "Instantiation",
+    "author": "Greg Egan",
+    "shelf": "to-read",
+    "added": "2026-12-27",
+    "read": null,
+    "accessed": "2026-12-27",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL20336389W": {
+    "url": "https://openlibrary.org/works/OL20336389W",
+    "cover": "OL20336389W",
+    "title": "International Macroeconomics",
+    "author": "Robert C. Feenstra",
+    "shelf": "to-read",
+    "added": "2026-12-27",
+    "read": null,
+    "accessed": "2026-12-27",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL3936256W": {
+    "url": "https://openlibrary.org/works/OL3936256W",
+    "cover": "OL3936256W",
+    "title": "The winner's curse",
+    "author": "Richard H. Thaler",
+    "shelf": "to-read",
+    "added": "2026-12-27",
+    "read": null,
+    "accessed": "2026-12-27",
+    "description": "Richard Thaler challenges the received economic wisdom by revealing many of the paradoxes that abound even in the most painstakingly constructed transactions. He presents literate, challenging, and often funny examples of such anomalies as why the winners at auctions are often the real losers - they pay too much and suffer the \"winner's curse\" - why gamblers bet on long shots at the end of a…",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL1934468W": {
+    "url": "https://openlibrary.org/works/OL1934468W",
+    "cover": "OL1934468W",
+    "title": "The dappled world",
+    "author": "Nancy Cartwright",
+    "shelf": "to-read",
+    "added": "2026-12-27",
+    "read": null,
+    "accessed": "2026-12-27",
+    "description": "",
+    "source": "Open Library"
+  },
   "https://openlibrary.org/works/OL17643261W": {
     "url": "https://openlibrary.org/works/OL17643261W",
     "cover": "OL17643261W",
@@ -1355,6 +1403,18 @@
     "description": "",
     "source": "Open Library"
   },
+  "https://openlibrary.org/works/OL1088554W": {
+    "url": "https://openlibrary.org/works/OL1088554W",
+    "cover": "OL1088554W",
+    "title": "In Praise of Idleness and Other Essays",
+    "author": "Bertrand Russell",
+    "shelf": "to-read",
+    "added": "2026-12-04",
+    "read": null,
+    "accessed": "2026-12-04",
+    "description": "174p. ; 20cm",
+    "source": "Open Library"
+  },
   "https://openlibrary.org/works/OL708894W": {
     "url": "https://openlibrary.org/works/OL708894W",
     "cover": "OL708894W",
@@ -1401,18 +1461,6 @@
     "read": null,
     "accessed": "2026-12-02",
     "description": "Chad Newsome has gone to Paris. He is charmed by Old World fascinations and caught up in the leisurely craft and bohemian direction of European worldliness. An older woman of rank and adventurous but subtle skill, Madame de Vionnet, strokes his ego and does her best to keep Chad in Paris indefinitely. Chad's mother lives in Woollett, Mass., and wants her son to return to run the family business.",
-    "source": "Open Library"
-  },
-  "https://openlibrary.org/works/OL1088554W": {
-    "url": "https://openlibrary.org/works/OL1088554W",
-    "cover": "OL1088554W",
-    "title": "In Praise of Idleness and Other Essays",
-    "author": "Bertrand Russell",
-    "shelf": "to-read",
-    "added": "2026-12-04",
-    "read": null,
-    "accessed": "2026-12-04",
-    "description": "174p. ; 20cm",
     "source": "Open Library"
   },
   "https://openlibrary.org/works/OL276314W": {
@@ -7259,6 +7307,54 @@
     "description": "",
     "source": "Open Library"
   },
+  "https://openlibrary.org/works/OL1142154W": {
+    "url": "https://openlibrary.org/works/OL1142154W",
+    "cover": "OL1142154W",
+    "title": "Old Possum's Book of Practical Cats (Harvest Book)",
+    "author": "T. S. Eliot",
+    "shelf": "read",
+    "added": "2026-12-27",
+    "read": "2026-12-27",
+    "accessed": "2026-12-27",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL1515165W": {
+    "url": "https://openlibrary.org/works/OL1515165W",
+    "cover": "OL1515165W",
+    "title": "The monkey's paw",
+    "author": "W. W. Jacobs",
+    "shelf": "read",
+    "added": "2026-12-26",
+    "read": "2019",
+    "accessed": "2026-12-26",
+    "description": "A mummified monkey's paw carrying a spell grants three wishes to each of its owners and fulfills them in unexpected and terrible ways. Includes an analysis of the story and a biography of the author.",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL459942W": {
+    "url": "https://openlibrary.org/works/OL459942W",
+    "cover": "OL459942W",
+    "title": "Mathematical Carnival",
+    "author": "Martin Gardner",
+    "shelf": "read",
+    "added": "2026-12-26",
+    "read": "2026-12-26",
+    "accessed": "2026-12-26",
+    "description": "",
+    "source": "Open Library"
+  },
+  "https://openlibrary.org/works/OL460005W": {
+    "url": "https://openlibrary.org/works/OL460005W",
+    "cover": "OL460005W",
+    "title": "The 2nd Scientific American Book of Mathematical Puzzles & Diversions",
+    "author": "Martin Gardner",
+    "shelf": "read",
+    "added": "2026-12-26",
+    "read": "2026-12-26",
+    "accessed": "2026-12-26",
+    "description": "Vol. [2] has title: The 2nd Scientific American book of mathematical puzzles & diversions.The third volume of the author's puzzles from Scientific American was published under title: New mathematical diversions from Scientific American. Includes bibliography.",
+    "source": "Open Library"
+  },
   "https://openlibrary.org/works/OL25262422W": {
     "url": "https://openlibrary.org/works/OL25262422W",
     "cover": "OL25262422W",
@@ -8398,6 +8494,19 @@
     "accessed": "2026-11-13",
     "description": "\"When it comes to what we believe, humans see what they want to see. In other words, we have what Julia Galef calls a \"soldier\" mindset. From tribalism and wishful thinking, to rationalizing in our personal lives and everything in between, we are driven to defend the ideas we most want to believe--and shoot down those we don't.",
     "source": "Open Library"
+  },
+  "https://www.nber.org/system/files/working_papers/w1926/w1926.pdf": {
+    "url": "https://www.nber.org/system/files/working_papers/w1926/w1926.pdf",
+    "title": "w1926",
+    "author": "",
+    "siteName": "NBER",
+    "description": "",
+    "image": null,
+    "shelf": "to-read",
+    "added": "2026-12-27",
+    "read": null,
+    "accessed": null,
+    "source": "Readwise"
   },
   "https://archium.ateneo.edu/cgi/viewcontent.cgi?article=1483&context=paha": {
     "url": "https://archium.ateneo.edu/cgi/viewcontent.cgi?article=1483&context=paha",
