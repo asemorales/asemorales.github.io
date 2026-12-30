@@ -15,7 +15,7 @@ Godfrey-Smith elaborates on this further, and posits that minds exist for organi
 
 ## In evaluation of AI systems
 
-AI research has similarly been applying adaptability as a measure of intelligence. The ARC benchmark evaluates intelligence in AI systems based on he efficiency of skill acquisition (i.e. excluding existing skills)[^cite-chollet-arc], and other work compares the intelligence of biological to artificial intelligence on the basis of adaptability[^cite-bennett-absmitai].
+AI research has similarly been applying adaptability as a measure of intelligence. The ARC benchmark evaluates intelligence in AI systems based on the efficiency of skill acquisition (i.e. excluding existing skills)[^cite-chollet-arc], and other work compares the intelligence of biological to artificial intelligence on the basis of adaptability[^cite-bennett-absmitai].
 
 [^cite-chollet-arc]: [Chollet, 2019, On the Measure of Intelligence](https://arxiv.org/abs/1911.01547)
 

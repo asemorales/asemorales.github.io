@@ -61,6 +61,10 @@ The graph on the homepage is inspired by the graph view in Obsidian, which displ
 
 ## Library
 
+>[!quote]Jorge Luis Borges, *Poema des los dones* (Translation mine[^8])
+>I, who once imagined Paradise /
+>as though disguised to be a library
+
 Items in the [[published/paratext/library|library]] are pulled from my [Open Library](https://openlibrary.org/)[^3] and [Readwise Reader](https://readwise.io/read) accounts. The status and tags of each item are stored in a note in my Obsidian vault. Book covers and descriptions are from Open Library. When missing, I try to add the details to Open Library as a way to enforce a system that includes contributing to open source in my day-to-day life[^4]. Claude is used to standardize titles and authors, pull English translations for foreign titles, generate tags per work, and hide duplicates present in both my Open Library and Readwise Reader accounts[^6].
 
 The algorithm for suggesting what I should read next selects items from my library[^7] based on the following criteria. In descending priority:
@@ -95,3 +99,5 @@ For a full list of this site's features, see [[lorem-ipsum|this page]].
 [^6]: Also see [[tech-to-automate-input|using technology to control the quantity and quality of what you consume.]]
 
 [^7]: To clarify, the "Next to read" algorithm does not find new material for me outside the library. It simply selects items from my existing library.
+
+[^8]: These lines are more popularly misquoted and translated as "Paradise will be a kind of library." The original lines, *"yo, que me figuraba el Paraíso bajo la especie de una biblioteca."* is closer in literal meaning to "I, who imagined Paradise in the appearance of a library". The original stanza (from which this appears as the last two lines) uses an ABBA rhyming scheme in [hendecasyllable](https://en.wikipedia.org/wiki/Hendecasyllable) with stress on the 1st, 6th, and 10th syllables. To preserve some of the original's rhythm and rhyme, I translated these lines into iambic pentameter, with assonance and internal rhyme.

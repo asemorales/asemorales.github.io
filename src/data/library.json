@@ -5348,13 +5348,6 @@
     "type": "book",
     "tags": []
   },
-  "https://openlibrary.org/works/OL1088554W": {
-    "title": "In Praise of Idleness and Other Essays",
-    "author": "Bertrand Russell",
-    "status": "to-read",
-    "type": "book",
-    "tags": []
-  },
   "https://openlibrary.org/works/OL3737039W": {
     "title": "Limits to Growth",
     "author": "Donella H. Meadows",
@@ -5409,13 +5402,6 @@
     "author": "Eliezer Yudkowsky",
     "status": "to-read",
     "type": "website",
-    "tags": []
-  },
-  "https://openlibrary.org/works/OL2123017W": {
-    "title": "From two to five",
-    "author": "Корней Иванович Чуковский",
-    "status": "to-read",
-    "type": "book",
     "tags": []
   },
   "https://openlibrary.org/works/OL1542633W": {
@@ -5800,6 +5786,202 @@
   "https://www.nber.org/system/files/working_papers/w1926/w1926.pdf": {
     "title": "w1926",
     "author": "",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL20033620W": {
+    "title": "The gardener and the carpenter",
+    "author": "Alison Gopnik",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL110959W": {
+    "title": "Labyrinths",
+    "author": "Jorge Luis Borges",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL4972652W": {
+    "title": "Mathematics and the Imagination",
+    "author": "Edward Kasner",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL46398W": {
+    "title": "The Naked Sun",
+    "author": "Isaac Asimov",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL46387W": {
+    "title": "Nine tomorrows",
+    "author": "Isaac Asimov",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL2163649W": {
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL13703833W": {
+    "title": "Poetics",
+    "author": "Aristotle",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1285005W": {
+    "title": "History of the Decline and Fall of the Roman Empire Complete and Unabridged",
+    "author": "Edward Gibbon",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL10460639W": {
+    "title": "On revolution",
+    "author": "Hannah Arendt",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL10460638W": {
+    "title": "The Human Condition",
+    "author": "Hannah Arendt",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL17435129W": {
+    "title": "Older Than The Stars",
+    "author": "Karen Fox",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL17335118W": {
+    "title": "The Boy who Loved Math",
+    "author": "Deborah Heiligman",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL459475W": {
+    "title": "The wall",
+    "author": "Peter Sís",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL18353690W": {
+    "title": "The rhythms of English poetry",
+    "author": "Derek Attridge",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL5958458W": {
+    "title": "Rescuing Patty Hearst",
+    "author": "Virginia Holman",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL18235049W": {
+    "title": "The Art of fact",
+    "author": "Kevin Kerrane",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL16239918W": {
+    "title": "The lifespan of a fact",
+    "author": "John D'Agata",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL1088514W": {
+    "title": "In praise of idleness",
+    "author": "Bertrand Russell",
+    "status": "to-read",
+    "type": "book",
+    "tags": []
+  },
+  "https://asteriskmag.substack.com/p/the-rise-and-fall-of-the-worlds-best": {
+    "title": "The rise and fall of the world's best curriculum",
+    "author": "Asterisk",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman": {
+    "title": "The Strange, Dark Tale Of The Woman Who “Debunked” The Claude-Alpöge Riemann Proof",
+    "author": "Jesse Singal",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://blog.karthiktadepalli.com/p/asi-2027": {
+    "title": "I don’t expect superintelligence in 2027",
+    "author": "Karthik Tadepalli",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://thepointmag.com/examined-life/the-part-about-the-machines/": {
+    "title": "The Part About the Machines",
+    "author": "Brunella Tipismana Urbano",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://scholarstage.substack.com/p/thoughts-on-human-agency": {
+    "title": "On Human Agency",
+    "author": "T. Greer",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://lukascox.substack.com/p/how-not-to-argue-against-ai": {
+    "title": "How (Not) To Argue Against AI",
+    "author": "Lukas Cox",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://thenode.biologists.com/the-paradox-of-doctoral-training/careers/": {
+    "title": "The paradox of doctoral training",
+    "author": "Olga Zueva",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://primroset.substack.com/p/selling-out-for-stem": {
+    "title": "selling out for STEM",
+    "author": "primrose",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": {
+    "title": "The Bitter Lesson of Biology",
+    "author": "Aaron Feller",
+    "status": "to-read",
+    "type": "website",
+    "tags": []
+  },
+  "https://jaredpurcell.com/wp-content/uploads/2019/09/intra.pdf": {
+    "title": "INTRA: Interactive Tutorial on Rhythm Analysis",
+    "author": "PC",
     "status": "to-read",
     "type": "website",
     "tags": []
@@ -7190,6 +7372,65 @@
     "type": "book",
     "tags": []
   },
+  "https://openlibrary.org/works/OL2568879W": {
+    "title": "Where the Wild Things Are",
+    "author": "",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL261196W": {
+    "title": "Oh, the Places You'll Go!",
+    "author": "Dr. Seuss",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL476630W": {
+    "title": "When we were very young",
+    "author": "A. A. Milne",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL476498W": {
+    "title": "Now we are six",
+    "author": "A. A. Milne",
+    "status": "read",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL2123017W": {
+    "title": "From two to five",
+    "author": "Корней Иванович Чуковский",
+    "status": "read",
+    "type": "book",
+    "tags": [],
+    "finished": "2026-12-30"
+  },
+  "https://openlibrary.org/works/OL3923600W": {
+    "title": "A Pattern Language",
+    "author": "Christopher Alexander",
+    "status": "read",
+    "type": "book",
+    "tags": ["architecture", "aesthetics"],
+    "owned": true,
+    "finished": "2026-12-30"
+  },
+  "https://sproutstack.substack.com/p/i-am-an-anthropic-employee": {
+    "title": "I am an ANTHROPIC EMPLOYEE.",
+    "author": "Russell Sprout",
+    "status": "read",
+    "type": "website",
+    "tags": []
+  },
+  "https://www.reclaimyourinnerlife.com/p/psychiatry-may-have-suicide-backwards": {
+    "title": "Psychiatry May Have Suicide Backwards",
+    "author": "Justin Garson",
+    "status": "read",
+    "type": "website",
+    "tags": []
+  },
   "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
     "title": "Group Theory And The Rubik's Cube",
     "author": "Hannah Provenza",
@@ -7446,14 +7687,6 @@
     "type": "website",
     "tags": ["economics", "ethics", "inequality", "philosophy"]
   },
-  "https://openlibrary.org/works/OL3923600W": {
-    "title": "A Pattern Language",
-    "author": "Christopher Alexander",
-    "status": "reading",
-    "type": "book",
-    "tags": ["architecture", "aesthetics"],
-    "owned": true
-  },
   "https://read.readwise.io/read/01m8vfeg1n1z4x10fgqj55gjdd": {
     "title": "How to Read a Book",
     "author": "Mortimer J. Adler, Charles Van Doren",
@@ -7461,6 +7694,27 @@
     "type": "website",
     "tags": [],
     "copy": true
+  },
+  "https://openlibrary.org/works/OL444890W": {
+    "title": "Selected Non-Fictions",
+    "author": "Jorge Luis Borges",
+    "status": "reading",
+    "type": "book",
+    "tags": []
+  },
+  "https://openlibrary.org/works/OL10460640W": {
+    "title": "The Origins of Totalitarianism",
+    "author": "Hannah Arendt",
+    "status": "reading",
+    "type": "book",
+    "tags": []
+  },
+  "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DB09CAC332B9FDB937363963352A1AD3/S2056469424000500a.pdf/mental-disorders-may-prevent-not-cause-suicide.pdf": {
+    "title": "Mental Disorders May Prevent, Not Cause, Suicide",
+    "author": "Annie Swanepoel, C. A. Soper",
+    "status": "reading",
+    "type": "website",
+    "tags": []
   },
   "https://openlibrary.org/works/OL14908941W": {
     "title": "Mockingjay",

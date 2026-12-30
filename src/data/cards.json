@@ -443,6 +443,12 @@
     "meta": ["Wikipedia", "Foundation model"],
     "text": "Certain highly advanced foundation models are termed \"frontier models\", whether because they expand the frontier (state of the art) or because they are considered above a certain threshold of risk.[1]"
   },
+  "https://en.wikipedia.org/wiki/From_Two_to_Five": {
+    "kind": "wikipedia",
+    "title": "From Two to Five",
+    "meta": ["Wikipedia"],
+    "text": "From Two to Five is a 1933 book of Korney Chukovsky devoted to the language development in children. It was first published in 1928 under the title Little Children. It is an annotated collection of \"childlore\", peculiar expressions and instinctive neologisms uttered by children. Throughout his life Chukovsky published it over twenty times, each time expanding and reworking it."
+  },
   "https://en.wikipedia.org/wiki/Functional_completeness": {
     "kind": "wikipedia",
     "title": "Functional completeness",
@@ -532,6 +538,12 @@
     "title": "Hedge (linguistics)",
     "meta": ["Wikipedia"],
     "text": "In linguistics, a hedge is a word or phrase used in a sentence to express ambiguity, probability, caution, or indecisiveness about the remainder of the sentence, rather than full accuracy, certainty, confidence, or decisiveness. Hedges can also allow speakers and writers to introduce ambiguity in meaning and typicality as a category member."
+  },
+  "https://en.wikipedia.org/wiki/Hendecasyllable": {
+    "kind": "wikipedia",
+    "title": "Hendecasyllable",
+    "meta": ["Wikipedia"],
+    "text": "In poetry, a hendecasyllable is a line of eleven syllables. The term may refer to several different poetic meters, the older of which are quantitative and used chiefly in classical poetry, and the newer of which are syllabic or accentual-syllabic and used in medieval and modern poetry."
   },
   "https://en.wikipedia.org/wiki/Homophily": {
     "kind": "wikipedia",
@@ -1138,6 +1150,12 @@
     "title": "Welcome to Open Library | Open Library",
     "meta": [],
     "text": "Millions of books available through Controlled Digital Lending"
+  },
+  "https://openlibrary.org/works/OL47357622W/The_Business_of_Books": {
+    "kind": "page",
+    "title": "The Business of Books (2001) by André Schiffrin | Open Library",
+    "meta": [],
+    "text": "Post-war American publishing has been ruthlessly transformed since André Schiffrin joined its ranks in 1956. Gone is a plethora of small but prestigious houses that often put ideas before profit in their publishing decisions, sometimes even deliberately. Now six behemoths share 80% of the market and profit margin is all."
   },
   "https://pages.github.com/": {
     "kind": "page",
