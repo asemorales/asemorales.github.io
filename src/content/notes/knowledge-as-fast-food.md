@@ -13,6 +13,8 @@ That one can foster this ability, too, is far more rewarding, integrative, and l
 
 Hence, intuition (in how to look for knowledge) creates quantity and quality of knowledge to be consumed, which in turn creates more intuition (in ideas to be validated).
 
-It also augments the ability to synthesize: consumption of knowledge in traditional sources is easy due to the fluency heuristic, and often results in silos. Consumption of knowledge in nontraditional sources is an active practice of dismantling silos. This is the quintessence of synthesis.
+It also augments the ability to synthesize[^1]: consumption of knowledge in traditional sources is easy due to the fluency heuristic, and often results in silos and quick short-term gains that deteriorate faster. Consumption of knowledge in nontraditional sources is an active practice of dismantling silos and achieving [desirable difficulty](https://en.wikipedia.org/wiki/Desirable_difficulty) for long-term learning. This is the quintessence of synthesis.
 
 Hence, if one is to produce knowledge, one must realize this: All that is now known was once intuition. [[intuition-transcends-knowledge|Beyond the fast food of knowledge, strive for the deep nourishment of intuition.]]
+
+[^1]: Also see the [generation effect](https://en.wikipedia.org/wiki/Generation_effect)

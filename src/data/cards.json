@@ -329,6 +329,12 @@
     "meta": ["Wikipedia"],
     "text": "De facto and de jure are contrasting concepts, with de facto being used to refer to the actual existence of a state of affairs, and de jure being used to refer to the legal existence of something even if it is not represented in reality. These terms are particularly used in the context of law and governance."
   },
+  "https://en.wikipedia.org/wiki/Desirable_difficulty": {
+    "kind": "wikipedia",
+    "title": "Desirable difficulty",
+    "meta": ["Wikipedia"],
+    "text": "A desirable difficulty, in the context of learning, refers to conditions or aspects of learning that require more effort, but which ultimately improve long-term performance. Although there are many ways to introduce difficulties in learning, only some of these difficulties will be desirable for enhancing learning, comprehension, and future performance."
+  },
   "https://en.wikipedia.org/wiki/Development_studies": {
     "kind": "wikipedia",
     "title": "Development studies",
@@ -460,6 +466,12 @@
     "title": "Funding of science",
     "meta": ["Wikipedia"],
     "text": "Research funding is a term that generally encompasses any funding for scientific research in the areas of natural science, technology, and social science. While different methods can be used to disburse funding, the term generally connotes funding obtained through a competitive process, in which potential research projects are evaluated, with only the most promising and economically viable…"
+  },
+  "https://en.wikipedia.org/wiki/Generation_effect": {
+    "kind": "wikipedia",
+    "title": "Generation effect",
+    "meta": ["Wikipedia"],
+    "text": "The generation effect is a psychological phenomenon whereby information is better remembered if it is generated from one's own mind rather than simply read. Researchers have struggled to fully explain why generated information is better recalled than read information, as no single explanation has been comprehensive."
   },
   "https://en.wikipedia.org/wiki/Goodhart%27s_law": {
     "kind": "wikipedia",
