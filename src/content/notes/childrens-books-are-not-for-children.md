@@ -29,11 +29,16 @@ It is thus that we end up with children's literature that is overwhelmingly abou
 
 Imagine if adult literature had, in nearly every book or article, a moral about how you, the adult reader, are being naughty or inconsiderate or egocentric (this article is one such example). Adults would hardly enjoy reading (and far less than they already do) if that were the case! Yet we have collectively accepted this as the norm in children's literature.
 
+Hence, children's literature is not written for the joy of the child reader. While educational content is certainly important, there is no reason that literature for the tendencies of the real child should be sacrificed for that of the ideal. It has become, in effect, a parallel to Borge's critique of how the great literary classics are selected:
+
+>[!quote]Jorge Luis Borges, *Prologue to 'A Personal Library'*
+>The professors, who are the ones who dispense fame, are interested less in beauty than in literature's dates and changes, and in the prolix analysis of books that have been written for that analysis, not for the joy of the reader.
+
 ## What would children's books for children look like?
 
-Several children's classics are classics because they are about real children, from rebellious to bossy to fickle, by adults who observe and understand them.
+Several children's classics are classics because they are about and for real children, from rebellious to bossy to fickle, by adults who observe and understand them.
 
-Take, for example, the mischief of Sendak's protagonist in *Where the Wild Things Are*, who dons a wolf suit and chases their dog 'round the house with a fork (and is then called "WILD THING" by his mother). Or *The Cat in the Hat* by Dr. Seuss, which does the opposite of preaching to the child about tidiness. Rather, the child is bored from the rain, lets the cat in the hat into the house against their better judgement, and is scared of being scolded by their mother for the mess the cat has made. Or the children in Milne's poems[^6]:
+Take, for example, the mischief of Sendak's protagonist in *Where the Wild Things Are*, who dons a wolf suit and chases their dog 'round the house with a fork (and is then called "WILD THING" by his mother). Or *The Cat in the Hat* by Dr. Seuss, which does the opposite of preaching to the child about tidiness. Rather, the child is bored from the rain, lets the cat in the hat into the house against their better judgment, and is scared of being scolded by their mother for the mess the cat has made. Or Milne's poems, told with attention to the repetition, cognitive load, and word constructions of children[^6]:
 
 >[!quote]A.A. Milne, *Independence* (In *When we were very young*)
 >I never did, I never did, I never *did* like “Now take care, dear!” \
@@ -53,7 +58,7 @@ Take, for example, the mischief of Sendak's protagonist in *Where the Wild Thing
 >“Mother,” he said, said he; \
 >“You must never go down to the end of the town, if you don’t go down with me.”
 
-These are truly children's literature for children because they are for the child who reads them, and not the adult who shapes the child. They accept the child's emotions and tendencies, even when they seem absurd to adults. There is no imposition of morals or realities upon the children, but an acceptance of the tendencies of childhood.
+These are children's literature for children because they are for the delight of the child who reads (or listens to) them, and not the adult who shapes the child. They accept the child's emotions and tendencies, even when they seem absurd to adults. There is no imposition of morals or realities upon the children[^8], but an acceptance of the tendencies of childhood, and trust that the child will learn of morals and realities though their interests and intellect[^7].
 
 If these children's classics were written today by unknown authors and submitted to publishing houses, they would likely be turned down on the grounds of: "Is this what we want to teach our kids?" Such is the tragedy of today's children's literature.
 
@@ -74,3 +79,7 @@ If these children's classics were written today by unknown authors and submitted
 [^6]: Author of *Winnie the Pooh*, who wrote his stories based on his experiences with his son, Christopher Robin. Although references are quick to point out that Winnie-the-Pooh was named after his son's teddy bear, it was a swan in the lake that his son originally named Pooh[^cite-milne]. The teddy bear was originally named Edward, as in Edward Bear. It was only later that the bear was renamed to Winnie, and thus Milne created Winnie-the-Pooh.
 
 [^cite-milne]: Milne, 1924, When We Were Very Young
+
+[^7]: In Feynman's *[letter to Vincent Van Der Hyde (July 21, 1986)](https://en.wikipedia.org/wiki/Perfectly_Reasonable_Deviations_from_the_Beaten_Track)*, Der Hyde worries that his son is spending too much time on his interests at the expense of academic excellence and well-roundedness. Feynman's advice to him is to allow his son to do so, and trust that his son's interest and intellect will lead him to develop other areas later on. His son's grades may suffer in the short-term, but learning by interest will benefit him most in the long-term.
+
+[^8]: Much children's books are merely adults imposing realities on children. Few children's books are those that are enjoyable to the child. Fewer still are those that manage to do both. Dr. Seuss's *Oh, the Places You'll Go!* is, to me, the work that defines the field of that rare last category.

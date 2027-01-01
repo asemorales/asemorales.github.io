@@ -809,6 +809,12 @@
     "meta": ["Wikipedia"],
     "text": "The Pensées (Thoughts) is a collection of fragments written by the French 17th-century philosopher and mathematician Blaise Pascal. Pascal's religious conversion led him into a life of asceticism, and the Pensées was in many ways his life's work. It represented Pascal's defense of the Christian religion, and the concept of \"Pascal's wager\" stems from a portion of this work."
   },
+  "https://en.wikipedia.org/wiki/Perfectly_Reasonable_Deviations_from_the_Beaten_Track": {
+    "kind": "wikipedia",
+    "title": "Perfectly Reasonable Deviations from the Beaten Track",
+    "meta": ["Wikipedia"],
+    "text": "Perfectly Reasonable Deviations from the Beaten Track: The Letters of Richard P. Feynman is a collection of Nobel Prize winner Richard Feynman's letters."
+  },
   "https://en.wikipedia.org/wiki/Phase_transition": {
     "kind": "wikipedia",
     "title": "Phase transition",
