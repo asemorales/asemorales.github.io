@@ -1,4 +1,290 @@
 {
+  "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
+    "title": "Group Theory And The Rubik's Cube",
+    "author": "Hannah Provenza",
+    "status": "reading",
+    "type": "article",
+    "tags": ["math", "group-theory", "puzzles", "paper"]
+  },
+  "https://arxiv.org/pdf/2611.06641": {
+    "title": "The Logic of Emergence",
+    "author": "David H. Wolpert, David C. Krakauer",
+    "status": "reading",
+    "type": "article",
+    "tags": ["emergence", "complexity", "paper"]
+  },
+  "https://arxiv.org/pdf/quant-ph/9908043": {
+    "title": "Ultimate physical limits to computation",
+    "author": "Seth Lloyd",
+    "status": "reading",
+    "type": "article",
+    "tags": ["physics", "computer-science", "paper"]
+  },
+  "https://read.readwise.io/read/01m6v4nx79dgy1hgkaxs6n6y8k": {
+    "title": "Perfectly Reasonable Deviations From the Beaten Track",
+    "author": "Richard P. Feynman, Michelle Feynman, Timothy Ferris",
+    "status": "reading",
+    "type": "book",
+    "tags": ["physics", "biography", "letters"],
+    "copy": true
+  },
+  "https://www.scrummanager.com/files/nato1968e.pdf": {
+    "title": "Software Engineering",
+    "author": "Peter Naur, Brian Randell",
+    "status": "reading",
+    "type": "article",
+    "tags": ["software", "computer-science", "history", "paper"]
+  },
+  "https://read.readwise.io/read/01m6hfrx2801s3hes63aq0p4kr": {
+    "title": "Economic Possibilities for Our Grandchildren",
+    "author": "John Maynard Keynes",
+    "status": "reading",
+    "type": "website",
+    "tags": ["economics", "essays", "classic"]
+  },
+  "https://read.readwise.io/read/01m6hatxmr25qn6qven5y08m39": {
+    "title": "Complexity and Postmodernism: Understanding Complex Systems",
+    "author": "Paul Cilliers",
+    "status": "reading",
+    "type": "book",
+    "tags": ["complexity", "philosophy"]
+  },
+  "https://read.readwise.io/read/01m6haefry0nzpzj4fe4q07qwk": {
+    "title": "Towards a Theory of Complicatedness: Framework for Complex Systems Analysis and Design",
+    "author": "Victor Tang, Vesa Salminen",
+    "status": "reading",
+    "type": "article",
+    "tags": ["complexity", "systems-thinking", "paper"]
+  },
+  "https://read.readwise.io/read/01m6h48vx1mb9mvcm3jg5abtm7": {
+    "title": "Downward Causation and the Autonomy of Weak Emergence",
+    "author": "Mark Bedau",
+    "status": "reading",
+    "type": "article",
+    "tags": ["emergence", "philosophy", "paper"]
+  },
+  "https://arxiv.org/pdf/0809.0151": {
+    "title": "More Really is Different",
+    "author": "Mile Gu, Christian Weedbrook, Alvaro Perales, Michael A. Nielsen",
+    "status": "reading",
+    "type": "article",
+    "tags": ["paper", "complexity", "emergence", "physics"]
+  },
+  "https://read.readwise.io/read/01m6ev5h2jpgwvjwy5wp82a6v1": {
+    "title": "The Conscious Mind: In Search of a Fundamental Theory",
+    "author": "David J. Chalmers",
+    "status": "reading",
+    "type": "book",
+    "tags": ["philosophy-of-mind", "consciousness"],
+    "copy": true
+  },
+  "https://read.readwise.io/read/01m6b2ppwv0pj0ssn13tcxxqps": {
+    "title": "The Complete Essays",
+    "author": "Michel de Montaigne",
+    "status": "reading",
+    "type": "book",
+    "tags": ["essays", "philosophy", "classic"],
+    "copy": true
+  },
+  "https://github.com/joeattueyi/cours-analyse": {
+    "title": "A course in Analysis",
+    "author": "Camille Jordan",
+    "status": "reading",
+    "type": "website",
+    "tags": ["math", "analysis", "textbook"]
+  },
+  "https://read.readwise.io/read/01m3h00gagh0yzvcyq35qdf3by": {
+    "title": "Nicomachean Ethics",
+    "author": "Aristotle",
+    "status": "reading",
+    "type": "book",
+    "tags": ["philosophy", "ethics", "classic"],
+    "copy": true
+  },
+  "https://isa-afp.org/browser_info/current/AFP/DPDA_Complement_HU/outline.pdf": {
+    "title": "Deterministic Context-Free Languages Are Closed Under Complementation (Hopcroft and Ullman)",
+    "author": "Kan Taskin, Tobias Nipkow",
+    "status": "reading",
+    "type": "website",
+    "tags": ["computer-science", "logic", "paper"]
+  },
+  "https://read.readwise.io/read/01m3a5rxb5dpsx3bncyeehw1ft": {
+    "title": "A Treatise on Man and the Development of His Faculties",
+    "author": "Adolphe Quetelet",
+    "status": "reading",
+    "type": "book",
+    "tags": ["sociology", "statistics", "classic", "human-patterns"]
+  },
+  "https://arxiv.org/pdf/math/9404236": {
+    "title": "On proof and progress in mathematics",
+    "author": "William P. Thurston",
+    "status": "reading",
+    "type": "article",
+    "tags": ["math", "philosophy", "essays", "paper"],
+    "after": ["https://openlibrary.org/works/OL3918291W"]
+  },
+  "https://read.readwise.io/read/01m09vrn52e3vj88njxwv2tsp6": {
+    "title": "A Concise Introduction to Mathematical Logic",
+    "author": "Wolfgang Rautenberg",
+    "status": "reading",
+    "type": "book",
+    "tags": ["logic", "math", "textbook"]
+  },
+  "https://www.ams.org/journals/notices/202607/noti3373/noti3373.html": {
+    "title": "Peter Sarnak on “The AlphaZero Test” for Mathematics",
+    "author": "Peter Sarnak",
+    "status": "reading",
+    "type": "article",
+    "tags": ["math", "ai", "paper"]
+  },
+  "https://read.readwise.io/read/01kzk732m261htv1a69jfzt4wr": {
+    "title": "Let It Be",
+    "author": "Dermot Moran",
+    "status": "reading",
+    "type": "article",
+    "tags": ["philosophy", "phenomenology", "paper"]
+  },
+  "https://read.readwise.io/read/01kz5sdz0gz5mh5nx64h59ktca": {
+    "title": "Position: LLMs Can’t Jump",
+    "author": "Tom Zahavy",
+    "status": "reading",
+    "type": "article",
+    "tags": ["ai", "paper"]
+  },
+  "https://read.readwise.io/read/01kyvbfty2ahq9wbm958ex7kyq": {
+    "title": "Program Verification: The Very Idea",
+    "author": "James H. Fetzer",
+    "status": "reading",
+    "type": "article",
+    "tags": ["computer-science", "philosophy", "logic", "paper"]
+  },
+  "https://www.science.org/doi/10.1126/science.aej4257": {
+    "title": "Advancing science by designing for surprise",
+    "author": "James Evans, Casey Petroff, Gary King",
+    "status": "reading",
+    "type": "article",
+    "tags": ["science", "research", "paper"]
+  },
+  "https://www2.math.uu.se/~thulin/mm/breiman.pdf": {
+    "title": "Statistical Modeling: The Two Cultures",
+    "author": "Leo Breiman",
+    "status": "reading",
+    "type": "article",
+    "tags": ["statistics", "machine-learning", "paper"]
+  },
+  "https://oecs.mit.edu/pub/64sucmct/release/1": {
+    "title": "The Language of Thought Hypothesis",
+    "author": "Nicolas Porot, Eric Mandelbaum",
+    "status": "reading",
+    "type": "website",
+    "tags": ["cognitive-science", "philosophy-of-mind", "language"]
+  },
+  "https://read.readwise.io/read/01kxker8jap6s044h9ag3rhx0r": {
+    "title": "On The Scalability Of Cooperative Structures: Remarks On G. A. Cohen, Why Not Socialism?",
+    "author": "Joseph Heath",
+    "status": "reading",
+    "type": "article",
+    "tags": ["philosophy", "politics", "sociology", "paper"]
+  },
+  "https://arxiv.org/pdf/2601.03220": {
+    "title": "From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence",
+    "author": "Marc Finzi, Shikai Qiu, Yiding Jiang, Pavel Izmailov, J. Zico Kolter, Andrew Gordon Wilson",
+    "status": "reading",
+    "type": "article",
+    "tags": ["machine-learning", "computer-science", "paper"]
+  },
+  "https://static1.squarespace.com/static/5f29a430a2b6a34680879cc0/t/6a06392b70af613cf631f5d0/1778792747560/rsta.2024.0533.pdf": {
+    "title": "World models, artificial general intelligence and the hard problems of life–mind continuity: toward a unified understanding of natural and artificial intelligence",
+    "author": "Adam Safron, Michael Levin, Victoria Klimaj, Zahra Sheikhbahaee, Dalton Sakthivadivel, Adeel Razi, David Ha, Nick Hay, Kevin Schmidt, Irina Rish, David Krakauer, Melanie Mitchell, Samuel J. Gershman, Joshua B. Tenenbaum",
+    "status": "reading",
+    "type": "article",
+    "tags": ["ai", "cognitive-science", "paper"]
+  },
+  "https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/JudgementAndChoice.MappingBoundedRationality.DKahneman2003.pdf": {
+    "title": "A Perspective On Judgment And Choice",
+    "author": "Daniel Kahneman",
+    "status": "reading",
+    "type": "article",
+    "tags": ["psychology", "decision-making", "paper"]
+  },
+  "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124": {
+    "title": "Why Most Published Research Findings Are False",
+    "author": "John P. A. Ioannidis",
+    "status": "reading",
+    "type": "article",
+    "tags": ["statistics", "science", "research", "paper"]
+  },
+  "https://daiwz.net/course/logic/books/AMIL2edn.pdf": {
+    "title": "A Mathematical Introduction to Logic",
+    "author": "Herbert B. Enderton",
+    "status": "reading",
+    "type": "book",
+    "tags": ["math", "logic", "computer-science", "computability"]
+  },
+  "https://openlibrary.org/works/OL3056824W": {
+    "title": "Mortal Questions",
+    "author": "Thomas Nagel",
+    "status": "reading",
+    "type": "book",
+    "tags": ["philosophy", "ethics"]
+  },
+  "https://read.readwise.io/read/01m7cdcff446mbb3h0tmjeyn6x": {
+    "title": "Favorite Counseling and Therapy Homework Assignments",
+    "author": "Howard G. Rosenthal",
+    "status": "reading",
+    "type": "book",
+    "tags": ["therapy"]
+  },
+  "https://blog.landeconomics.org/p/is-land-supply-fixed-part-1-the-netherlands": {
+    "title": "Is land supply fixed? Part 1: The Netherlands and land reclamation",
+    "author": "Lars Doucet",
+    "status": "reading",
+    "type": "website",
+    "tags": ["economics"]
+  },
+  "https://en.wikipedia.org/wiki/Capability_approach": {
+    "title": "Capability approach",
+    "author": "Wikipedia contributors",
+    "status": "reading",
+    "type": "website",
+    "tags": ["economics", "ethics", "philosophy"]
+  },
+  "https://ophi.org.uk/sites/default/files/Sen-1979_Equality-of-What.pdf": {
+    "title": "Equality of What?",
+    "author": "Amartya Sen",
+    "status": "reading",
+    "type": "website",
+    "tags": ["economics", "ethics", "inequality", "philosophy"]
+  },
+  "https://read.readwise.io/read/01m8vfeg1n1z4x10fgqj55gjdd": {
+    "title": "How to Read a Book",
+    "author": "Mortimer J. Adler, Charles Van Doren",
+    "status": "reading",
+    "type": "website",
+    "tags": [],
+    "copy": true
+  },
+  "https://openlibrary.org/works/OL444890W": {
+    "title": "Selected Non-Fictions",
+    "author": "Jorge Luis Borges",
+    "status": "reading",
+    "type": "book",
+    "tags": ["essays", "philosophy"]
+  },
+  "https://openlibrary.org/works/OL10460640W": {
+    "title": "The Origins of Totalitarianism",
+    "author": "Hannah Arendt",
+    "status": "reading",
+    "type": "book",
+    "tags": ["politics", "history", "philosophy"]
+  },
+  "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DB09CAC332B9FDB937363963352A1AD3/S2056469424000500a.pdf/mental-disorders-may-prevent-not-cause-suicide.pdf": {
+    "title": "Mental Disorders May Prevent, Not Cause, Suicide",
+    "author": "Annie Swanepoel, C. A. Soper",
+    "status": "reading",
+    "type": "article",
+    "tags": ["psychology", "medicine", "paper"]
+  },
   "https://openlibrary.org/works/OL19544188W": {
     "title": "The Chinese Language: Fact and Fantasy",
     "author": "John DeFrancis",
@@ -557,7 +843,8 @@
     "author": "Sergey Gavrilets",
     "status": "to-read",
     "type": "book",
-    "tags": ["sociology", "game-theory"]
+    "tags": ["sociology", "game-theory"],
+    "copy": true
   },
   "https://openlibrary.org/works/OL77609W": {
     "title": "Being and Time",
@@ -1308,7 +1595,7 @@
     "tags": ["learning", "spaced-repetition", "software"]
   },
   "https://projecteuclid.org/journals/notre-dame-journal-of-formal-logic/volume-18/issue-3/A-reassessment-of-George-Booles-theory-of-logic/10.1305/ndjfl/1093888009.pdf": {
-    "title": "A reassessment of George Boole's theory of logic.",
+    "title": "A reassessment of George Boole's theory of logic",
     "author": "James W. van Evra",
     "status": "to-read",
     "type": "article",
@@ -1816,7 +2103,7 @@
   },
   "https://julianrdcosta.substack.com/p/any-realizable-implementation-of": {
     "title": "Any Realizable Implementation of a Sufficiently Large Lookup Table Must Be Conscious",
-    "author": "Julian",
+    "author": "Julian D'Costa",
     "status": "to-read",
     "type": "website",
     "tags": ["computer-science", "ai"]
@@ -2152,7 +2439,7 @@
   },
   "https://neilbarton.net/wp-content/uploads/2022/01/week_04_konstanz.pdf": {
     "title": "Week 4: The Ghosts Of Departed Quantities? Berkeley And The Analysts",
-    "author": "Dr. Neil Barton",
+    "author": "Neil Barton",
     "status": "to-read",
     "type": "website",
     "tags": ["math", "history", "philosophy"]
@@ -2648,7 +2935,7 @@
     "title": "forall x: An Introduction to Formal Logic",
     "author": "P. D. Magnus",
     "status": "to-read",
-    "type": "website",
+    "type": "book",
     "tags": ["logic", "textbook"]
   },
   "https://openlibrary.org/works/OL46301917W": {
@@ -2942,8 +3229,8 @@
     "title": "The Polarization of the U.S. Labor Market",
     "author": "David H. Autor, Lawrence F. Katz, Melissa S. Kearney",
     "status": "to-read",
-    "type": "website",
-    "tags": ["economics", "inequality", "technology"]
+    "type": "article",
+    "tags": ["economics", "inequality", "technology", "paper"]
   },
   "https://openlibrary.org/works/OL1215287W": {
     "title": "Chance and Necessity",
@@ -3012,15 +3299,15 @@
     "title": "Rational Fools: A Critique of the Behavioral Foundations of Economic Theory",
     "author": "Amartya Sen",
     "status": "to-read",
-    "type": "website",
-    "tags": ["economics", "rationality", "philosophy"]
+    "type": "article",
+    "tags": ["economics", "rationality", "philosophy", "paper"]
   },
   "https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f24/wrap/readings/Amartya-Sen-Nobel-AER-1999.pdf": {
     "title": "The Possibility Of Social Choice",
     "author": "Amartya Sen",
     "status": "to-read",
-    "type": "website",
-    "tags": ["economics", "politics", "decision-making"]
+    "type": "article",
+    "tags": ["economics", "politics", "decision-making", "paper"]
   },
   "https://www.reviewertoo.com/ai-is-turning-math-into-a-science/?ref=reviewer-too-newsletter": {
     "title": "AI is turning math into a science",
@@ -3084,13 +3371,6 @@
     "status": "to-read",
     "type": "article",
     "tags": ["ai", "computability", "paper"]
-  },
-  "https://openlibrary.org/works/OL514629W": {
-    "title": "\"Surely You're Joking, Mr. Feynman\"",
-    "author": "Richard P. Feynman",
-    "status": "to-read",
-    "type": "book",
-    "tags": ["physics", "memoir", "biography"]
   },
   "https://www.lesswrong.com/posts/DG5ziWvEyaxRoWNYG/the-measurement-problem-of-consciousness": {
     "title": "The Measurement Problem of Consciousness",
@@ -3194,18 +3474,18 @@
     "title": "From Reciprocity to Trade: How Cooperative Infrastructures Form the Basis of Human Socioeconomic Evolution",
     "author": "Rahul Oka, Agustín Fuentes",
     "status": "to-read",
-    "type": "website",
-    "tags": ["anthropology", "economics", "evolution"]
+    "type": "article",
+    "tags": ["anthropology", "economics", "evolution", "paper"]
   },
   "https://mally.stanford.edu/Papers/twenty-five.pdf": {
     "title": "Twenty-Five Basic Theorems in Situation and World Theory",
     "author": "Edward N. Zalta",
     "status": "to-read",
-    "type": "website",
-    "tags": ["logic", "metaphysics", "philosophy"]
+    "type": "article",
+    "tags": ["logic", "metaphysics", "philosophy", "paper"]
   },
   "https://mally.stanford.edu/principia.pdf": {
-    "title": "Principia Logico-Metaphysica (Draft/Excerpt)",
+    "title": "Principia Logico-Metaphysica",
     "author": "Edward N. Zalta",
     "status": "to-read",
     "type": "website",
@@ -3215,8 +3495,8 @@
     "title": "The Logical Structure of Spinoza's Ethics, Part I",
     "author": "Charles Jarrett",
     "status": "to-read",
-    "type": "website",
-    "tags": ["philosophy", "logic", "metaphysics"]
+    "type": "article",
+    "tags": ["philosophy", "logic", "metaphysics", "paper"]
   },
   "https://openlibrary.org/works/OL19846650W": {
     "title": "Elements of Finite Model Theory",
@@ -3386,7 +3666,7 @@
     "tags": ["politics", "economics", "philosophy", "essays"]
   },
   "https://ocw.mit.edu/courses/6-890-algorithmic-lower-bounds-fun-with-hardness-proofs-fall-2014/": {
-    "title": "Algorithmic Lower Bounds: Fun with Hardness Proofs (MIT 6.890, Fall 2014)",
+    "title": "Algorithmic Lower Bounds: Fun with Hardness Proofs",
     "author": "Erik Demaine",
     "status": "to-read",
     "type": "website",
@@ -3939,7 +4219,7 @@
     "author": "William James",
     "status": "to-read",
     "type": "book",
-    "tags": ["religion", "psychology", "classic", "how-to-read-a-book-list"]
+    "tags": ["religion", "psychology", "classic", "how-to-read-a-book-list", "borges-personal-library"]
   },
   "https://openlibrary.org/works/OL1502064W": {
     "title": "The Principles of Psychology",
@@ -4016,7 +4296,7 @@
     "author": "Herman Melville",
     "status": "to-read",
     "type": "book",
-    "tags": ["fiction", "classic", "how-to-read-a-book-list"]
+    "tags": ["fiction", "classic", "how-to-read-a-book-list", "borges-personal-library"]
   },
   "https://openlibrary.org/works/OL102749W": {
     "title": "Moby-Dick",
@@ -4632,7 +4912,7 @@
     "author": "Jonathan Swift",
     "status": "to-read",
     "type": "book",
-    "tags": ["fiction", "politics", "classic", "how-to-read-a-book-list"]
+    "tags": ["fiction", "politics", "classic", "how-to-read-a-book-list", "borges-personal-library"]
   },
   "https://openlibrary.org/works/OL20755W": {
     "title": "Journal to Stella",
@@ -5276,7 +5556,7 @@
     "author": "Herodotus",
     "status": "to-read",
     "type": "book",
-    "tags": ["history", "classic", "how-to-read-a-book-list"]
+    "tags": ["history", "classic", "how-to-read-a-book-list", "borges-personal-library"]
   },
   "https://openlibrary.org/works/OL43832W": {
     "title": "The Complete Greek Tragedies",
@@ -5315,676 +5595,1403 @@
   },
   "https://www.metaculus.com/notebooks/15760/wisdom-of-the-crowd-vs-the-best-of-the-best-of-the-best/": {
     "title": "Wisdom of the Crowd vs. the Best of the Best of the Best",
-    "author": "",
+    "author": "nikos",
     "status": "to-read",
     "type": "website",
     "tags": ["probability", "statistics", "rationality"]
   },
   "https://blog.rootsofprogress.org/the-four-hour-workday-prediction": {
     "title": "Why didn't we get the four-hour workday?",
-    "author": "The Roots of Progress",
+    "author": "Jason Crawford",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["economics", "progress", "history"]
   },
   "https://openlibrary.org/works/OL43357W": {
     "title": "Asya",
-    "author": "Ivan Sergeevich Turgenev",
+    "author": "Ivan Turgenev",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "classic"]
   },
   "https://openlibrary.org/works/OL3333455W": {
     "title": "The Man Who Knew Infinity",
     "author": "Robert Kanigel",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["math", "biography", "history"]
   },
   "https://openlibrary.org/works/OL45499W": {
-    "title": "Tao te Ching",
-    "author": "老子",
+    "title": "Tao Te Ching",
+    "author": "Laozi",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["philosophy", "religion", "classic"]
   },
   "https://openlibrary.org/works/OL3737039W": {
     "title": "Limits to Growth",
     "author": "Donella H. Meadows",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["economics", "systems-thinking", "complexity"]
   },
   "https://openlibrary.org/works/OL6450612W": {
-    "title": "Social limits to growth",
+    "title": "Social Limits to Growth",
     "author": "Fred Hirsch",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["economics", "sociology"]
   },
   "https://openlibrary.org/works/OL19857132W": {
     "title": "The China Model: Political Meritocracy and the Limits of Democracy",
     "author": "Daniel A. Bell",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["politics", "philosophy"]
   },
   "https://openlibrary.org/works/OL2670501W": {
     "title": "The End of History and the Last Man",
     "author": "Francis Fukuyama",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["politics", "history", "philosophy"]
   },
   "https://openlibrary.org/works/OL166970W": {
     "title": "The House of the Dead",
-    "author": "Fiódor Dostoievski",
+    "author": "Fyodor Dostoevsky",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "classic"]
   },
   "https://gwern.net/fiction/mulberry": {
     "title": "The Mulberry Tree",
     "author": "Gwern Branwen",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["fiction", "short-stories"]
   },
   "https://gwern.net/interview-dwarkesh": {
     "title": "Dwarkesh Patel Interview",
     "author": "Gwern",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["ai", "writing"]
   },
   "https://www.lesswrong.com/posts/5yFRd3cjLpm3Nd6Di/argument-screens-off-authority": {
     "title": "Argument Screens Off Authority",
     "author": "Eliezer Yudkowsky",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["rationality", "epistemology"]
   },
   "https://openlibrary.org/works/OL1542633W": {
-    "title": "Education and peace",
+    "title": "Education and Peace",
     "author": "Maria Montessori",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["education", "politics"]
   },
   "https://openlibrary.org/works/OL1542640W": {
-    "title": "Montessori Method - Maria Montessori",
+    "title": "The Montessori Method",
     "author": "Maria Montessori",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["education", "learning"]
   },
   "https://openlibrary.org/works/OL3025647W": {
-    "title": "The creation of states in international law",
-    "author": "Crawford, James",
+    "title": "The Creation of States in International Law",
+    "author": "James Crawford",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["politics", "law"]
   },
   "https://openlibrary.org/works/OL21270730W": {
-    "title": "Essay Towards a Philosophy of Education",
+    "title": "An Essay Towards a Philosophy of Education",
     "author": "Charlotte M. Mason",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["education", "philosophy", "homeschool"]
   },
   "https://openlibrary.org/works/OL4806522W": {
-    "title": "Parents and children",
+    "title": "Parents and Children",
     "author": "Charlotte M. Mason",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["education", "homeschool"]
   },
   "https://openlibrary.org/works/OL4806518W": {
     "title": "Ourselves",
     "author": "Charlotte M. Mason",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["education", "ethics", "homeschool"]
   },
   "https://openlibrary.org/works/OL4806524W": {
-    "title": "School education",
+    "title": "School Education",
     "author": "Charlotte M. Mason",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["education", "homeschool"]
   },
   "https://openlibrary.org/works/OL279949W": {
-    "title": "Learning to read",
+    "title": "Learning to Read",
     "author": "Jeanne S. Chall",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["education", "learning"]
   },
   "https://openlibrary.org/works/OL16328898W": {
-    "title": "Home education series",
+    "title": "Home Education Series",
     "author": "Charlotte M. Mason",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["education", "homeschool"]
   },
   "https://openlibrary.org/works/OL2964090W": {
-    "title": "The Case of \"Peter Pan\" (Language, Discourse, Society)",
+    "title": "The Case of Peter Pan, or The Impossibility of Children's Fiction",
     "author": "Jacqueline Rose",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["children", "language"]
   },
   "https://openlibrary.org/works/OL46368W": {
     "title": "The Complete Robot",
     "author": "Isaac Asimov",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "sci-fi", "robotics"]
   },
   "https://uva.theopenscholar.com/montessori-science-program/publications-new": {
     "title": "Publications",
     "author": "Montessori Science Program",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["education", "psychology"]
   },
   "https://en.wikipedia.org/wiki/Roman_question": {
     "title": "Roman question",
-    "author": "",
+    "author": "Wikipedia contributors",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["history", "politics", "religion"]
   },
   "https://web.mit.edu/allanmc/www/benjamin.pdf": {
     "title": "The Work of Art in the Age of Mechanical Reproduction",
     "author": "Walter Benjamin",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["art", "media", "philosophy"]
   },
   "https://jiewei.xyz/notes/plaisir.pdf": {
     "title": "The Joy of Mathematics",
     "author": "Jean-Pierre Serre",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["math", "essays"]
   },
   "https://comdig.cssociety.org/2026/12/05/cultural-proximity-reveals-a-local-premium-in-collective-memory-2/": {
     "title": "Cultural proximity reveals a local premium in collective memory",
-    "author": "",
+    "author": "Complexity Digest",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["complexity", "sociology"]
   },
   "https://openlibrary.org/works/OL93925W": {
-    "title": "Mille plateaux",
-    "author": "Gilles Deleuze",
+    "title": "A Thousand Plateaus",
+    "author": "Gilles Deleuze, Félix Guattari",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["philosophy", "politics"]
   },
   "https://openlibrary.org/works/OL137916W": {
     "title": "Amusing Ourselves to Death",
     "author": "Neil Postman",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["media", "technology", "politics"]
   },
   "https://openlibrary.org/works/OL64440W": {
     "title": "Brave New World and Brave New World Revisited",
     "author": "Aldous Huxley",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "sci-fi", "classic"]
   },
   "https://openlibrary.org/works/OL1077972W": {
     "title": "Figuring",
     "author": "Shakuntala Devi",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["math", "learning"]
   },
   "https://openlibrary.org/works/OL32292919W": {
     "title": "Neoreaction a Basilisk",
     "author": "Elizabeth Sandifer",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["politics", "philosophy", "essays"]
   },
   "https://openlibrary.org/works/OL25461722W": {
     "title": "Proving Ground",
     "author": "Kathy Kleiman",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["computer-science", "history", "biography"]
   },
   "https://openlibrary.org/works/OL2896994W": {
-    "title": "Artificial Intelligence",
-    "author": "Stuart J. Russell",
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart J. Russell, Peter Norvig",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["ai", "computer-science", "textbook"]
   },
   "https://openlibrary.org/works/OL8958585W": {
-    "title": "La frantumaglia",
+    "title": "Frantumaglia",
     "author": "Elena Ferrante",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["writing", "letters"]
   },
   "https://openlibrary.org/works/OL1204971W": {
     "title": "The Computer and the Brain",
-    "author": "John Von Neumann",
+    "author": "John von Neumann",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["computer-science", "neuroscience"]
   },
   "https://openlibrary.org/works/OL2959131W": {
-    "title": "The second self",
+    "title": "The Second Self",
     "author": "Sherry Turkle",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["technology", "psychology"]
   },
   "https://openlibrary.org/works/OL81601W": {
     "title": "On Writing",
     "author": "Stephen King",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["writing", "memoir"]
   },
   "https://openlibrary.org/works/OL1190289W": {
-    "title": "À la recherche du temps perdu",
+    "title": "In Search of Lost Time",
     "author": "Marcel Proust",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "classic"]
   },
   "https://openlibrary.org/works/OL8201326W": {
     "title": "Linked",
     "author": "Albert-László Barabási",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["networks", "complexity"]
   },
   "https://vermicell.com/blog/pdf-to-epub-heuristics": {
     "title": "PDF to EPUB is mostly heuristics",
     "author": "Vermicell",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["software", "technology"]
   },
   "https://iopscience.iop.org/article/10.1088/2632-072X/aec650/pdf": {
     "title": "The geometry of urban order",
     "author": "Marc Barthelemy, Geoff Boeing",
     "status": "to-read",
     "type": "article",
-    "tags": []
+    "tags": ["urban-planning", "complexity", "paper"]
   },
   "https://aixrisks.com/": {
     "title": "How could AI pose an existential risk?",
     "author": "Hugo Save",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["ai", "technology"]
   },
   "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": {
     "title": "Why I Believe Anthropic Is Not Trustworthy",
     "author": "mrinank",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["ai", "ethics"]
   },
   "https://scottaaronson.blog/?p=266": {
     "title": "What Google Won’t Find",
-    "author": "michael vassar",
+    "author": "Scott Aaronson",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["computer-science", "computability"]
   },
   "https://augmentedserendipity.com/posts/do-we-think-in-words-language-of-thought#lt-explainer": {
     "title": "Do we think in words?",
     "author": "Augmented Serendipity",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["language", "cognitive-science", "philosophy-of-mind"]
   },
   "https://anatomyof.ai/": {
     "title": "Anatomy of an AI System",
-    "author": "Anatomy of an AI System",
+    "author": "Kate Crawford, Vladan Joler",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["ai", "technology", "politics"]
   },
   "https://bactra.org/reviews/wolfram/": {
-    "title": "A New Kind of Science",
-    "author": "Stephen Wolfram",
+    "title": "A Rare Blend of Monster Raving Egomania and Utter Batshit Insanity",
+    "author": "Cosma Shalizi",
     "status": "to-read",
     "type": "website",
-    "tags": [],
-    "copy": true
+    "tags": ["complexity", "computer-science", "physics"]
   },
   "https://openlibrary.org/works/OL17643261W": {
-    "title": "Why Johnny can't add",
-    "author": "",
+    "title": "Why Johnny Can't Add",
+    "author": "Morris Kline",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["math-education", "education"]
   },
   "https://openlibrary.org/works/OL22541818W": {
     "title": "The Garden of Forking Paths",
     "author": "Jorge Luis Borges",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "short-stories"]
   },
   "https://openlibrary.org/works/OL104850W": {
-    "title": "The Aleph and other stories, 1933-1969",
+    "title": "The Aleph and Other Stories",
     "author": "Jorge Luis Borges",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "short-stories"]
   },
   "https://openlibrary.org/works/OL19598241W": {
-    "title": "Tanner Lectures in Human Values",
-    "author": "Amartya Sen",
+    "title": "The Standard of Living",
+    "author": "Amartya Sen, John Muellbauer, Ravi Kanbur, Keith Hart, Bernard Williams",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["economics", "ethics", "philosophy"]
   },
   "https://openlibrary.org/works/OL2365005W": {
-    "title": "The accumulation of capital",
+    "title": "The Accumulation of Capital",
     "author": "Rosa Luxemburg",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["economics", "politics"]
   },
   "https://openlibrary.org/works/OL38077032W": {
     "title": "Photographs of British Algae",
     "author": "Anna Atkins",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["biology", "art"]
   },
   "https://openlibrary.org/works/OL19729672W": {
-    "title": "What editors do",
+    "title": "What Editors Do",
     "author": "Peter Ginna",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["publishing", "writing"]
   },
   "https://openlibrary.org/works/OL15835702W": {
-    "title": "Dear genius",
+    "title": "Dear Genius",
     "author": "Ursula Nordstrom",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["publishing", "letters", "children"]
   },
   "https://openlibrary.org/works/OL47357622W": {
     "title": "The Business of Books",
     "author": "André Schiffrin",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["publishing", "business"]
   },
   "https://openlibrary.org/works/OL460029W": {
-    "title": "aha!",
+    "title": "Aha! A Two Volume Collection",
     "author": "Martin Gardner",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["math", "puzzles"]
   },
   "https://openlibrary.org/works/OL17323593W": {
     "title": "Thing Explainer",
     "author": "Randall Munroe",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["science", "technology"]
   },
   "https://openlibrary.org/works/OL23176860W": {
-    "title": "Book from the ground",
-    "author": "Xu, Bing",
+    "title": "Book from the Ground",
+    "author": "Xu Bing",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["art", "language"]
   },
   "https://archium.ateneo.edu/cgi/viewcontent.cgi?article=1483&context=paha": {
     "title": "Interview with Karina A. Bolasco",
     "author": "",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["publishing", "philippines"]
   },
   "https://openlibrary.org/works/OL34516374W": {
     "title": "Instantiation",
     "author": "Greg Egan",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "sci-fi", "short-stories"]
   },
   "https://openlibrary.org/works/OL20336389W": {
     "title": "International Macroeconomics",
-    "author": "Robert C. Feenstra",
+    "author": "Robert C. Feenstra, Alan M. Taylor",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["economics", "textbook"]
   },
   "https://openlibrary.org/works/OL3936256W": {
-    "title": "The winner's curse",
+    "title": "The Winner's Curse",
     "author": "Richard H. Thaler",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["behavioral-economics", "economics"]
   },
   "https://openlibrary.org/works/OL1934468W": {
-    "title": "The dappled world",
+    "title": "The Dappled World",
     "author": "Nancy Cartwright",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["philosophy-of-science", "physics"]
   },
   "https://www.nber.org/system/files/working_papers/w1926/w1926.pdf": {
-    "title": "w1926",
-    "author": "",
+    "title": "Pricing to Market When the Exchange Rate Changes",
+    "author": "Paul Krugman",
     "status": "to-read",
-    "type": "website",
-    "tags": []
+    "type": "article",
+    "tags": ["economics", "paper"]
   },
   "https://openlibrary.org/works/OL20033620W": {
-    "title": "The gardener and the carpenter",
+    "title": "The Gardener and the Carpenter",
     "author": "Alison Gopnik",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["psychology", "education"]
   },
   "https://openlibrary.org/works/OL110959W": {
     "title": "Labyrinths",
     "author": "Jorge Luis Borges",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "short-stories", "essays"]
   },
   "https://openlibrary.org/works/OL4972652W": {
     "title": "Mathematics and the Imagination",
-    "author": "Edward Kasner",
+    "author": "Edward Kasner, James R. Newman",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["math", "borges-personal-library"]
   },
   "https://openlibrary.org/works/OL46398W": {
     "title": "The Naked Sun",
     "author": "Isaac Asimov",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "sci-fi", "robotics"]
   },
   "https://openlibrary.org/works/OL46387W": {
-    "title": "Nine tomorrows",
+    "title": "Nine Tomorrows",
     "author": "Isaac Asimov",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "sci-fi", "short-stories"]
   },
   "https://openlibrary.org/works/OL2163649W": {
     "title": "The Hitchhiker's Guide to the Galaxy",
     "author": "Douglas Adams",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "sci-fi"]
   },
   "https://openlibrary.org/works/OL13703833W": {
     "title": "Poetics",
     "author": "Aristotle",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["aesthetics", "writing", "classic"]
   },
   "https://openlibrary.org/works/OL1285005W": {
-    "title": "History of the Decline and Fall of the Roman Empire Complete and Unabridged",
+    "title": "The History of the Decline and Fall of the Roman Empire",
     "author": "Edward Gibbon",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["history", "classic", "borges-personal-library"]
   },
   "https://openlibrary.org/works/OL10460639W": {
-    "title": "On revolution",
+    "title": "On Revolution",
     "author": "Hannah Arendt",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["politics", "history", "philosophy"]
   },
   "https://openlibrary.org/works/OL10460638W": {
     "title": "The Human Condition",
     "author": "Hannah Arendt",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["philosophy", "politics"]
   },
   "https://openlibrary.org/works/OL17435129W": {
-    "title": "Older Than The Stars",
+    "title": "Older Than the Stars",
     "author": "Karen Fox",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["physics", "children"]
   },
   "https://openlibrary.org/works/OL17335118W": {
-    "title": "The Boy who Loved Math",
+    "title": "The Boy Who Loved Math",
     "author": "Deborah Heiligman",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["math", "biography", "children"]
   },
   "https://openlibrary.org/works/OL459475W": {
-    "title": "The wall",
+    "title": "The Wall",
     "author": "Peter Sís",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["memoir", "history", "children"]
   },
   "https://openlibrary.org/works/OL18353690W": {
-    "title": "The rhythms of English poetry",
+    "title": "The Rhythms of English Poetry",
     "author": "Derek Attridge",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["poetry", "language"]
   },
   "https://openlibrary.org/works/OL5958458W": {
     "title": "Rescuing Patty Hearst",
     "author": "Virginia Holman",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["memoir", "psychology"]
   },
   "https://openlibrary.org/works/OL18235049W": {
-    "title": "The Art of fact",
-    "author": "Kevin Kerrane",
+    "title": "The Art of Fact",
+    "author": "Kevin Kerrane, Ben Yagoda",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["writing", "essays"]
   },
   "https://openlibrary.org/works/OL16239918W": {
-    "title": "The lifespan of a fact",
-    "author": "John D'Agata",
+    "title": "The Lifespan of a Fact",
+    "author": "John D'Agata, Jim Fingal",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["writing", "essays"]
   },
   "https://openlibrary.org/works/OL1088514W": {
-    "title": "In praise of idleness",
+    "title": "In Praise of Idleness",
     "author": "Bertrand Russell",
     "status": "to-read",
     "type": "book",
-    "tags": []
+    "tags": ["essays", "philosophy", "economics"]
   },
   "https://asteriskmag.substack.com/p/the-rise-and-fall-of-the-worlds-best": {
     "title": "The rise and fall of the world's best curriculum",
-    "author": "Asterisk",
+    "author": "Alec Thompson",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["education", "history"]
   },
   "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman": {
     "title": "The Strange, Dark Tale Of The Woman Who “Debunked” The Claude-Alpöge Riemann Proof",
     "author": "Jesse Singal",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["math", "ai"]
   },
   "https://blog.karthiktadepalli.com/p/asi-2027": {
     "title": "I don’t expect superintelligence in 2027",
     "author": "Karthik Tadepalli",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["ai", "progress"]
   },
   "https://thepointmag.com/examined-life/the-part-about-the-machines/": {
     "title": "The Part About the Machines",
     "author": "Brunella Tipismana Urbano",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["ai", "essays"]
   },
   "https://scholarstage.substack.com/p/thoughts-on-human-agency": {
     "title": "On Human Agency",
     "author": "T. Greer",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["philosophy", "essays"]
   },
   "https://lukascox.substack.com/p/how-not-to-argue-against-ai": {
     "title": "How (Not) To Argue Against AI",
     "author": "Lukas Cox",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["ai", "rationality"]
   },
   "https://thenode.biologists.com/the-paradox-of-doctoral-training/careers/": {
     "title": "The paradox of doctoral training",
     "author": "Olga Zueva",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["research", "education"]
   },
   "https://primroset.substack.com/p/selling-out-for-stem": {
     "title": "selling out for STEM",
     "author": "primrose",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["education", "essays"]
   },
   "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": {
     "title": "The Bitter Lesson of Biology",
     "author": "Aaron Feller",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["biology", "ai", "computational-biology"]
   },
   "https://jaredpurcell.com/wp-content/uploads/2019/09/intra.pdf": {
     "title": "INTRA: Interactive Tutorial on Rhythm Analysis",
     "author": "PC",
     "status": "to-read",
     "type": "website",
-    "tags": []
+    "tags": ["poetry", "language"]
+  },
+  "https://openlibrary.org/works/OL12968154W": {
+    "title": "The Problem of Time",
+    "author": "J. Alexander Gunn",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["philosophy", "physics", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL7973699W": {
+    "title": "The Book of the Dead",
+    "author": "E. A. Wallis Budge",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["religion", "history", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1133519W": {
+    "title": "Egil's Saga",
+    "author": "Snorri Sturluson",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "history", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1438225W": {
+    "title": "Saggio su l'Orlando furioso",
+    "author": "Attilio Momigliano",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "essays", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL222632W": {
+    "title": "An Experiment with Time",
+    "author": "John William Dunne",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["philosophy", "psychology", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL266882W": {
+    "title": "Romans et contes",
+    "author": "Voltaire",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL47087W": {
+    "title": "The Aeneid",
+    "author": "Virgil",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL41003W": {
+    "title": "Tales of Mystery and Imagination",
+    "author": "Edgar Allan Poe",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL10337144W": {
+    "title": "Poesía",
+    "author": "Ezequiel Martínez Estrada",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1149209W": {
+    "title": "Above the Dark Tumult",
+    "author": "Hugh Walpole",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL575419W": {
+    "title": "The Complete Poetry and Prose of William Blake",
+    "author": "William Blake",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL3650890W": {
+    "title": "The Book of Good Love",
+    "author": "Juan Ruiz",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1235804W": {
+    "title": "Los ídolos",
+    "author": "Manuel Mujica Láinez",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL22829215W": {
+    "title": "Crítica literaria",
+    "author": "Paul Groussac",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["essays", "writing", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL3042184W": {
+    "title": "The Sailor's Return",
+    "author": "David Garnett",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL3042178W": {
+    "title": "A Man in the Zoo",
+    "author": "David Garnett",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL3042137W": {
+    "title": "Lady into Fox",
+    "author": "David Garnett",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL264442W": {
+    "title": "The Epic of Gilgamesh",
+    "author": "N. K. Sandars",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL264706W": {
+    "title": "Bhagavad Gita",
+    "author": "Vyasa",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["religion", "philosophy", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1312970W": {
+    "title": "Dans les ténèbres",
+    "author": "Léon Bloy",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["religion", "essays", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1313033W": {
+    "title": "Blood of the Poor",
+    "author": "Léon Bloy",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["religion", "essays", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1313036W": {
+    "title": "Salvation Through the Jews",
+    "author": "Léon Bloy",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["religion", "essays", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1833109W": {
+    "title": "Markheim",
+    "author": "Robert Louis Stevenson",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL24158W": {
+    "title": "New Arabian Nights",
+    "author": "Robert Louis Stevenson",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL24443433W": {
+    "title": "The Thousand and One Nights",
+    "author": "Anonymous",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL24373420W": {
+    "title": "The Last Days of Immanuel Kant",
+    "author": "Thomas De Quincey",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["biography", "essays", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL963340W": {
+    "title": "Le secret professionnel",
+    "author": "Jean Cocteau",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["writing", "essays", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL45139W": {
+    "title": "Moll Flanders",
+    "author": "Daniel Defoe",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL777826W": {
+    "title": "Vathek",
+    "author": "William Beckford",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1731119W": {
+    "title": "Pedro Páramo",
+    "author": "Juan Rulfo",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL276374W": {
+    "title": "The Private Life",
+    "author": "Henry James",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL276454W": {
+    "title": "The Figure in the Carpet",
+    "author": "Henry James",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL276428W": {
+    "title": "The Lesson of the Master",
+    "author": "Henry James",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL3416298W": {
+    "title": "The Golem",
+    "author": "Gustav Meyrink",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL112736W": {
+    "title": "Fear and Trembling",
+    "author": "Søren Kierkegaard",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["philosophy", "religion", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1090045W": {
+    "title": "The Red Redmaynes",
+    "author": "Eden Phillpotts",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL15287504W": {
+    "title": "La hora de todos y la fortuna con seso",
+    "author": "Francisco de Quevedo",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "politics", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL144935W": {
+    "title": "Vida de Marco Bruto",
+    "author": "Francisco de Quevedo",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["biography", "politics", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1066514W": {
+    "title": "Candida",
+    "author": "George Bernard Shaw",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1066517W": {
+    "title": "Major Barbara",
+    "author": "George Bernard Shaw",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1066521W": {
+    "title": "Caesar and Cleopatra",
+    "author": "George Bernard Shaw",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1128082W": {
+    "title": "Imaginary Lives",
+    "author": "Marcel Schwob",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "biography", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL15584860W": {
+    "title": "The Travels of Marco Polo",
+    "author": "Marco Polo",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["history", "memoir", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL893948W": {
+    "title": "The Temptation of Saint Anthony",
+    "author": "Gustave Flaubert",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "religion", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1868441W": {
+    "title": "The Theory of the Leisure Class",
+    "author": "Thorstein Veblen",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["economics", "sociology", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL16212617W": {
+    "title": "On the Nature of Animals",
+    "author": "Aelian",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["biology", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL109227W": {
+    "title": "Buried Alive",
+    "author": "Arnold Bennett",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL872724W": {
+    "title": "The Glass Bead Game",
+    "author": "Hermann Hesse",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1294939W": {
+    "title": "A Barbarian in Asia",
+    "author": "Henri Michaux",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["memoir", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL14877869W": {
+    "title": "Intentions",
+    "author": "Oscar Wilde",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["essays", "aesthetics", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL38663W": {
+    "title": "Heart of Darkness",
+    "author": "Joseph Conrad",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL39015W": {
+    "title": "The End of the Tether",
+    "author": "Joseph Conrad",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL10341673W": {
+    "title": "Exposición del libro de Job",
+    "author": "Luis de León",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["religion", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL13669930W": {
+    "title": "The Song of Songs",
+    "author": "Luis de León",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "religion", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL3388989W": {
+    "title": "The Three Impostors, or The Transmutations",
+    "author": "Arthur Machen",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1236019W": {
+    "title": "Parole e sangue",
+    "author": "Giovanni Papini",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1236072W": {
+    "title": "Il tragico quotidiano",
+    "author": "Giovanni Papini",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL102732W": {
+    "title": "Bartleby, the Scrivener",
+    "author": "Herman Melville",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL102733W": {
+    "title": "Benito Cereno",
+    "author": "Herman Melville",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL32604750W": {
+    "title": "The Tales of Ise",
+    "author": "Ariwara no Narihira",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL474429W": {
+    "title": "Mourning Becomes Electra",
+    "author": "Eugene O'Neill",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL474423W": {
+    "title": "Strange Interlude",
+    "author": "Eugene O'Neill",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL474410W": {
+    "title": "The Great God Brown",
+    "author": "Eugene O'Neill",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL166971W": {
+    "title": "Demons",
+    "author": "Fyodor Dostoevsky",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL5036951W": {
+    "title": "The Greek Myths",
+    "author": "Robert Graves",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["religion", "history", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL52267W": {
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "sci-fi", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL630997W": {
+    "title": "The Counterfeiters",
+    "author": "André Gide",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL764569W": {
+    "title": "El imperio jesuítico",
+    "author": "Leopoldo Lugones",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["history", "religion", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL846543W": {
+    "title": "The Mandarin",
+    "author": "Eça de Queiroz",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL25129727W": {
+    "title": "Hedda Gabler",
+    "author": "Henrik Ibsen",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL52430W": {
+    "title": "Peer Gynt",
+    "author": "Henrik Ibsen",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL1437339W": {
+    "title": "The Tartar Steppe",
+    "author": "Dino Buzzati",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL734252W": {
+    "title": "The Intelligence of the Flowers",
+    "author": "Maurice Maeterlinck",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["biology", "essays", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL176092W": {
+    "title": "The Moonstone",
+    "author": "Wilkie Collins",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL437135W": {
+    "title": "The Blue Cross",
+    "author": "G. K. Chesterton",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL498623W": {
+    "title": "Short Stories",
+    "author": "Franz Kafka",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL498411W": {
+    "title": "Amerika",
+    "author": "Franz Kafka",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL20952092W": {
+    "title": "Los Evangelios apócrifos",
+    "author": "Aurelio de Santos Otero",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["religion", "history", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL14944523W": {
+    "title": "Cuentos completos",
+    "author": "Julio Cortázar",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL514628W": {
+    "title": "What Do You Care What Other People Think?",
+    "author": "Richard P. Feynman",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["physics", "memoir", "biography"]
+  },
+  "https://openlibrary.org/works/OL1168179W": {
+    "title": "Politics and the English Language",
+    "author": "George Orwell",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["writing", "politics", "essays"]
+  },
+  "https://openlibrary.org/works/OL52266W": {
+    "title": "The Invisible Man",
+    "author": "H. G. Wells",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "sci-fi", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL3634260W": {
+    "title": "Theory of Prose",
+    "author": "Viktor Shklovsky",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["writing", "aesthetics"]
+  },
+  "https://openlibrary.org/works/OL476641W": {
+    "title": "Winnie-the-Pooh",
+    "author": "A. A. Milne",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "children"]
+  },
+  "https://openlibrary.org/works/OL4320658W": {
+    "title": "Prejudices and Antipathies",
+    "author": "Sanford Berman",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["library-science", "politics"]
+  },
+  "https://openlibrary.org/works/OL475973W": {
+    "title": "The Intellectual Foundation of Information Organization",
+    "author": "Elaine Svenonius",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["library-science", "language"]
+  },
+  "https://openlibrary.org/works/OL5831313W": {
+    "title": "What Is Documentation?",
+    "author": "Suzanne Briet",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["library-science", "philosophy"]
+  },
+  "https://openlibrary.org/works/OL27805620W": {
+    "title": "Two Kinds of Power",
+    "author": "Patrick Wilson",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["library-science", "epistemology"]
+  },
+  "https://openlibrary.org/works/OL356224W": {
+    "title": "The Five Laws of Library Science",
+    "author": "S. R. Ranganathan",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["library-science", "classic"]
+  },
+  "https://openlibrary.org/works/OL16612934W": {
+    "title": "The Hunchback of Notre-Dame",
+    "author": "Victor Hugo",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic"]
+  },
+  "https://rzeckhauser.scholars.harvard.edu/sites/g/files/omnuum4441/files/rzeckhauser/files/status_quo_bias_in_decision_making.pdf": {
+    "title": "Status Quo Bias in Decision Making",
+    "author": "",
+    "status": "to-read",
+    "type": "article",
+    "tags": ["decision-making", "behavioral-economics", "paper"]
+  },
+  "http://aleph0.clarku.edu/huxley/CE8/Chalk.html": {
+    "title": "On a Piece of Chalk",
+    "author": "Thomas Henry Huxley",
+    "status": "to-read",
+    "type": "website",
+    "tags": ["science", "essays", "classic"]
+  },
+  "https://openyls.law.yale.edu/server/api/core/bitstreams/cd04e254-77bc-45fc-bc93-f773a8cd5a28/content": {
+    "title": "Controlling Chronic Misconduct in City Spaces: Of Panhandlers, Skid Rows, and Public-Space Zoning",
+    "author": "Yale University",
+    "status": "to-read",
+    "type": "article",
+    "tags": ["law", "urban-planning", "paper"]
+  },
+  "https://constcourt.ge/files/2/Journal2019.1/Jeremy-Waldron-2019.1eng.pdf": {
+    "title": "Homelessness and the Issue of Freedom",
+    "author": "Jeremy Waldron",
+    "status": "to-read",
+    "type": "article",
+    "tags": ["law", "politics", "ethics", "paper"]
+  },
+  "https://aiguide.substack.com/p/why-the-abstraction-and-reasoning": {
+    "title": "Why the Abstraction and Reasoning Corpus is interesting and important for AI",
+    "author": "Melanie Mitchell",
+    "status": "to-read",
+    "type": "website",
+    "tags": ["ai", "intelligence"]
+  },
+  "https://plato.stanford.edu/entries/heritability/": {
+    "title": "Heritability",
+    "author": "Stephen M. Downes, Lucas Matthews",
+    "status": "to-read",
+    "type": "website",
+    "tags": ["genetics", "biology", "philosophy-of-science"]
+  },
+  "https://openlibrary.org/works/OL47571625W": {
+    "title": "Obra poética",
+    "author": "Ezequiel Martínez Estrada",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["poetry", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL5413630W": {
+    "title": "The Devil in Love",
+    "author": "Jacques Cazotte",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic"]
+  },
+  "https://openlibrary.org/works/OL16839999W": {
+    "title": "Arabian Nights' Entertainments",
+    "author": "Antoine Galland",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "classic", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL76341W": {
+    "title": "The Innocence of Father Brown",
+    "author": "G. K. Chesterton",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL47571556W": {
+    "title": "Relatos",
+    "author": "Rudyard Kipling",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL47571550W": {
+    "title": "Cuentos fantásticos",
+    "author": "Juan José Arreola",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL47571547W": {
+    "title": "Prólogo a la obra de Silverio Lanza",
+    "author": "Ramón Gómez de la Serna",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["essays", "writing", "borges-personal-library"]
+  },
+  "https://openlibrary.org/works/OL47571543W": {
+    "title": "Il pilota cieco",
+    "author": "Giovanni Papini",
+    "status": "to-read",
+    "type": "book",
+    "tags": ["fiction", "short-stories", "borges-personal-library"]
   },
   "https://openlibrary.org/works/OL17091839W": {
     "title": "The Martian",
@@ -6017,6 +7024,7 @@
     "status": "read",
     "type": "book",
     "tags": ["design", "data-visualization"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL2824012W": {
@@ -6025,6 +7033,7 @@
     "status": "read",
     "type": "book",
     "tags": ["design", "data-visualization"],
+    "level": "analytical",
     "owned": true
   },
   "https://openlibrary.org/works/OL21659515W": {
@@ -6061,6 +7070,7 @@
     "status": "read",
     "type": "book",
     "tags": ["psychology", "therapy"],
+    "level": "analytical",
     "finished": "2026-10-31"
   },
   "https://openlibrary.org/works/OL1262495W": {
@@ -7153,8 +8163,7 @@
     "status": "read",
     "type": "website",
     "tags": ["research", "science", "essays"],
-    "level": "analytical",
-    "after": ["https://openlibrary.org/works/OL1867037W"]
+    "level": "analytical"
   },
   "https://slate.com/business/2013/01/the-myth-of-technological-unemployment.html": {
     "title": "The Myth of Technological Unemployment",
@@ -7242,24 +8251,24 @@
     "title": "Mathematical Analysis of the Hong-Page Framework",
     "author": "Álvaro Romaniega",
     "status": "read",
-    "type": "website",
-    "tags": ["paper", "mathematics", "probability", "politics"],
+    "type": "article",
+    "tags": ["paper", "math", "probability", "politics"],
     "level": "syntopical"
   },
   "https://read.readwise.io/read/01m8yfpp481k1hnktgkvzk3e27": {
     "title": "Fatal errors and misuse of mathematics in the Hong-Page Theorem and Landemore's epistemic argument",
     "author": "Álvaro Romaniega",
     "status": "read",
-    "type": "website",
-    "tags": ["paper", "mathematics", "probability", "politics"],
+    "type": "article",
+    "tags": ["paper", "math", "probability", "politics"],
     "level": "syntopical"
   },
   "https://read.readwise.io/read/01m8yehhsfscdbgh6270ebsfea": {
     "title": "Does Diversity Trump Ability? An Example of the Misuse of Mathematics in the Social Sciences",
     "author": "Abigail Thompson",
     "status": "read",
-    "type": "website",
-    "tags": ["paper", "mathematics", "probability", "politics"],
+    "type": "article",
+    "tags": ["paper", "math", "probability", "politics"],
     "level": "syntopical"
   },
   "https://openlibrary.org/works/OL51948W": {
@@ -7272,13 +8281,14 @@
   },
   "https://plato.stanford.edu/entries/jury-theorems/": {
     "title": "Jury Theorems",
-    "author": "Stanford Report",
+    "author": "Franz Dietrich, Kai Spiekermann",
     "status": "read",
     "type": "website",
-    "tags": ["philosophy", "politics", "ethics"]
+    "tags": ["philosophy", "politics", "ethics"],
+    "level": "syntopical"
   },
   "https://openlibrary.org/works/OL46739W": {
-    "title": "Wally's stories",
+    "title": "Wally's Stories",
     "author": "Vivian Gussin Paley",
     "status": "read",
     "type": "book",
@@ -7286,54 +8296,49 @@
     "level": "analytical"
   },
   "https://openlibrary.org/works/OL6679521W": {
-    "title": "The Tokyo puzzles",
+    "title": "The Tokyo Puzzles",
     "author": "Kōzaburō Fujimura",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["math", "puzzles"]
   },
   "https://openlibrary.org/works/OL3948124W": {
-    "title": "Mathematics, a human endeavour",
+    "title": "Mathematics: A Human Endeavor",
     "author": "Harold R. Jacobs",
     "status": "read",
     "type": "book",
-    "tags": []
-  },
-  "https://openlibrary.org/works/OL1892622W": {
-    "title": "The Universe in a Nutshell",
-    "author": "Stephen Hawking",
-    "status": "read",
-    "type": "book",
-    "tags": []
+    "tags": ["math", "math-education", "textbook"]
   },
   "https://openlibrary.org/works/OL39599473W": {
     "title": "The Illustrated A Brief History of Time / The Universe in a Nutshell",
     "author": "Stephen Hawking",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["physics", "science"]
   },
   "https://openlibrary.org/works/OL25262422W": {
     "title": "Post Growth",
     "author": "Tim Jackson",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["economics", "politics"]
   },
   "https://catherinefaherty.com/wp-content/uploads/2017/09/Why-I-dislike-person-first-language-by-Jim-Sinclair.pdf": {
     "title": "Why I Dislike 'Person First' Language",
     "author": "Jim Sinclair",
     "status": "read",
     "type": "website",
-    "tags": [],
+    "tags": ["language", "psychology"],
+    "level": "analytical",
     "finished": "2026-12-25"
   },
   "https://scottaaronson.blog/?p=304": {
     "title": "Ten Signs a Claimed Mathematical Breakthrough is Wrong",
-    "author": "Alternative-Science Respectability Checklist",
+    "author": "Scott Aaronson",
     "status": "read",
     "type": "website",
-    "tags": [],
+    "tags": ["math", "rationality", "epistemology"],
+    "level": "analytical",
     "finished": "2026-12-25"
   },
   "https://forum.effectivealtruism.org/posts/q2TfTirvspCTH2vbZ/the-best-cause-will-disappoint-you-an-intro-to-the": {
@@ -7342,70 +8347,78 @@
     "status": "read",
     "type": "website",
     "tags": ["effective-altruism", "decision-making"],
+    "level": "analytical",
     "finished": "2026-12-25"
   },
   "https://openlibrary.org/works/OL1142154W": {
-    "title": "Old Possum's Book of Practical Cats (Harvest Book)",
+    "title": "Old Possum's Book of Practical Cats",
     "author": "T. S. Eliot",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["poetry", "children"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL1515165W": {
-    "title": "The monkey's paw",
+    "title": "The Monkey's Paw",
     "author": "W. W. Jacobs",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "short-stories"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL459942W": {
     "title": "Mathematical Carnival",
     "author": "Martin Gardner",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["math", "puzzles"]
   },
   "https://openlibrary.org/works/OL460005W": {
     "title": "The 2nd Scientific American Book of Mathematical Puzzles & Diversions",
     "author": "Martin Gardner",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["math", "puzzles"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL2568879W": {
     "title": "Where the Wild Things Are",
-    "author": "",
+    "author": "Maurice Sendak",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "children"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL261196W": {
     "title": "Oh, the Places You'll Go!",
     "author": "Dr. Seuss",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["fiction", "children"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL476630W": {
-    "title": "When we were very young",
+    "title": "When We Were Very Young",
     "author": "A. A. Milne",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["poetry", "children"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL476498W": {
-    "title": "Now we are six",
+    "title": "Now We Are Six",
     "author": "A. A. Milne",
     "status": "read",
     "type": "book",
-    "tags": []
+    "tags": ["poetry", "children"],
+    "level": "analytical"
   },
   "https://openlibrary.org/works/OL2123017W": {
-    "title": "From two to five",
-    "author": "Корней Иванович Чуковский",
+    "title": "From Two to Five",
+    "author": "Kornei Chukovsky",
     "status": "read",
     "type": "book",
-    "tags": [],
+    "tags": ["language", "children", "psychology"],
     "finished": "2026-12-30"
   },
   "https://openlibrary.org/works/OL3923600W": {
@@ -7422,299 +8435,24 @@
     "author": "Russell Sprout",
     "status": "read",
     "type": "website",
-    "tags": []
+    "tags": ["ai", "essays"],
+    "level": "analytical"
   },
   "https://www.reclaimyourinnerlife.com/p/psychiatry-may-have-suicide-backwards": {
     "title": "Psychiatry May Have Suicide Backwards",
     "author": "Justin Garson",
     "status": "read",
     "type": "website",
-    "tags": []
+    "tags": ["psychology", "medicine"],
+    "level": "analytical"
   },
-  "https://www.math.uchicago.edu/~may/VIGRE/VIGRE2009/REUPapers/Provenza.pdf": {
-    "title": "Group Theory And The Rubik's Cube",
-    "author": "Hannah Provenza",
-    "status": "reading",
-    "type": "article",
-    "tags": ["math", "group-theory", "puzzles", "paper"]
-  },
-  "https://arxiv.org/pdf/2611.06641": {
-    "title": "The Logic of Emergence",
-    "author": "David H. Wolpert, David C. Krakauer",
-    "status": "reading",
-    "type": "article",
-    "tags": ["emergence", "complexity", "paper"]
-  },
-  "https://arxiv.org/pdf/quant-ph/9908043": {
-    "title": "Ultimate physical limits to computation",
-    "author": "Seth Lloyd",
-    "status": "reading",
-    "type": "article",
-    "tags": ["physics", "computer-science", "paper"]
-  },
-  "https://read.readwise.io/read/01m6v4nx79dgy1hgkaxs6n6y8k": {
-    "title": "Perfectly Reasonable Deviations From the Beaten Track",
-    "author": "Richard P. Feynman, Michelle Feynman, Timothy Ferris",
-    "status": "reading",
+  "https://openlibrary.org/works/OL514629W": {
+    "title": "\"Surely You're Joking, Mr. Feynman\"",
+    "author": "Richard P. Feynman",
+    "status": "read",
     "type": "book",
-    "tags": ["physics", "biography", "letters"],
-    "copy": true
-  },
-  "https://www.scrummanager.com/files/nato1968e.pdf": {
-    "title": "Software Engineering",
-    "author": "Peter Naur, Brian Randell",
-    "status": "reading",
-    "type": "article",
-    "tags": ["software", "computer-science", "history", "paper"]
-  },
-  "https://read.readwise.io/read/01m6hfrx2801s3hes63aq0p4kr": {
-    "title": "Economic Possibilities for Our Grandchildren",
-    "author": "John Maynard Keynes",
-    "status": "reading",
-    "type": "website",
-    "tags": ["economics", "essays", "classic"]
-  },
-  "https://read.readwise.io/read/01m6hatxmr25qn6qven5y08m39": {
-    "title": "Complexity and Postmodernism: Understanding Complex Systems",
-    "author": "Paul Cilliers",
-    "status": "reading",
-    "type": "book",
-    "tags": ["complexity", "philosophy"]
-  },
-  "https://read.readwise.io/read/01m6haefry0nzpzj4fe4q07qwk": {
-    "title": "Towards a Theory of Complicatedness: Framework for Complex Systems Analysis and Design",
-    "author": "Victor Tang, Vesa Salminen",
-    "status": "reading",
-    "type": "article",
-    "tags": ["complexity", "systems-thinking", "paper"]
-  },
-  "https://read.readwise.io/read/01m6h48vx1mb9mvcm3jg5abtm7": {
-    "title": "Downward Causation and the Autonomy of Weak Emergence",
-    "author": "Mark Bedau",
-    "status": "reading",
-    "type": "article",
-    "tags": ["emergence", "philosophy", "paper"]
-  },
-  "https://arxiv.org/pdf/0809.0151": {
-    "title": "More Really is Different",
-    "author": "Mile Gu, Christian Weedbrook, Alvaro Perales, Michael A. Nielsen",
-    "status": "reading",
-    "type": "article",
-    "tags": ["paper", "complexity", "emergence", "physics"]
-  },
-  "https://read.readwise.io/read/01m6ev5h2jpgwvjwy5wp82a6v1": {
-    "title": "The Conscious Mind: In Search of a Fundamental Theory",
-    "author": "David J. Chalmers",
-    "status": "reading",
-    "type": "book",
-    "tags": ["philosophy-of-mind", "consciousness"],
-    "copy": true
-  },
-  "https://read.readwise.io/read/01m6b2ppwv0pj0ssn13tcxxqps": {
-    "title": "The Complete Essays",
-    "author": "Michel de Montaigne",
-    "status": "reading",
-    "type": "book",
-    "tags": ["essays", "philosophy", "classic"],
-    "copy": true
-  },
-  "https://github.com/joeattueyi/cours-analyse": {
-    "title": "A course in Analysis",
-    "author": "Camille Jordan",
-    "status": "reading",
-    "type": "website",
-    "tags": ["math", "analysis", "textbook"]
-  },
-  "https://read.readwise.io/read/01m3h00gagh0yzvcyq35qdf3by": {
-    "title": "Nicomachean Ethics",
-    "author": "Aristotle",
-    "status": "reading",
-    "type": "book",
-    "tags": ["philosophy", "ethics", "classic"]
-  },
-  "https://isa-afp.org/browser_info/current/AFP/DPDA_Complement_HU/outline.pdf": {
-    "title": "Deterministic Context-Free Languages Are Closed Under Complementation (Hopcroft and Ullman)",
-    "author": "Kan Taskin, Tobias Nipkow",
-    "status": "reading",
-    "type": "website",
-    "tags": ["computer-science", "logic", "paper"]
-  },
-  "https://read.readwise.io/read/01m3a5rxb5dpsx3bncyeehw1ft": {
-    "title": "A Treatise on Man and the Development of His Faculties",
-    "author": "Adolphe Quetelet",
-    "status": "reading",
-    "type": "book",
-    "tags": ["sociology", "statistics", "classic", "human-patterns"]
-  },
-  "https://arxiv.org/pdf/math/9404236": {
-    "title": "On proof and progress in mathematics",
-    "author": "William P. Thurston",
-    "status": "reading",
-    "type": "article",
-    "tags": ["math", "philosophy", "essays", "paper"],
-    "after": ["https://openlibrary.org/works/OL3918291W"]
-  },
-  "https://read.readwise.io/read/01m09vrn52e3vj88njxwv2tsp6": {
-    "title": "A Concise Introduction to Mathematical Logic",
-    "author": "Wolfgang Rautenberg",
-    "status": "reading",
-    "type": "book",
-    "tags": ["logic", "math", "textbook"]
-  },
-  "https://www.ams.org/journals/notices/202607/noti3373/noti3373.html": {
-    "title": "Peter Sarnak on “The AlphaZero Test” for Mathematics",
-    "author": "Peter Sarnak",
-    "status": "reading",
-    "type": "article",
-    "tags": ["math", "ai", "paper"]
-  },
-  "https://read.readwise.io/read/01kzk732m261htv1a69jfzt4wr": {
-    "title": "Let It Be",
-    "author": "Dermot Moran",
-    "status": "reading",
-    "type": "article",
-    "tags": ["philosophy", "phenomenology", "paper"]
-  },
-  "https://read.readwise.io/read/01kz5sdz0gz5mh5nx64h59ktca": {
-    "title": "Position: LLMs Can’t Jump",
-    "author": "Tom Zahavy",
-    "status": "reading",
-    "type": "article",
-    "tags": ["ai", "paper"]
-  },
-  "https://read.readwise.io/read/01kyvbfty2ahq9wbm958ex7kyq": {
-    "title": "Program Verification: The Very Idea",
-    "author": "James H. Fetzer",
-    "status": "reading",
-    "type": "article",
-    "tags": ["computer-science", "philosophy", "logic", "paper"]
-  },
-  "https://www.science.org/doi/10.1126/science.aej4257": {
-    "title": "Advancing science by designing for surprise",
-    "author": "James Evans, Casey Petroff, Gary King",
-    "status": "reading",
-    "type": "article",
-    "tags": ["science", "research", "paper"]
-  },
-  "https://www2.math.uu.se/~thulin/mm/breiman.pdf": {
-    "title": "Statistical Modeling: The Two Cultures",
-    "author": "Leo Breiman",
-    "status": "reading",
-    "type": "article",
-    "tags": ["statistics", "machine-learning", "paper"]
-  },
-  "https://oecs.mit.edu/pub/64sucmct/release/1": {
-    "title": "The Language of Thought Hypothesis",
-    "author": "Nicolas Porot, Eric Mandelbaum",
-    "status": "reading",
-    "type": "website",
-    "tags": ["cognitive-science", "philosophy-of-mind", "language"]
-  },
-  "https://read.readwise.io/read/01kxker8jap6s044h9ag3rhx0r": {
-    "title": "On The Scalability Of Cooperative Structures: Remarks On G. A. Cohen, Why Not Socialism?",
-    "author": "Joseph Heath",
-    "status": "reading",
-    "type": "article",
-    "tags": ["philosophy", "politics", "sociology", "paper"]
-  },
-  "https://arxiv.org/pdf/2601.03220": {
-    "title": "From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence",
-    "author": "Marc Finzi, Shikai Qiu, Yiding Jiang, Pavel Izmailov, J. Zico Kolter, Andrew Gordon Wilson",
-    "status": "reading",
-    "type": "article",
-    "tags": ["machine-learning", "computer-science", "paper"]
-  },
-  "https://static1.squarespace.com/static/5f29a430a2b6a34680879cc0/t/6a06392b70af613cf631f5d0/1778792747560/rsta.2024.0533.pdf": {
-    "title": "World models, artificial general intelligence and the hard problems of life–mind continuity: toward a unified understanding of natural and artificial intelligence",
-    "author": "Adam Safron, Michael Levin, Victoria Klimaj, Zahra Sheikhbahaee, Dalton Sakthivadivel, Adeel Razi, David Ha, Nick Hay, Kevin Schmidt, Irina Rish, David Krakauer, Melanie Mitchell, Samuel J. Gershman, Joshua B. Tenenbaum",
-    "status": "reading",
-    "type": "article",
-    "tags": ["ai", "cognitive-science", "paper"]
-  },
-  "https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/JudgementAndChoice.MappingBoundedRationality.DKahneman2003.pdf": {
-    "title": "A Perspective On Judgment And Choice",
-    "author": "Daniel Kahneman",
-    "status": "reading",
-    "type": "article",
-    "tags": ["psychology", "decision-making", "paper"]
-  },
-  "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124": {
-    "title": "Why Most Published Research Findings Are False",
-    "author": "John P. A. Ioannidis",
-    "status": "reading",
-    "type": "article",
-    "tags": ["statistics", "science", "research", "paper"]
-  },
-  "https://daiwz.net/course/logic/books/AMIL2edn.pdf": {
-    "title": "A Mathematical Introduction to Logic",
-    "author": "Herbert B. Enderton",
-    "status": "reading",
-    "type": "book",
-    "tags": ["math", "logic", "computer-science", "computability"]
-  },
-  "https://openlibrary.org/works/OL3056824W": {
-    "title": "Mortal Questions",
-    "author": "Thomas Nagel",
-    "status": "reading",
-    "type": "book",
-    "tags": ["philosophy", "ethics"]
-  },
-  "https://read.readwise.io/read/01m7cdcff446mbb3h0tmjeyn6x": {
-    "title": "Favorite Counseling and Therapy Homework Assignments",
-    "author": "Howard G. Rosenthal",
-    "status": "reading",
-    "type": "website",
-    "tags": ["therapy"]
-  },
-  "https://blog.landeconomics.org/p/is-land-supply-fixed-part-1-the-netherlands": {
-    "title": "Is land supply fixed? Part 1: The Netherlands and land reclamation",
-    "author": "Lars Doucet",
-    "status": "reading",
-    "type": "website",
-    "tags": ["economics"]
-  },
-  "https://en.wikipedia.org/wiki/Capability_approach": {
-    "title": "Capability approach",
-    "author": "Wikipedia contributors",
-    "status": "reading",
-    "type": "website",
-    "tags": ["economics", "ethics", "philosophy"]
-  },
-  "https://ophi.org.uk/sites/default/files/Sen-1979_Equality-of-What.pdf": {
-    "title": "Equality of What?",
-    "author": "Amartya Sen",
-    "status": "reading",
-    "type": "website",
-    "tags": ["economics", "ethics", "inequality", "philosophy"]
-  },
-  "https://read.readwise.io/read/01m8vfeg1n1z4x10fgqj55gjdd": {
-    "title": "How to Read a Book",
-    "author": "Mortimer J. Adler, Charles Van Doren",
-    "status": "reading",
-    "type": "website",
-    "tags": [],
-    "copy": true
-  },
-  "https://openlibrary.org/works/OL444890W": {
-    "title": "Selected Non-Fictions",
-    "author": "Jorge Luis Borges",
-    "status": "reading",
-    "type": "book",
-    "tags": []
-  },
-  "https://openlibrary.org/works/OL10460640W": {
-    "title": "The Origins of Totalitarianism",
-    "author": "Hannah Arendt",
-    "status": "reading",
-    "type": "book",
-    "tags": []
-  },
-  "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DB09CAC332B9FDB937363963352A1AD3/S2056469424000500a.pdf/mental-disorders-may-prevent-not-cause-suicide.pdf": {
-    "title": "Mental Disorders May Prevent, Not Cause, Suicide",
-    "author": "Annie Swanepoel, C. A. Soper",
-    "status": "reading",
-    "type": "website",
-    "tags": []
+    "tags": ["physics", "memoir", "biography"],
+    "finished": "2027-01-02"
   },
   "https://openlibrary.org/works/OL14908941W": {
     "title": "Mockingjay",
