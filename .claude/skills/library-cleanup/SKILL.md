@@ -1,23 +1,23 @@
 ---
 name: library-cleanup
-description: Clean up the library table in the vault. Translate non-English titles, fix broken titles and author names, fill in missing authors, tag untagged items, and mark Readwise copies of Open Library books. Use when the user asks to clean up, tidy, or fix the library.
+description: Clean up the library tables in the vault. Translate non-English titles, fix broken titles and author names, fill in missing authors, tag untagged items, and mark Readwise copies of Open Library books. Use when the user asks to clean up, tidy, or fix the library.
 ---
 
 # Library cleanup
 
-Edit `$VAULT/published/paratext/library.md`. Read `VAULT` from `.env`. Never edit `src/content` or `src/data` by hand.
+Edit the shelf files in `$VAULT/published/paratext/library/`. Each file holds the table for one status, such as `to-read.md`. Read `VAULT` from `.env`. Never edit `src/content` or `src/data` by hand.
 
 `npm run sync:library` keeps the title and author cells of existing rows, so your edits stay after the next sync.
 
 ## Rules
 
-- Change only the Title text, Author, Type, and Tags cells. Never change a link, a heading, the Source cell, or the order of rows.
+- Change only the Title text, Author, Type, and Tags cells. Never change a link or the Source cell. Never move or reorder rows.
 - Keep prerequisite links (`after [Title](url)`) as they are.
 - Check every fact that you add. Use the item's link, Open Library, Crossref, arXiv, or the publisher's page. If you cannot confirm a fact, leave the cell as it is and report the row to the user.
 
 ## Find the rows
 
-Parse the rows with `parseRow` and `statusOf` from `src/lib/library.js`. Read every row. Do not rely only on pattern matches, because many problems look normal to a regular expression.
+Parse the rows with `parseRow` from `src/lib/library.js`. The file name gives the status of its rows. Read every row. Do not rely only on pattern matches, because many problems look normal to a regular expression.
 
 ## Fix titles
 
@@ -56,6 +56,6 @@ A Readwise row can be a copy of an Open Library book. Add `#copy` to the Tags ce
 
 ## Check the result
 
-1. Run `node -e 'import("./src/lib/library.js").then(async (m) => console.log(m.parseLibrary(await (await import("node:fs/promises")).readFile(process.argv[1], "utf8")).problems))' "$VAULT/published/paratext/library.md"`. The output must be `[]`.
+1. Run `node -e 'import("./src/lib/library.js").then(async (m) => { const fs = await import("node:fs/promises"); const shelves = Object.fromEntries(await Promise.all(m.STATUSES.map(async (s) => [s, await fs.readFile(`${process.argv[1]}/${s}.md`, "utf8").catch(() => "")]))); console.log(m.parseLibrary(shelves).problems); })' "$VAULT/published/paratext/library"`. The output must be `[]`.
 2. Run `npm run sync` to copy the vault into the site.
 3. Report to the user the rows you could not fix.
