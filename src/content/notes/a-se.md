@@ -1,7 +1,7 @@
 ---
 title: "a se / 自存"
 date: 2026-12-05
-updated: 1970-01-01
+updated: 2026-12-05
 tags: ["personal","creative","consciousness","religion"]
 ---
 

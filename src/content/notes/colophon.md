@@ -8,6 +8,8 @@ unlisted: true
 
 This page includes details on the making of this site.
 
+Written by Ase Morales, also known by Irish Danielle Morales.
+
 ***
 
 ## Tools
