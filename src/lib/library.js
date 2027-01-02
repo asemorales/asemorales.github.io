@@ -184,7 +184,9 @@ const closest = (book, others) => others.map((other) => ({ other, sim: similarit
 export function suggest(shelved, today) {
   const now = Date.parse(today);
   const reading = shelved.filter((b) => b.status === "reading");
-  const read = shelved.filter((b) => b.status === "read" && b.finished).sort((a, b) => b.finished.localeCompare(a.finished));
+  const read = shelved
+    .filter((b) => b.status === "read" && b.finished)
+    .sort((a, b) => b.finished.localeCompare(a.finished) || a.title.localeCompare(b.title));
   const recent = read.slice(0, RECENT);
   const active = new Set(reading.flatMap((b) => b.tags));
   const topics = new Map();

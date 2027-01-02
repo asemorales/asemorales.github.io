@@ -461,6 +461,16 @@ describe("suggest", () => {
     expect(part(books, "essay", "Genre")).toBe(1);
   });
 
+  it("breaks ties in finish dates by title, whatever the input order", () => {
+    const books = [
+      book("novel", "to-read", ["fiction"]),
+      book("b", "read", [], { finished: "2026-06-01" }),
+      book("a", "read", ["fiction"], { finished: "2026-06-01" }),
+    ];
+    expect(part(books, "novel", "Genre")).toBe(0);
+    expect(part(books.toReversed(), "novel", "Genre")).toBe(0);
+  });
+
   it("ranks a physical copy higher as digital reads pass since the last physical one", () => {
     const shelf = [book("digital", "to-read", []), book("paper", "to-read", [], { owned: true })];
     const done = (id, finished, owned) => book(id, "read", [], { finished, owned });
