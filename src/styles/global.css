@@ -461,11 +461,11 @@
     @apply font-normal text-dim;
   }
 
-  .note hr,
+  :is(.note, .prose-page) hr,
   hr.ornament {
     @apply my-8 h-auto overflow-visible border-0 text-center font-serif leading-none text-dim;
   }
-  .note hr::after,
+  :is(.note, .prose-page) hr::after,
   hr.ornament::after {
     content: "*\2003*\2003*";
   }
@@ -615,20 +615,20 @@
     @apply text-dim no-underline hover:text-link-hover hover:underline;
   }
 
-  .note blockquote {
+  :is(.note, .prose-page) blockquote {
     --quote-inset: --spacing(6);
     @apply my-10 mr-(--quote-inset) ml-12 italic sm:ml-20;
   }
   .note .sidenote-quote {
     @apply italic;
   }
-  .note blockquote footer,
+  :is(.note, .prose-page) blockquote footer,
   .note .sidenote-attribution,
   .popover-body blockquote footer {
     @apply mt-2 block text-right text-[0.95em] text-dim not-italic;
     font-variant-caps: small-caps;
   }
-  :where(.note blockquote footer) a:not(:where(.sidenote a)),
+  :where(:is(.note, .prose-page) blockquote footer) a:not(:where(.sidenote a)),
   :where(.note .sidenote-attribution) a {
     @apply text-dim hover:text-link-hover active:text-link-hover;
   }
