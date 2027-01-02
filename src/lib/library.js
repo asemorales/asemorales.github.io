@@ -1,6 +1,7 @@
 import { escapeText } from "entities";
 
 export const STATUSES = ["reading", "to-read", "read", "stopped"];
+export const SHELF_DIR = "paratext/library";
 export const STATUS_LABEL = { reading: "Currently reading", "to-read": "To read", read: "Read", stopped: "Stopped reading" };
 export const LEVELS = ["syntopical", "analytical", "inspectional"];
 export const LEVEL_LABEL = { syntopical: "Read syntopically", analytical: "Read analytically", inspectional: "Read inspectionally" };
@@ -23,7 +24,6 @@ const TITLE = /^\[(.*)\]\((https?:\/\/[^)\s]+)\)$/;
 const FLAGS = ["skip", "owned", "copy"];
 const UNTAGGED_LEVEL = "inspectional";
 const HEADER = ["Title", "Author", "Type", "Source", "Tags"];
-const HEADINGS = STATUSES.map((s) => `"${STATUS_LABEL[s]}"`).join(", ");
 const PRIVATE = /^https:\/\/read\.readwise\.io\//;
 
 /** Key of a library item: its link, with an Open Library work link cut down to the work's ID. */
@@ -49,13 +49,6 @@ export function typeOf(url) {
 export const faviconOf = (site) => (site.endsWith(".substack.com") ? "substack.com" : site);
 export const siteOf = (url, type) => (type === "book" || isPrivate(url) ? "" : new URL(url).hostname.replace(/^www\./, ""));
 
-/** Status named by a heading line, null for any other heading, undefined for other lines. */
-export function statusOf(line) {
-  const heading = line.match(/^#{1,6}\s+(.+?)\s*$/)?.[1].toLowerCase();
-  if (heading === undefined) return undefined;
-  return STATUSES.find((s) => STATUS_LABEL[s].toLowerCase() === heading) ?? null;
-}
-
 const cells = (line) =>
   line
     .trim()
@@ -78,44 +71,39 @@ export function parseRow(line) {
   return m && { key: linkKey(m[2]), values };
 }
 
-export function parseLibrary(markdown) {
+export function parseLibrary(shelves) {
   const entries = {};
   const problems = [];
-  let status = null;
-  markdown.split("\n").forEach((line, i) => {
-    const heading = statusOf(line);
-    if (heading !== undefined) {
-      status = heading;
-      if (!status) problems.push(`line ${i + 1}: the heading must be one of ${HEADINGS}.`);
-      return;
-    }
-    if (!line.trim().startsWith("|")) return;
-    const [first, author = "", kind = "", source = "", ...others] = cells(line);
-    if (first === HEADER[0] || /^:?-+:?$/.test(first)) return;
-    const m = first.match(TITLE);
-    if (!m) return problems.push(`line ${i + 1}: the first cell of a row must look like "[Title](https://example.com)".`);
-    if (!status) return problems.push(`line ${i + 1}: the row must come after one of the headings ${HEADINGS}.`);
-    const type = TYPES.find((t) => TYPE_LABEL[t].toLowerCase() === kind.toLowerCase());
-    if (!type) return problems.push(`line ${i + 1}: the type must be one of ${TYPES.map((t) => `"${TYPE_LABEL[t]}"`).join(", ")}.`);
-    if (!SOURCES.some((s) => s.toLowerCase() === source.toLowerCase())) {
-      return problems.push(`line ${i + 1}: the source must be one of ${SOURCES.map((s) => `"${s}"`).join(", ")}.`);
-    }
-    const marks = others.join(" ");
-    const after = [...marks.matchAll(LINK)].map((link) => linkKey(link[1]));
-    const rest = marks.replace(LINK, "");
-    const tags = [...new Set([...rest.matchAll(/#([\w-]+)/g)].map((t) => t[1].toLowerCase()))];
-    const level = LEVELS.find((l) => tags.includes(l));
-    entries[linkKey(m[2])] = {
-      title: m[1],
-      author,
-      status,
-      type,
-      tags: tags.filter((t) => !FLAGS.includes(t) && !LEVELS.includes(t)),
-      ...(level && { level }),
-      ...Object.fromEntries(FLAGS.filter((flag) => tags.includes(flag)).map((flag) => [flag, true])),
-      ...(after.length && { after }),
-    };
-  });
+  for (const [status, markdown] of Object.entries(shelves)) {
+    markdown.split("\n").forEach((line, i) => {
+      if (!line.trim().startsWith("|")) return;
+      const problem = (text) => problems.push(`${status}.md: line ${i + 1}: ${text}`);
+      const [first, author = "", kind = "", source = "", ...others] = cells(line);
+      if (first === HEADER[0] || /^:?-+:?$/.test(first)) return;
+      const m = first.match(TITLE);
+      if (!m) return problem(`the first cell of a row must look like "[Title](https://example.com)".`);
+      const type = TYPES.find((t) => TYPE_LABEL[t].toLowerCase() === kind.toLowerCase());
+      if (!type) return problem(`the type must be one of ${TYPES.map((t) => `"${TYPE_LABEL[t]}"`).join(", ")}.`);
+      if (!SOURCES.some((s) => s.toLowerCase() === source.toLowerCase())) {
+        return problem(`the source must be one of ${SOURCES.map((s) => `"${s}"`).join(", ")}.`);
+      }
+      const marks = others.join(" ");
+      const after = [...marks.matchAll(LINK)].map((link) => linkKey(link[1]));
+      const rest = marks.replace(LINK, "");
+      const tags = [...new Set([...rest.matchAll(/#([\w-]+)/g)].map((t) => t[1].toLowerCase()))];
+      const level = LEVELS.find((l) => tags.includes(l));
+      entries[linkKey(m[2])] = {
+        title: m[1],
+        author,
+        status,
+        type,
+        tags: tags.filter((t) => !FLAGS.includes(t) && !LEVELS.includes(t)),
+        ...(level && { level }),
+        ...Object.fromEntries(FLAGS.filter((flag) => tags.includes(flag)).map((flag) => [flag, true])),
+        ...(after.length && { after }),
+      };
+    });
+  }
   return { entries, problems };
 }
 

@@ -61,18 +61,18 @@ Add a `## word (type)` heading to `published/paratext/glossary.md`. Write the de
 
 ## Scripts
 
-| Command                | Does                                                                                           |
-| ---------------------- | ---------------------------------------------------------------------------------------------- |
-| `npm run dev`          | Local server with live reload                                                                  |
-| `npm run build`        | Static build into `dist/`                                                                      |
-| `npm run sync`         | Copy the vault's `published/` folder into `src/content/`, then fetch cards for new links       |
-| `npm run sync:library` | Pull the library from Open Library and Readwise into `books.json` and the vault's `library.md` |
-| `npm run check`        | Run linters and tests                                                                          |
-| `npm run lint`         | Prettier, ESLint, markdownlint, Vale, and `astro check`                                        |
-| `npm test`             | Unit tests (Vitest)                                                                            |
-| `npm run test:e2e`     | Browser tests on the built site, wide and phone, with and without JS                           |
-| `npm run lighthouse`   | Lighthouse CI                                                                                  |
-| `npm run cards`        | Fetch popover cards for new external links into `src/data/cards.json` (`-- --refresh` for all) |
-| `npm run archive`      | Submit new external links to the Wayback Machine (`--dry-run` to list)                         |
-| `npm run fonts`        | Re-subset the fonts from upstream into `public/fonts/` (needs fonttools)                       |
-| `npm run typos`        | Regenerate the Vale typo rules from Wikipedia (needs Python)                                   |
+| Command                | Does                                                                                                                 |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `npm run dev`          | Local server with live reload                                                                                        |
+| `npm run build`        | Static build into `dist/`                                                                                            |
+| `npm run sync`         | Copy the vault's `published/` folder into `src/content/`, then fetch cards for new links                             |
+| `npm run sync:library` | Pull the library from Open Library and Readwise into `books.json` and the vault's shelf files in `paratext/library/` |
+| `npm run check`        | Run linters and tests                                                                                                |
+| `npm run lint`         | Prettier, ESLint, markdownlint, Vale, and `astro check`                                                              |
+| `npm test`             | Unit tests (Vitest)                                                                                                  |
+| `npm run test:e2e`     | Browser tests on the built site, wide and phone, with and without JS                                                 |
+| `npm run lighthouse`   | Lighthouse CI                                                                                                        |
+| `npm run cards`        | Fetch popover cards for new external links into `src/data/cards.json` (`-- --refresh` for all)                       |
+| `npm run archive`      | Submit new external links to the Wayback Machine (`--dry-run` to list)                                               |
+| `npm run fonts`        | Re-subset the fonts from upstream into `public/fonts/` (needs fonttools)                                             |
+| `npm run typos`        | Regenerate the Vale typo rules from Wikipedia (needs Python)                                                         |

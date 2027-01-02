@@ -18,32 +18,29 @@ import {
   parseYear,
   syncLibrary,
 } from "../../scripts/books.js";
-import { sync, SyncError } from "../../scripts/sync.js";
+import { sync } from "../../scripts/sync.js";
 import { bookCards, parseLibrary, shelve, suggest, typeOf } from "../../src/lib/library.js";
 
 const URL = "https://openlibrary.org/works";
 const HEAD = "| Title | Author | Type | Source | Tags |\n| --- | --- | --- | --- | --- |";
-const LIBRARY = `## Currently reading
-
-${HEAD}
+const LIBRARY = {
+  reading: `${HEAD}
 | [Open Book](${URL}/OL1W) | Ann Author | Book | Open Library | #Logic #logic |
-
-## To read
-
-${HEAD}
+`,
+  "to-read": `${HEAD}
 | [Skipped [Vol. 2]](${URL}/OL2W/Skipped) | Bo Writer | book | open library | #skip #owned #history after [C# Basics](${URL}/OL3W) and [Open Book](${URL}/OL1W) |
-
-## Read
-
-${HEAD}
+`,
+  read: `${HEAD}
 | [Done](${URL}/OL3W) | Cy Scribe | Book | Open Library | #logic #Analytical |
 | [Undated](${URL}/OL4W) | Di Penn | Book | Open Library | |
 | [A \\| Paper](https://example.org/wiki/Proof_%28logic%29) | | Research article | Readwise | #logic |
-`;
+`,
+  stopped: "",
+};
 const PAPER = "https://example.org/wiki/Proof_%28logic%29";
 
 describe("parseLibrary", () => {
-  it("reads the status from the heading, and the tags, marks, reading level, and prerequisites from the row", () => {
+  it("reads the status from the file, and the tags, marks, reading level, and prerequisites from the row", () => {
     expect(parseLibrary(LIBRARY)).toEqual({
       problems: [],
       entries: {
@@ -65,11 +62,12 @@ describe("parseLibrary", () => {
     });
   });
 
-  it("reports unknown headings, rows before a heading, rows without a linked title, unknown types, and unknown sources", () => {
-    const { problems } = parseLibrary(
-      `| [Early](${URL}/OL1W) | |\n## Abandoned\n## Read\n| a stray note | |\n| [Odd](${URL}/OL5W) | A | Zine | Readwise | |\n| [Odd](${URL}/OL6W) | A | Book | Shop | |\n`,
-    );
-    expect(problems.map((p) => p.split(":")[0])).toEqual(["line 1", "line 2", "line 4", "line 5", "line 6"]);
+  it("reports rows without a linked title, unknown types, and unknown sources, with their file and line", () => {
+    const { problems } = parseLibrary({
+      read: `| a stray note | |\n| [Odd](${URL}/OL5W) | A | Zine | Readwise | |\n`,
+      stopped: `\n| [Odd](${URL}/OL6W) | A | Book | Shop | |\n`,
+    });
+    expect(problems.map((p) => p.split(":").slice(0, 2).join(":"))).toEqual(["read.md: line 1", "read.md: line 2", "stopped.md: line 2"]);
   });
 });
 
@@ -78,32 +76,33 @@ describe("syncLibrary", () => {
   const OPEN = `| [Open Book](${URL}/OL1W) | Ann Author | Book | Open Library | #Logic #logic |\n`;
   const PAPER_ROW = `| [A \\| Paper](${PAPER}) | | Research article | Readwise | #logic |\n`;
 
-  it("adds each new item to the table of its shelf", () => {
+  it("adds each new item to the file of its shelf", () => {
     const out = syncLibrary(LIBRARY, [book("7", "reading", { title: "T|7" }), book("8", "read", { read: "2026-05-01" })], []);
-    expect(out).toBe(
-      LIBRARY.replace("#logic |\n\n## To read", `#logic |\n| [T\\|7](${URL}/OL7W) | A | Book | Open Library |  |\n\n## To read`) +
-        `| [T8](${URL}/OL8W) | A | Book | Open Library |  |\n`,
-    );
+    expect(out).toEqual({
+      ...LIBRARY,
+      reading: LIBRARY.reading + `| [T\\|7](${URL}/OL7W) | A | Book | Open Library |  |\n`,
+      read: LIBRARY.read + `| [T8](${URL}/OL8W) | A | Book | Open Library |  |\n`,
+    });
   });
 
-  it("moves a row to the table of its new shelf with its title, author, type, and tags", () => {
+  it("moves a row to the file of its new shelf with its title, author, type, and tags", () => {
     const out = syncLibrary(LIBRARY, [book("1", "read")], []);
-    expect(out).toBe(LIBRARY.replace(OPEN, "") + OPEN);
+    expect(out).toEqual({ ...LIBRARY, reading: LIBRARY.reading.replace(OPEN, ""), read: LIBRARY.read + OPEN });
   });
 
   it("keeps the title and author of a row whose item was fetched with others, and leaves an unchanged row as it is", () => {
-    const padded = LIBRARY.replace("| [Done]", "|   [Done]");
-    expect(syncLibrary(padded, [book("3", "read"), book("4", "read", { title: "Dated" })], [])).toBe(padded);
+    const padded = { ...LIBRARY, read: LIBRARY.read.replace("| [Done]", "|   [Done]") };
+    expect(syncLibrary(padded, [book("3", "read"), book("4", "read", { title: "Dated" })], [])).toEqual(padded);
   });
 
   it("removes a row only when its source was fetched and no longer lists the item", () => {
-    expect(syncLibrary(LIBRARY, [], ["Readwise"])).toBe(LIBRARY.replace(PAPER_ROW, ""));
+    expect(syncLibrary(LIBRARY, [], ["Readwise"])).toEqual({ ...LIBRARY, read: LIBRARY.read.replace(PAPER_ROW, "") });
   });
 
   it("marks a new Readwise row as a copy when one title starts the other and an author's surname matches an Open Library book", () => {
     const reader = (id, title, author) => ({ url: `https://read.readwise.io/read/${id}`, title, author, source: "Readwise", shelf: "read" });
     const out = syncLibrary(
-      "",
+      {},
       [
         book("1", "read", { title: "Perfectly Reasonable Deviations (from the Beaten Track): The Letters", author: "Richard P. Feynman" }),
         reader("a", "Perfectly Reasonable Deviations From the Beaten Track", "Michelle Feynman, Richard P. Feynman"),
@@ -111,7 +110,7 @@ describe("syncLibrary", () => {
       ],
       [],
     );
-    expect(out.split("\n").filter((line) => line.includes("Readwise"))).toEqual([
+    expect(out.read.split("\n").filter((line) => line.includes("Readwise"))).toEqual([
       "| [Perfectly Reasonable Deviations From the Beaten Track](https://read.readwise.io/read/a) | Michelle Feynman, Richard P. Feynman | Website | Readwise | #copy |",
       "| [Perfectly Reasonable Deviations](https://read.readwise.io/read/b) | Ann Other | Website | Readwise |  |",
     ]);
@@ -126,10 +125,13 @@ describe("syncLibrary", () => {
     ]);
   });
 
-  it("starts an empty file with one heading and table per shelf in use", () => {
-    expect(syncLibrary("", [book("1", "read"), book("2", "reading")], [])).toBe(
-      `## Currently reading\n\n${HEAD}\n| [T2](${URL}/OL2W) | A | Book | Open Library |  |\n\n## Read\n\n${HEAD}\n| [T1](${URL}/OL1W) | A | Book | Open Library |  |\n`,
-    );
+  it("starts a table in the file of each shelf in use, after any text already there", () => {
+    expect(syncLibrary({ read: "Finished books.\n" }, [book("1", "read"), book("2", "reading")], [])).toEqual({
+      reading: `${HEAD}\n| [T2](${URL}/OL2W) | A | Book | Open Library |  |\n`,
+      "to-read": "",
+      read: `Finished books.\n\n${HEAD}\n| [T1](${URL}/OL1W) | A | Book | Open Library |  |\n`,
+      stopped: "",
+    });
   });
 });
 
@@ -523,14 +525,17 @@ describe("suggest", () => {
 describe("sync", () => {
   it("writes the library, dates a newly finished book, and reports it", async () => {
     const dir = await fs.mkdtemp(path.join(os.tmpdir(), "sync-library-"));
-    const file = path.join(dir, "published/paratext/library.md");
-    await fs.mkdir(path.dirname(file), { recursive: true });
+    const paratext = path.join(dir, "published/paratext");
+    const shelf = (name) => path.join(paratext, "library", name);
+    const writeShelves = (shelves) => Promise.all(Object.entries(shelves).map(([status, markdown]) => fs.writeFile(shelf(`${status}.md`), markdown)));
+    await fs.mkdir(path.join(paratext, "library"), { recursive: true });
     const run = () => sync({ vault: dir, out: path.join(dir, "out"), data: dir, covers: path.join(dir, "covers") });
     const library = async () => JSON.parse(await fs.readFile(path.join(dir, "library.json"), "utf8"));
 
-    await fs.writeFile(file, `About these books.\n\n${LIBRARY}`);
-    await fs.mkdir(path.join(path.dirname(file), "covers"));
-    await fs.writeFile(path.join(path.dirname(file), "covers/Skipped Vol.png"), "");
+    await fs.writeFile(path.join(paratext, "library.md"), "About these books.\n");
+    await writeShelves(LIBRARY);
+    await fs.mkdir(path.join(paratext, "covers"));
+    await fs.writeFile(path.join(paratext, "covers/Skipped Vol.png"), "");
     expect((await run()).finished).toEqual([]);
     await fs.access(path.join(dir, "covers/Skipped Vol.png"));
     expect(await fs.readFile(path.join(dir, "out/library.md"), "utf8")).toBe("About these books.\n");
@@ -552,17 +557,18 @@ describe("sync", () => {
       [PAPER]: { title: "A | Paper", author: "", status: "read", type: "article", tags: ["logic"] },
     });
 
-    await fs.writeFile(file, LIBRARY.replace("## To read", "## Read"));
+    await writeShelves({ "to-read": "", read: LIBRARY.read + LIBRARY["to-read"] });
     const today = new Date().toISOString().slice(0, 10);
     expect((await run()).finished).toEqual([{ title: "Skipped [Vol. 2]", year: today.slice(0, 4), count: 1 }]);
     expect((await library())[`${URL}/OL2W`].finished).toBe(today);
     expect((await run()).finished).toEqual([]);
     expect((await library())[`${URL}/OL2W`].finished).toBe(today);
 
-    await fs.writeFile(path.join(path.dirname(file), "covers/nothing.jpg"), "");
+    await fs.writeFile(path.join(paratext, "covers/nothing.jpg"), "");
     await expect(run()).rejects.toThrow(/nothing\.jpg/);
-    await fs.writeFile(file, "## Shelved\n");
-    await expect(run()).rejects.toThrow(SyncError);
+    await fs.rm(path.join(paratext, "covers/nothing.jpg"));
+    await fs.writeFile(shelf("shelved.md"), "");
+    await expect(run()).rejects.toThrow(/shelved\.md: the file name must be one of/);
     await fs.rm(dir, { recursive: true, force: true });
   });
 });

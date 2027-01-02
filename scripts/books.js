@@ -11,10 +11,10 @@ import {
   linkKey,
   parseLibrary,
   parseRow,
+  SHELF_DIR,
   siteOf,
   STATUS_LABEL,
   STATUSES,
-  statusOf,
   TABLE_HEAD,
 } from "../src/lib/library.js";
 import { clip } from "../src/lib/summary.js";
@@ -24,7 +24,6 @@ const BOOKS = path.join(root, "src/data/books.json");
 const COVERS = path.join(root, "src/assets/covers");
 const FAVICONS = path.join(root, "src/assets/favicons");
 const SITES = path.join(root, "src/data/sites.json");
-const LIBRARY = "published/paratext/library.md";
 const SHELVES = { "currently-reading": "reading", "want-to-read": "to-read", "already-read": "read", "stopped-reading": "stopped" };
 const OPEN_LIBRARY = "https://openlibrary.org";
 const READWISE = "https://readwise.io";
@@ -164,46 +163,43 @@ export function isCopy(item, items) {
   });
 }
 
-/** Library file with each item's row under the heading of its shelf. Rows keep their title, author, type, and tags. A row from a fetched source that has no item is removed. A new row for a copy is marked #copy. */
-export function syncLibrary(markdown, items, fetched) {
+/** Shelf files keyed by status, with each item's row in the file of its shelf. Rows keep their title, author, type, and tags. A row from a fetched source that has no item is removed. A new row for a copy is marked #copy. */
+export function syncLibrary(shelves, items, fetched) {
   const byUrl = new Map(items.map((item) => [item.url, item]));
   const removable = new Set(fetched.map((source) => source.toLowerCase()));
   const placed = new Set();
   const moving = new Map();
-  let status = null;
-  const lines = (markdown.trim() ? markdown.trimEnd().split("\n") : []).flatMap((line) => {
-    const heading = statusOf(line);
-    if (heading !== undefined) status = heading;
-    const found = parseRow(line);
-    if (!found) return [line];
-    const item = byUrl.get(found.key);
-    if (!item) return removable.has(found.values[3]?.toLowerCase()) ? [] : [line];
-    if (placed.has(item.url)) return [];
-    if (item.shelf !== status) {
-      moving.set(item.url, found.values);
-      return [];
-    }
-    placed.add(item.url);
-    const updated = libraryRow(item, found.values);
-    return [parseRow(updated).values.join("|") === found.values.join("|") ? line : updated];
-  });
+  const files = Object.fromEntries(
+    STATUSES.map((status) => {
+      const markdown = shelves[status] ?? "";
+      const lines = (markdown.trim() ? markdown.trimEnd().split("\n") : []).flatMap((line) => {
+        const found = parseRow(line);
+        if (!found) return [line];
+        const item = byUrl.get(found.key);
+        if (!item) return removable.has(found.values[3]?.toLowerCase()) ? [] : [line];
+        if (placed.has(item.url)) return [];
+        if (item.shelf !== status) {
+          moving.set(item.url, found.values);
+          return [];
+        }
+        placed.add(item.url);
+        const updated = libraryRow(item, found.values);
+        return [parseRow(updated).values.join("|") === found.values.join("|") ? line : updated];
+      });
+      return [status, lines];
+    }),
+  );
   for (const shelf of STATUSES) {
     const fresh = items
       .filter((b) => b.shelf === shelf && !placed.has(b.url))
       .map((b) => libraryRow({ ...b, copy: isCopy(b, items) }, moving.get(b.url)));
     if (!fresh.length) continue;
-    let start = lines.findIndex((l) => statusOf(l) === shelf);
-    if (start < 0) {
-      if (lines.length) lines.push("");
-      start = lines.push(`## ${STATUS_LABEL[shelf]}`) - 1;
-    }
-    let end = lines.findIndex((l, i) => i > start && statusOf(l) !== undefined);
-    if (end < 0) end = lines.length;
-    const last = lines.findLastIndex((l, i) => i > start && i < end && l.trim().startsWith("|"));
-    if (last < 0) lines.splice(start + 1, 0, "", ...TABLE_HEAD, ...fresh, ...(lines[start + 1]?.trim() ? [""] : []));
+    const lines = files[shelf];
+    const last = lines.findLastIndex((l) => l.trim().startsWith("|"));
+    if (last < 0) lines.push(...(lines.length ? [""] : []), ...TABLE_HEAD, ...fresh);
     else lines.splice(last + 1, 0, ...fresh);
   }
-  return lines.join("\n") + "\n";
+  return Object.fromEntries(Object.entries(files).map(([status, lines]) => [status, lines.length ? lines.join("\n") + "\n" : ""]));
 }
 
 export function describe(description) {
@@ -520,15 +516,15 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       );
   }
 
-  const file = path.join(vault, LIBRARY);
-  const before = await fs.readFile(file, "utf8").catch(() => "");
+  const file = (status) => path.join(vault, "published", SHELF_DIR, `${status}.md`);
+  const before = Object.fromEntries(await Promise.all(STATUSES.map(async (s) => [s, await fs.readFile(file(s), "utf8").catch(() => "")])));
   const items = Object.entries(data)
     .filter(([, item]) => SYNCED.includes(item.source))
     .map(([url, item]) => ({ ...item, url }));
   const after = syncLibrary(before, items, fetched);
-  if (after.trim() !== before.trim()) {
-    await fs.mkdir(path.dirname(file), { recursive: true });
-    await fs.writeFile(file, after);
+  await fs.mkdir(path.dirname(file(STATUSES[0])), { recursive: true });
+  for (const status of STATUSES) {
+    if (after[status].trim() !== before[status].trim()) await fs.writeFile(file(status), after[status]);
   }
   const listed = parseLibrary(after).entries;
   const host = (item) => siteOf(item.url, "website");
@@ -537,9 +533,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const names = await fetchSiteNames(new Set(websites.filter((item) => !item.siteName).map(host)));
   for (const item of websites) if (!item.siteName && names[host(item)]) data[item.url].siteName = names[host(item)];
   await write(data);
-  const [old, now] = [before, after].map((markdown) => parseLibrary(markdown).entries);
+  const [old, now] = [before, after].map((shelves) => parseLibrary(shelves).entries);
   const added = Object.keys(now).filter((url) => !old[url]).length;
   const moved = Object.keys(now).filter((url) => old[url] && old[url].status !== now[url].status).length;
   const removed = Object.keys(old).filter((url) => !now[url]).length;
-  console.log(`${LIBRARY}: added ${added}, moved ${moved}, and removed ${removed} item(s).`);
+  console.log(`${SHELF_DIR}: added ${added}, moved ${moved}, and removed ${removed} item(s).`);
 }

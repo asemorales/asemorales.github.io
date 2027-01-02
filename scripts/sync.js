@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
 import { day } from "../src/lib/date.js";
 import { GLOSSARY, glossaryEntries, parseTerm } from "../src/lib/glossary.js";
-import { parseLibrary } from "../src/lib/library.js";
+import { parseLibrary, SHELF_DIR, STATUSES } from "../src/lib/library.js";
 import { classify, notesByLink } from "../src/lib/links.js";
 import { slugify } from "../src/lib/slug.js";
 import { CODE, WIKILINK } from "../src/lib/wikilinks.js";
@@ -239,9 +239,16 @@ async function writeContent({ vault, out, notes, annotations, sources, introduct
   }
 }
 
-async function readLibrary(file, problems) {
-  const { entries, problems: found } = parseLibrary(await fs.readFile(file, "utf8"));
-  problems.push(...found.map((p) => `${LIBRARY}: ${p}`));
+async function readLibrary(files, problems) {
+  const shelves = {};
+  const rank = (file) => STATUSES.indexOf(path.basename(file, ".md")) >>> 0;
+  for (const file of files.toSorted((a, b) => rank(a) - rank(b))) {
+    const status = path.basename(file, ".md");
+    if (STATUSES.includes(status)) shelves[status] = await fs.readFile(file, "utf8");
+    else problems.push(`${SHELF_DIR}/${path.basename(file)}: the file name must be one of ${STATUSES.map((s) => `${s}.md`).join(", ")}.`);
+  }
+  const { entries, problems: found } = parseLibrary(shelves);
+  problems.push(...found.map((p) => `${SHELF_DIR}/${p}`));
   return entries;
 }
 
@@ -288,7 +295,8 @@ export async function sync({ vault, out = "src/content", data = "src/data", cove
   const isAnnotation = (f) => path.relative(published, f).split(path.sep)[0] === "annotations";
   const introductionFile = path.join(published, INTRODUCTION);
   const libraryFile = path.join(published, LIBRARY);
-  const noteFiles = files.filter((f) => !isAnnotation(f) && f !== introductionFile && f !== libraryFile);
+  const isShelf = (f) => path.dirname(f) === path.join(published, SHELF_DIR);
+  const noteFiles = files.filter((f) => !isAnnotation(f) && !isShelf(f) && f !== introductionFile && f !== libraryFile);
 
   const problems = [];
   const report = { notes: [], annotations: [], images: [], unresolved: [], finished: [] };
@@ -297,7 +305,8 @@ export async function sync({ vault, out = "src/content", data = "src/data", cove
   resolveWikilinks(notes, report);
   const annotations = await readAnnotations(vault, files.filter(isAnnotation), problems);
   const sources = await resolveImages(vault, images, problems);
-  const library = files.includes(libraryFile) ? await readLibrary(libraryFile, problems) : null;
+  const shelfFiles = files.filter(isShelf);
+  const library = shelfFiles.length ? await readLibrary(shelfFiles, problems) : null;
   const coverFiles = library ? await ownCovers(path.join(published, COVERS), library, problems) : [];
   if (problems.length) throw new SyncError(problems);
 
@@ -308,8 +317,9 @@ export async function sync({ vault, out = "src/content", data = "src/data", cove
     await writeLibrary(path.join(data, "library.json"), library, report);
     if (coverFiles.length) await fs.mkdir(covers, { recursive: true });
     for (const file of coverFiles) await fs.copyFile(path.join(published, COVERS, file), path.join(covers, file));
-    const description = (await fs.readFile(libraryFile, "utf8")).split(/^#{1,6}\s/m)[0].trim();
-    await fs.writeFile(path.join(out, path.basename(LIBRARY)), description + "\n");
+  }
+  if (files.includes(libraryFile)) {
+    await fs.writeFile(path.join(out, path.basename(LIBRARY)), matter(await fs.readFile(libraryFile, "utf8")).content.trim() + "\n");
   }
   return report;
 }
