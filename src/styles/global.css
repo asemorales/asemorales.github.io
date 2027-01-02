@@ -1141,7 +1141,11 @@
     @apply m-0 border-0 p-0 text-lg italic sm:text-xl;
   }
   .epigraph figcaption {
-    @apply mt-2 leading-snug caps text-balance text-dim;
+    @apply mt-2 text-[0.95em] leading-snug text-balance text-dim;
+    font-variant-caps: small-caps;
+  }
+  .epigraph-work {
+    @apply text-dim italic hover:text-link-hover active:text-link-hover;
   }
   @media (width < 760px) {
     .epigraph-work {

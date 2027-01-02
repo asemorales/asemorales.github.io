@@ -20,6 +20,7 @@ function renderText(card: CardText) {
 export async function GET() {
   const notes = await getCollection("notes");
   const annotations = new Map((await getCollection("annotations")).map((a) => [a.data.url, { title: a.data.title, html: a.rendered?.html ?? "" }]));
+  const cardData = cards as Record<string, { title: string; meta: string[]; text: string }>;
   const out: Record<string, unknown> = {};
   for (const note of notes) {
     const html = note.rendered?.html ?? "";
@@ -32,7 +33,7 @@ export async function GET() {
       const card = linkCard({
         url,
         text,
-        card: (cards as Record<string, { title: string; meta: string[]; text: string }>)[url],
+        card: cardData[url],
         annotation: annotations.get(url),
         deadSince: dead ? (dead.since ?? "") : undefined,
       });
@@ -44,10 +45,13 @@ export async function GET() {
     out[url] ??= linkCard({
       url,
       text: LEVEL_LABEL[level as keyof typeof LEVEL_LABEL],
-      card: (cards as Record<string, { title: string; meta: string[]; text: string }>)[url],
+      card: cardData[url],
       annotation: undefined,
       deadSince: undefined,
     });
+  }
+  for (const [url, annotation] of annotations) {
+    out[url] ??= linkCard({ url, text: annotation.title, card: cardData[url], annotation, deadSince: undefined });
   }
   (Object.values(out) as CardText[]).forEach(renderText);
   const shelved = shelve(books, library);

@@ -16,6 +16,7 @@ const order = ["logic", "complexity", "cognition", "computability"];
 const rank = (tag: string) => (order.includes(tag) ? order.indexOf(tag) : order.length);
 const tags = [...groups.keys()].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
 const introduction = (await getEntry("introduction", "introduction"))!;
+const epigraphSource = (await getEntry("annotations", "i-seem-to-be-a-verb"))!;
 const { Content: Introduction } = await render(introduction);
 const graphed = notes.map((n) => ({ id: n.id, title: n.data.title, date: n.data.date, body: n.body }));
 const backMatter = (await Promise.all(["to-the-reader", "acknowledgments", "glossary", "colophon"].map((id) => getEntry("notes", id)))).filter(
@@ -83,7 +84,10 @@ const backMatter = (await Promise.all(["to-the-reader", "acknowledgments", "glos
         </p>
       </blockquote>
       <figcaption>
-        Buckminster Fuller, <span class="epigraph-work">I Seem to be a Verb</span>
+        Buckminster Fuller,{" "}
+        <a class="epigraph-work" href={epigraphSource.data.url}>
+          I Seem to Be a Verb
+        </a>
       </figcaption>
     </figure>
 
