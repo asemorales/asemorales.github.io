@@ -40,6 +40,7 @@ const loadFonts = () =>
       style: "italic",
     },
     { name: "DM Mono", data: readFileSync("src/assets/og/dm-mono.ttf"), weight: 400, style: "normal" },
+    { name: "Source Han Serif", data: readFileSync("src/assets/og/source-han-serif-600.otf"), weight: 600, style: "normal" },
   ]);
 
 const h = (type, style, children) => ({ type, props: { style, children } });
@@ -184,7 +185,11 @@ export async function ogImage({ title, home = false }) {
   try {
     return readFileSync(file);
   } catch {}
-  const svg = (await satori(tree, { width: WIDTH, height: HEIGHT, fonts: loadFonts() })).replace(/<\/svg>$/, `${plants}</svg>`);
+  const missing = (_, text) => {
+    throw new Error(`OG fonts lack glyphs for "${text}" in "${title}". Run npm run fonts.`);
+  };
+  const options = { width: WIDTH, height: HEIGHT, fonts: loadFonts(), loadAdditionalAsset: missing };
+  const svg = (await satori(tree, options)).replace(/<\/svg>$/, `${plants}</svg>`);
   const png = new Resvg(svg).render().asPng();
   mkdirSync(CACHE, { recursive: true });
   writeFileSync(file, png);

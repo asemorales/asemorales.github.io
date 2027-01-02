@@ -8,6 +8,10 @@ describe("ogImage", () => {
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([WIDTH, HEIGHT]);
   });
 
+  it("fails on a title that the OG fonts cannot draw", async () => {
+    await expect(ogImage({ title: "한국어" })).rejects.toThrow("npm run fonts");
+  });
+
   it("grows the same garden with its visitors on every build, so the cached image stays valid", () => {
     const drawn = garden();
     expect(drawn).toBe(garden());

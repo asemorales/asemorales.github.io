@@ -46,6 +46,14 @@ echo "source-serif-4-400-italic.ttf $(wc -c <"$OG/source-serif-4-400-italic.ttf"
 python3 -m fontTools.subset "$UP/DMMono-Regular.ttf" --output-file="$OG/dm-mono.ttf" \
   --unicodes="$UNICODES" --layout-features="$BASE" --no-hinting
 echo "dm-mono.ttf $(wc -c <"$OG/dm-mono.ttf") bytes"
+fetch https://github.com/adobe-fonts/source-han-serif/raw/release/SubsetOTF/CN/SourceHanSerifCN-SemiBold.otf SourceHanSerifCN-SemiBold.otf
+fetch https://github.com/adobe-fonts/source-han-serif/raw/release/LICENSE.txt LICENSE-source-han-serif.txt
+sed -n 's/^title: //p' src/content/notes/*.md |
+  python3 -c 'import sys; print("".join({c for c in sys.stdin.read() if ord(c) > 0xFF}))' >"$UP/titles.txt"
+python3 -m fontTools.subset "$UP/SourceHanSerifCN-SemiBold.otf" --output-file="$OG/source-han-serif-600.otf" \
+  --text-file="$UP/titles.txt" --layout-features="$BASE" --no-hinting
+echo "source-han-serif-600.otf $(wc -c <"$OG/source-han-serif-600.otf") bytes"
+cp "$UP/LICENSE-source-han-serif.txt" "$OG/"
 
 unzip -qjo "$UP/source-serif.zip" 'source-serif-4.005_Desktop/LICENSE.md' -d "$UP" && cp "$UP/LICENSE.md" "$OUT/LICENSE-source-serif-4.txt"
 fetch https://raw.githubusercontent.com/google/fonts/main/ofl/dmmono/OFL.txt OFL-dm-mono.txt
