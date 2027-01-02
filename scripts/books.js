@@ -302,13 +302,18 @@ async function fetchShelves(user) {
   return books;
 }
 
-async function fetchYears(user) {
+async function fetchYears(user, missing) {
   const years = {};
-  for (let year = FIRST_YEAR; year <= new Date().getFullYear(); year++) {
+  const left = new Set(missing);
+  let year = new Date().getFullYear();
+  do {
     const res = await request(`${OPEN_LIBRARY}/people/${user}/books/already-read/year/${year}`, IDENTIFIED);
     if (!res.ok) return null;
-    for (const id of parseYear(await res.text())) years[id] = String(year);
-  }
+    for (const id of parseYear(await res.text())) {
+      years[id] ??= String(year);
+      left.delete(id);
+    }
+  } while (left.size && --year >= FIRST_YEAR);
   return years;
 }
 
@@ -435,7 +440,8 @@ async function lookUp(book, { edition, cover: logged }, refresh) {
 /** Books from Open Library. A cached book keeps its title, author, description, and dates. Only new books are looked up, or the covers of every book on a refresh. */
 async function openLibrary(user, cached, save, refresh) {
   const books = await fetchShelves(user);
-  const years = await fetchYears(user);
+  const newlyRead = books.filter((book) => book.shelf === "read" && cached[book.url]?.shelf !== "read").map((book) => book.cover);
+  const years = await fetchYears(user, newlyRead);
   if (!years) console.warn("An Open Library yearly page failed, so sync kept the cached finish dates.");
   await fs.mkdir(COVERS, { recursive: true });
   const data = {};
