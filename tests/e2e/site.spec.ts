@@ -173,6 +173,18 @@ test.describe("search metadata", () => {
     expect(author["@id"]).toBe(person[0]["@id"]);
     expect(author.alternateName).toEqual(person[0].alternateName);
   });
+
+  test("no sitemap lastmod is earlier than its note's date", { tag: "@once" }, async ({ request }) => {
+    const sitemap = await (await request.get("/sitemap-0.xml")).text();
+    const entries = [...sitemap.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)];
+    expect(entries.length).toBeGreaterThan(0);
+    for (const [, loc, lastmod] of entries) {
+      const html = await (await request.get(new URL(loc).pathname)).text();
+      const published = html.match(/property="article:published_time" content="([^"]+)"/)?.[1];
+      expect(published, loc).toBeDefined();
+      expect(Date.parse(lastmod), loc).toBeGreaterThanOrEqual(Date.parse(published!));
+    }
+  });
 });
 
 test.describe("theme without JS", () => {
