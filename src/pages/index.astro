@@ -9,6 +9,7 @@ import Base from "../layouts/Base.astro";
 import { NAME, SITE_URL } from "../lib/site.js";
 import { description } from "../lib/summary.js";
 
+const [given, surname] = NAME.split(" ");
 const notes = (await getCollection("notes", (n) => !n.data.unlisted)).sort((a, b) => a.data.title.localeCompare(b.data.title));
 const groups = Map.groupBy(notes, (n) => n.data.tags[0]);
 const order = ["logic", "complexity", "cognition", "computability"];
@@ -28,7 +29,7 @@ const backMatter = (await Promise.all(["to-the-reader", "acknowledgments", "glos
   <div class="column">
     <header class="home-head">
       <h1 id="page-title" class="home-title">
-        ase<span class="m">m</span>orales
+        {given} <span>{surname}</span>
       </h1>
       <section id="introduction" class="home-intro prose-page" aria-label="Introduction">
         <Introduction />

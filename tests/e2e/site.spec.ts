@@ -127,7 +127,6 @@ test.describe("lorem ipsum page", () => {
 
     await page.goto("/");
     await expect(page.locator('.home-notes a[href="/lorem-ipsum/"]')).toHaveCount(0);
-    await expect(page.locator(".home-title p")).toHaveCount(0);
 
     const sitemap = await (await request.get("/sitemap-0.xml")).text();
     expect(sitemap).not.toContain("lorem-ipsum");
@@ -143,6 +142,16 @@ test.describe("lorem ipsum page", () => {
         .evaluate((el) => getComputedStyle(el).fontFamily);
     expect(await family("#typography + p")).toMatch(/^"?Source Serif 4"?,/);
     expect(await family("article h2")).toMatch(/^"?Source Serif 4"?,/);
+  });
+});
+
+test.describe("search metadata", () => {
+  test("home title reads as the full name", { tag: "@once" }, async ({ page }) => {
+    await page.goto("/");
+    const title = page.locator("h1");
+    expect(await title.evaluate((el) => el.textContent)).toBe("Ase Morales");
+    const parts = await title.evaluate((el) => [...el.children].map((c) => c.textContent));
+    for (const part of parts) expect("Ase Morales".split(" ")).toContain(part);
   });
 });
 

@@ -859,10 +859,14 @@
   }
 
   .home-title {
-    @apply mt-4 mb-0 font-mono text-2xl font-normal text-dim sm:mt-10 sm:text-3xl;
+    @apply mt-4 mb-0 font-mono text-2xl font-normal whitespace-nowrap text-dim lowercase sm:mt-10 sm:text-3xl;
+    word-spacing: calc(0.05em - 1ch);
   }
-  .home-title .m {
-    margin: 0 0.05em;
+  .home-title span {
+    @apply inline-block;
+  }
+  .home-title span::first-letter {
+    margin-right: 0.05em;
   }
 
   .home-contents {
