@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
+import { ALIASES } from "../../src/lib/site.js";
 
 const PAGES = ["/", "/lorem-ipsum/", "/library/", "/tags/test/", "/404.html"];
 const LIGHT = "rgb(242, 236, 223)";
@@ -146,12 +147,31 @@ test.describe("lorem ipsum page", () => {
 });
 
 test.describe("search metadata", () => {
+  const jsonLd = async (page: import("@playwright/test").Page) =>
+    JSON.parse((await page.locator('script[type="application/ld+json"]').textContent()) ?? "");
+
   test("home title reads as the full name", { tag: "@once" }, async ({ page }) => {
     await page.goto("/");
     const title = page.locator("h1");
     expect(await title.evaluate((el) => el.textContent)).toBe("Ase Morales");
     const parts = await title.evaluate((el) => [...el.children].map((c) => c.textContent));
     for (const part of parts) expect("Ase Morales".split(" ")).toContain(part);
+  });
+
+  test("home page describes one site and one person, shared with articles", { tag: "@once" }, async ({ page }) => {
+    await page.goto("/");
+    const graph = (await jsonLd(page))["@graph"];
+    const website = graph.filter((n: { "@type": string }) => n["@type"] === "WebSite");
+    const person = graph.filter((n: { "@type": string }) => n["@type"] === "Person");
+    expect(website).toHaveLength(1);
+    expect(person).toHaveLength(1);
+    expect(website[0].alternateName).toBe("asemorales");
+    expect(person[0].alternateName).toEqual(ALIASES);
+
+    await page.goto("/lorem-ipsum/");
+    const { author } = await jsonLd(page);
+    expect(author["@id"]).toBe(person[0]["@id"]);
+    expect(author.alternateName).toEqual(person[0].alternateName);
   });
 });
 
