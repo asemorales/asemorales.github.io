@@ -3,8 +3,7 @@ import { domain } from "./links.js";
 const papers = new Set(["arxiv", "doi"]);
 
 function referenceName(card) {
-  if (papers.has(card?.kind)) return [...card.meta.slice(0, -1), card.title].join(", ");
-  return card?.meta?.length ? card.meta.join(", ") : null;
+  return papers.has(card?.kind) ? [...card.meta.slice(0, -1), card.title].join(", ") : null;
 }
 
 export function sourceEntry({ url, text, card, cited }) {
